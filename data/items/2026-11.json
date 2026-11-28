@@ -1,5 +1,53 @@
 [
     {
+        "id": "7a25639a528c9d84",
+        "source": "prefeitura",
+        "url": "https://www.itapetininga.sp.gov.br/noticia/11076/programacao-do-natal-encantado-em-itapetininga-tera-dezenas-de-atracoes-na-praca-peixoto-gomide/",
+        "title": "Programação do “Natal Encantado” em Itapetininga terá dezenas de atrações na Praça Peixoto Gomide",
+        "summary": "A Praça Peixoto Gomide será novamente o palco de uma programação mais que especial no “Natal Encantado” em Itapetininga, reunindo música, dança, teatro, cimena, artesanato, gastronomia e atrações para toda a família.",
+        "image": "https://www.itapetininga.sp.gov.br/admin/globalarq/noticia/noticia/651_366/d1d1a3a34be8f911372e9cd8991186f4.webp",
+        "published_at": "2026-11-28T15:15:31-03:00",
+        "collected_at": "2026-11-28T15:15:31-03:00",
+        "cluster": "7a25639a528c9d84",
+        "hidden": false
+    },
+    {
+        "id": "8c81ac075a114387",
+        "source": "panoramico",
+        "url": "https://jornalpanoramico.com.br/homem-e-preso-suspeito-de-matar-padrasto-da-companheira-em-itapetininga/",
+        "title": "Homem é preso suspeito de matar padrasto da companheira em Itapetininga",
+        "summary": "Um homem de 30 anos foi preso nesta quinta-feira, 26 de novembro, suspeito de matar o padrasto da companheira, de 31 anos, no bairro Vila Arruda, em Itapetininga (SP). Segundo a Polícia Civil, o crime aconteceu na madrugada de 18 de…",
+        "image": "https://jornalpanoramico.com.br/wp-content/uploads/2025/10/daniel_gouveia-1560170.jpg",
+        "published_at": "2026-11-28T12:15:49-03:00",
+        "collected_at": "2026-11-28T15:15:31-03:00",
+        "cluster": "8c81ac075a114387",
+        "hidden": false
+    },
+    {
+        "id": "5e3834c9270ca1f5",
+        "source": "g1",
+        "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/11/28/ma-postura-no-celular-e-computador-pode-causar-dores-e-pescoco-de-texto-veja-como-prevenir.ghtml",
+        "title": "Má postura no celular e computador pode causar dores e 'pescoço de texto'; veja como prevenir",
+        "summary": "O programador Renan Diniz, de 20 anos, morador de Itapetininga (SP), afirma que já sente os efeitos da rotina em frente ao computador, que o mantém conectado por várias horas ao longo do dia. \"Desde a hora em que acordo, já uso o celular…",
+        "image": "https://s2-g1.glbimg.com/QDF19FLmOHZZGYlB1WmXeLYnr1E=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/H/P/mKieksSdWM1dfhU0YBBA/sor-postura-celular-131126.transfer-frame-3002.jpeg",
+        "published_at": "2026-11-28T12:06:08-03:00",
+        "collected_at": "2026-11-28T15:15:31-03:00",
+        "cluster": "5e3834c9270ca1f5",
+        "hidden": false
+    },
+    {
+        "id": "780b6c76babc53f4",
+        "source": "tvsmais",
+        "url": "https://www.tvsmais.com.br/sorocaba-jundiai-e-itapetininga-tem-chuva-e-alerta-para-tempestades-neste-sabado/",
+        "title": "Sorocaba, Jundiaí e Itapetininga têm chuva e alerta para tempestades neste sábado",
+        "summary": "Defesa Civil alerta para risco de raios, ventos fortes, granizo e alagamentos; previsão indica chuva também no domingo",
+        "image": "https://www.tvsmais.com.br/wp-content/uploads/2026/11/Sorocaba-Jundiai-e-Itapetininga-tem-previsao-de-chuva-e-alerta-para-tempestades-neste-sabado.jpg",
+        "published_at": "2026-11-28T09:51:37-03:00",
+        "collected_at": "2026-11-28T15:15:31-03:00",
+        "cluster": "780b6c76babc53f4",
+        "hidden": false
+    },
+    {
         "id": "531c6fc27eb8d752",
         "source": "g1",
         "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/11/28/com-mais-de-10-mil-discos-comerciante-explica-rotina-e-como-garimpar-bons-titulos-olhar-um-por-um.ghtml",

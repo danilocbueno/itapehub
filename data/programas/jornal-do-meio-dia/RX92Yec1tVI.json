@@ -6,6 +6,88 @@
     "date": "2026-11-27",
     "seconds": 3654,
     "found_at": "2026-11-27T16:29:27-03:00",
-    "attempts": 0,
-    "error": "vídeo ainda não disponível para o Gemini: gemini-3.5-flash-lite agentic: HTTP 403: The caller does not have permission | gemini-3.5-flash-lite static: HTTP 403: The caller does not have permission"
+    "attempts": 1,
+    "article": {
+        "titulo": "Inscrições para o circuito Correr e Caminhar abrem neste sábado em Itapetininga",
+        "linha_fina": "Programa da Rádio Super Difusora também destacou curso gratuito de maquiagem e expansão do sistema Sicredi.",
+        "lide": "No programa Jornal do Meio-Dia da Rádio Super Difusora desta sexta-feira (27), foi anunciado que as inscrições para o segundo lote do circuito Correr e Caminhar com Saúde em Itapetininga abrem neste sábado (28). A edição também trouxe detalhes sobre um curso gratuito de maquiagem e uma entrevista com o gerente regional do Sicredi.",
+        "blocos": [
+            {
+                "intertitulo": "Circuito de Corrida",
+                "paragrafos": [
+                    "As inscrições para o segundo lote da prova do circuito Correr e Caminhar com Saúde em Itapetininga começam neste sábado (28), exclusivamente pelo site oficial da competição, segundo o programa Jornal do Meio-Dia.",
+                    "A prova será realizada no dia 6 de dezembro. Para confirmar a participação, os inscritos devem comparecer nos dias 1 ou 2 de dezembro, das 8h30 às 16h30, na Secretaria Municipal de Esporte, localizada na Avenida José de Moraes Terra, 2001, na Vila Barth, entregando uma bola de futebol nova número 5 para o Fundo Social de Solidariedade."
+                ]
+            },
+            {
+                "intertitulo": "Curso de Maquiagem",
+                "paragrafos": [
+                    "A Prefeitura de Itapetininga está oferecendo um curso gratuito de maquiagem com 20 vagas no município. A prioridade de atendimento é voltada para quem já trabalha na área da beleza, seja como MEI ou com carteira assinada."
+                ]
+            },
+            {
+                "intertitulo": "Expansão do Sicredi",
+                "paragrafos": [
+                    "O gerente regional do Sicredi, Roberto Emílio, participou da edição e afirmou que a instituição inaugurou mais de mil unidades no Brasil nos últimos cinco anos. Segundo ele, o modelo de cooperativismo financeiro diferencia-se dos bancos tradicionais por garantir que cada associado tenha participação nos resultados da instituição."
+                ]
+            }
+        ],
+        "fechamento": "As inscrições para a corrida devem ser feitas pela internet e a confirmação presencial ocorre na Secretaria Municipal de Esporte com a entrega da bola de futebol.",
+        "participantes": [
+            {
+                "nome": "Juliana Fernandes",
+                "papel": "apresentadora"
+            },
+            {
+                "nome": "Antonio Luiz",
+                "papel": "apresentador"
+            },
+            {
+                "nome": "Antonio Rodrigo",
+                "papel": "jornalista"
+            },
+            {
+                "nome": "Roberto Emílio",
+                "papel": "gerente regional do Sicredi"
+            }
+        ],
+        "momentos": [
+            {
+                "inicio": "01:39",
+                "segundos": 99,
+                "assunto": "Abertura do programa Jornal do Meio-Dia"
+            },
+            {
+                "inicio": "02:47",
+                "segundos": 167,
+                "assunto": "Abertura de inscrições para o circuito Correr e Caminhar com Saúde"
+            },
+            {
+                "inicio": "03:12",
+                "segundos": 192,
+                "assunto": "Curso gratuito de maquiagem em Itapetininga"
+            },
+            {
+                "inicio": "08:50",
+                "segundos": 530,
+                "assunto": "Entrevista com o gerente regional do Sicredi, Roberto Emílio"
+            },
+            {
+                "inicio": "27:00",
+                "segundos": 1620,
+                "assunto": "Detalhes sobre o segundo lote e confirmação da corrida Correr e Caminhar"
+            },
+            {
+                "inicio": "33:43",
+                "segundos": 2023,
+                "assunto": "Detalhes sobre o curso gratuito de maquiagem"
+            }
+        ],
+        "omitidos": [
+            "44:24 - Noticiário policial sobre homicídio em Itapetininga, omitido por regra de assunto sensível envolvendo morte e investigação criminal.",
+            "46:31 - Notas de falecimento (obituários), omitidas por regra de assunto sensível sobre morte de pessoas identificadas."
+        ]
+    },
+    "written_by": "gemini:gemini-3.5-flash-lite static",
+    "written_at": "2026-11-28T15:15:49-03:00"
 }

@@ -1,9 +1,9 @@
 {
-    "fetched_at": "2026-11-28T11:10:30-03:00",
+    "fetched_at": "2026-11-28T15:15:31-03:00",
     "current": {
-        "temperature": 21.5,
-        "code": 81,
-        "time": "2026-11-28T11:00"
+        "temperature": 24.6,
+        "code": 2,
+        "time": "2026-11-28T15:15"
     },
     "daily": [
         {
@@ -11,7 +11,7 @@
             "max": 25.1,
             "min": 17.1,
             "rain": 26.1,
-            "rain_probability": 94,
+            "rain_probability": 100,
             "code": 81
         },
         {
@@ -19,7 +19,7 @@
             "max": 26.2,
             "min": 18.5,
             "rain": 1.1,
-            "rain_probability": 51,
+            "rain_probability": 75,
             "code": 51
         },
         {
@@ -27,7 +27,7 @@
             "max": 25,
             "min": 18.4,
             "rain": 3.3,
-            "rain_probability": 82,
+            "rain_probability": 89,
             "code": 55
         }
     ]
