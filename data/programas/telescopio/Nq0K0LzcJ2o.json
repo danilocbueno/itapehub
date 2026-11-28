@@ -6,6 +6,87 @@
     "date": "2026-11-27",
     "seconds": 5520,
     "found_at": "2026-11-27T16:29:27-03:00",
-    "attempts": 0,
-    "error": "gemini-3.5-flash-lite agentic: HTTP 503: gemini-3.5-flash-lite is currently experiencing high demand, spikes in demand are usually temporary. Please try again later. | gemini-3.5-flash-lite static: HTTP 503: gemini-3.5-flash-lite is currently experiencing high demand, spikes in demand are usually temporary. Please try again later."
+    "attempts": 1,
+    "article": {
+        "titulo": "Projeto de filme sobre Júlio Prestes em Itapetininga vai ao Uruguai",
+        "linha_fina": "Cineastas apresentam produção no Ventana Sul com apoio do Sebrae; UIPA anuncia abertura de novas vagas para a Corrida Caramelo Running.",
+        "lide": "No programa Telescópio, da TV Itapê, de sexta-feira (27), cineastas de Itapetininga detalharam a apresentação de um projeto de longa-metragem sobre Júlio Prestes no evento internacional Ventana Sul, no Uruguai. No mesmo programa, representantes da UIPA divulgaram os preparativos para a Corrida Caramelo Running, em prol da causa animal.",
+        "blocos": [
+            {
+                "intertitulo": "Projeto Internacional",
+                "paragrafos": [
+                    "Segundo o cineasta e presidente da ACACI, o projeto de longa-metragem de ficção sobre o fatídico ano de 1930 e a eleição de Júlio Prestes foi selecionado pelo Sebrae para participar da missão internacional Ventana Sul, no Uruguai. O filme aborda os acontecimentos históricos a partir da perspectiva de cidadãos comuns da época, como uma cozinheira, um jornalista e um trabalhador da fazenda.",
+                    "De acordo com a produtora executiva, a participação na missão conta com mentoria e rodadas de negócios com players do mercado audiovisual, visando captação de recursos e coprodução internacional. O produtor audiovisual e roteirista destacou que a iniciativa resgata a memória do único presidente eleito democraticamente que foi impedido de tomar posse, valorizando a história local com impacto nacional."
+                ]
+            },
+            {
+                "intertitulo": "Corrida Caramelo",
+                "paragrafos": [
+                    "A presidente da UIPA informou que a Corrida e Cãominhada Caramelo Running, etapa final do circuito Black Running prevista para o dia 20 de dezembro, já ultrapassou 800 inscritos. A retirada dos kits ocorre mediante doação de ração para os animais acolhidos pela entidade.",
+                    "Voluntários presentes no programa destacaram que, devido à alta procura, haverá uma abertura especial de novas inscrições limitadas durante o fim de semana. O evento coincide com o Dezembro Verde, mês nacional de conscientização contra o abandono de animais."
+                ]
+            }
+        ],
+        "fechamento": "Interessados em participar da Corrida Caramelo Running podem conferir as orientações de inscrição e doação nas redes sociais da UIPA e da organização do evento.",
+        "participantes": [
+            {
+                "nome": "Fábio Miranda",
+                "papel": "apresentador"
+            },
+            {
+                "nome": "Canda",
+                "papel": "cineasta e presidente da ACACI"
+            },
+            {
+                "nome": "Gabo Nunes",
+                "papel": "produtora executiva"
+            },
+            {
+                "nome": "José Ricci",
+                "papel": "produtor audiovisual e roteirista"
+            },
+            {
+                "nome": "Fernanda Nery",
+                "papel": "presidente da UIPA"
+            },
+            {
+                "nome": "",
+                "papel": "voluntária da UIPA"
+            },
+            {
+                "nome": "",
+                "papel": "voluntário da UIPA"
+            }
+        ],
+        "momentos": [
+            {
+                "inicio": "08:15",
+                "segundos": 495,
+                "assunto": "Conferência municipal de cultura e notícias locais"
+            },
+            {
+                "inicio": "15:45",
+                "segundos": 945,
+                "assunto": "Apresentação do projeto de filme sobre Júlio Prestes no Uruguai"
+            },
+            {
+                "inicio": "53:00",
+                "segundos": 3180,
+                "assunto": "Articulação da Film Commission e reunião com a prefeitura"
+            },
+            {
+                "inicio": "1:07:15",
+                "segundos": 4035,
+                "assunto": "Divulgação da Corrida Caramelo Running e ações da UIPA"
+            },
+            {
+                "inicio": "1:22:15",
+                "segundos": 4935,
+                "assunto": "Orientações sobre inscrições e apoio à causa animal"
+            }
+        ],
+        "omitidos": []
+    },
+    "written_by": "gemini:gemini-3.5-flash-lite agentic",
+    "written_at": "2026-11-28T11:10:52-03:00"
 }
