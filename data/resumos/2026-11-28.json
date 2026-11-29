@@ -1,0 +1,98 @@
+{
+    "date": "2026-11-28",
+    "attempts": 1,
+    "kind": "ia",
+    "article": {
+        "titulo": "Alerta de tempestade marca o fim de semana; cidade divulga atrações de Natal",
+        "linha_fina": "Defesa Civil aponta risco de ventos fortes e alagamentos, enquanto a Praça Peixoto Gomide se prepara para receber a programação do Natal Encantado.",
+        "lide": "Neste sábado (28), Itapetininga registrou alerta da Defesa Civil para tempestades e riscos de alagamentos. No setor cultural, a Prefeitura anunciou as atrações que vão integrar o Natal Encantado na Praça Peixoto Gomide.",
+        "blocos": [
+            {
+                "intertitulo": "Clima e Alerta",
+                "paragrafos": [
+                    "Itapetininga e região estão sob alerta da Defesa Civil para tempestades neste sábado (28). A previsão indica risco de raios, ventos fortes, granizo e alagamentos, com chuvas que devem continuar também no domingo."
+                ],
+                "noticias": [
+                    "n4"
+                ]
+            },
+            {
+                "intertitulo": "Natal Encantado",
+                "paragrafos": [
+                    "A Praça Peixoto Gomide vai receber a programação do “Natal Encantado” em Itapetininga. A iniciativa contará com dezenas de atrações, reunindo música, dança, teatro, cinema, artesanato e gastronomia para toda a família."
+                ],
+                "noticias": [
+                    "n1"
+                ]
+            },
+            {
+                "intertitulo": "Segurança",
+                "paragrafos": [
+                    "Um homem de 30 anos foi preso, conforme informou a Polícia Civil, suspeito de matar o padrasto da companheira. O caso ocorreu na madrugada do dia 18 de novembro, no bairro Vila Arruda."
+                ],
+                "noticias": [
+                    "n2"
+                ]
+            }
+        ]
+    },
+    "news": [
+        {
+            "id": "n1",
+            "title": "Programação do “Natal Encantado” em Itapetininga terá dezenas de atrações na Praça Peixoto Gomide",
+            "summary": "A Praça Peixoto Gomide será novamente o palco de uma programação mais que especial no “Natal Encantado” em Itapetininga, reunindo música, dança, teatro, cimena, artesanato, gastronomia e atrações para toda a família.",
+            "url": "https://www.itapetininga.sp.gov.br/noticia/11076/programacao-do-natal-encantado-em-itapetininga-tera-dezenas-de-atracoes-na-praca-peixoto-gomide/",
+            "image": "https://www.itapetininga.sp.gov.br/admin/globalarq/noticia/noticia/651_366/d1d1a3a34be8f911372e9cd8991186f4.webp",
+            "sources": [
+                "Prefeitura"
+            ],
+            "time": "15:15"
+        },
+        {
+            "id": "n2",
+            "title": "Homem é preso suspeito de matar padrasto da companheira em Itapetininga",
+            "summary": "Um homem de 30 anos foi preso nesta quinta-feira, 26 de novembro, suspeito de matar o padrasto da companheira, de 31 anos, no bairro Vila Arruda, em Itapetininga (SP). Segundo a Polícia Civil, o crime aconteceu na madrugada de 18 de…",
+            "url": "https://jornalpanoramico.com.br/homem-e-preso-suspeito-de-matar-padrasto-da-companheira-em-itapetininga/",
+            "image": "https://jornalpanoramico.com.br/wp-content/uploads/2025/10/daniel_gouveia-1560170.jpg",
+            "sources": [
+                "Panorâmico"
+            ],
+            "time": "12:15"
+        },
+        {
+            "id": "n3",
+            "title": "Má postura no celular e computador pode causar dores e 'pescoço de texto'; veja como prevenir",
+            "summary": "O programador Renan Diniz, de 20 anos, morador de Itapetininga (SP), afirma que já sente os efeitos da rotina em frente ao computador, que o mantém conectado por várias horas ao longo do dia. \"Desde a hora em que acordo, já uso o celular…",
+            "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/11/28/ma-postura-no-celular-e-computador-pode-causar-dores-e-pescoco-de-texto-veja-como-prevenir.ghtml",
+            "image": "https://s2-g1.glbimg.com/QDF19FLmOHZZGYlB1WmXeLYnr1E=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/H/P/mKieksSdWM1dfhU0YBBA/sor-postura-celular-131126.transfer-frame-3002.jpeg",
+            "sources": [
+                "g1"
+            ],
+            "time": "12:06"
+        },
+        {
+            "id": "n4",
+            "title": "Sorocaba, Jundiaí e Itapetininga têm chuva e alerta para tempestades neste sábado",
+            "summary": "Defesa Civil alerta para risco de raios, ventos fortes, granizo e alagamentos; previsão indica chuva também no domingo",
+            "url": "https://www.tvsmais.com.br/sorocaba-jundiai-e-itapetininga-tem-chuva-e-alerta-para-tempestades-neste-sabado/",
+            "image": "https://www.tvsmais.com.br/wp-content/uploads/2026/11/Sorocaba-Jundiai-e-Itapetininga-tem-previsao-de-chuva-e-alerta-para-tempestades-neste-sabado.jpg",
+            "sources": [
+                "TVS+"
+            ],
+            "time": "09:51"
+        },
+        {
+            "id": "n5",
+            "title": "Com mais de 10 mil discos, comerciante explica rotina e como 'garimpar' bons títulos: 'Olhar um por um'",
+            "summary": "Mas como um colecionador consegue reunir um acervo tão diferenciado e que capaz de agradar \"todas as tribos\"? Como os discos, muitas vezes fragéis, são conservados sem fazer com que o tempo comprometa a qualidade do som? Como os vinis são…",
+            "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/11/28/com-mais-de-10-mil-discos-comerciante-explica-rotina-e-como-garimpar-bons-titulos-olhar-um-por-um.ghtml",
+            "image": "https://s2-g1.glbimg.com/KjhugTn7jO7mngUa7D3KirqPvV0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/y/H/vMQg0ZTOieAGZiXbQu4Q/img-0182-1-.jpg",
+            "sources": [
+                "g1"
+            ],
+            "time": "08:00"
+        }
+    ],
+    "written_by": "gemini:gemini-3.5-flash-lite",
+    "written_at": "2026-11-29T04:36:35-03:00"
+}
