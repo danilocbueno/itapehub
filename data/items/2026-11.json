@@ -1,5 +1,29 @@
 [
     {
+        "id": "c69ecc6ddccc1ec2",
+        "source": "tvsmais",
+        "url": "https://www.tvsmais.com.br/natal-encantado-de-itapetininga-comeca-quinta-com-roda-gigante-e-shows-gratuitos/",
+        "title": "Natal Encantado de Itapetininga começa quinta com roda-gigante e shows gratuitos",
+        "summary": "Evento será realizado de 3 a 23 de dezembro, na Praça Peixoto Gomide, com música, dança, teatro e opções de lazer para toda a família",
+        "image": "https://www.tvsmais.com.br/wp-content/uploads/2021/12/decoracao-natal.jpg",
+        "published_at": "2026-11-29T13:08:00-03:00",
+        "collected_at": "2026-11-29T15:42:21-03:00",
+        "cluster": "c69ecc6ddccc1ec2",
+        "hidden": false
+    },
+    {
+        "id": "d5d98c062176ea2e",
+        "source": "g1",
+        "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/11/29/pat-de-itapetininga-tem-324-vagas-de-emprego-disponiveis-a-partir-de-segunda-feira-veja-oportunidades.ghtml",
+        "title": "PAT de Itapetininga tem 324 vagas de emprego disponíveis a partir de segunda-feira; veja oportunidades",
+        "summary": "O Posto de Atendimento ao Trabalhador (PAT) oferece, nesta segunda-feira (30), 324 vagas de emprego em Itapetininga (SP). Ao todo, 152 vagas abertas exigem experiência prévia, enquanto 108 não precisam de comprovação de atuação anterior. A…",
+        "image": "https://s2-g1.glbimg.com/D0pT2oXOi4VjaiRl_D91jUMYUDQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/8/J/j1iUOQTaamuVLKV0Vpcw/image-9-.jpg",
+        "published_at": "2026-11-29T11:44:06-03:00",
+        "collected_at": "2026-11-29T15:42:21-03:00",
+        "cluster": "fa733e07ff12b81f",
+        "hidden": false
+    },
+    {
         "id": "97c00da644d4796d",
         "source": "tvsmais",
         "url": "https://www.tvsmais.com.br/sorocaba-e-itapetininga-somam-mais-de-640-vagas-de-emprego-nesta-segunda-feira-30/",
