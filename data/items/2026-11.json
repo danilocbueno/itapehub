@@ -1,5 +1,65 @@
 [
     {
+        "id": "97c00da644d4796d",
+        "source": "tvsmais",
+        "url": "https://www.tvsmais.com.br/sorocaba-e-itapetininga-somam-mais-de-640-vagas-de-emprego-nesta-segunda-feira-30/",
+        "title": "Sorocaba e Itapetininga somam mais de 640 vagas de emprego nesta segunda-feira (30)",
+        "summary": "Oportunidades incluem vagas com e sem experiência, estágio, jovem aprendiz e postos para pessoas com deficiência",
+        "image": "https://www.tvsmais.com.br/wp-content/uploads/2025/12/formato-site-8.jpg",
+        "published_at": "2026-11-29T11:01:00-03:00",
+        "collected_at": "2026-11-29T11:13:25-03:00",
+        "cluster": "fa733e07ff12b81f",
+        "hidden": false
+    },
+    {
+        "id": "28a0854b549476f3",
+        "source": "panoramico",
+        "url": "https://jornalpanoramico.com.br/natal-encantado-comeca-em-3-de-dezembro-com-atracoes-gratuitas-em-itapetininga/",
+        "title": "Natal Encantado começa em 3 de dezembro com atrações gratuitas em Itapetininga",
+        "summary": "Evento será realizado na Praça Peixoto Gomide até o dia 23 de dezembro e terá shows, teatro, dança, roda-gigante e carrossel. O Natal Encantado 2026 começa na próxima quinta-feira, 03 de dezembro, em Itapetininga (SP), com uma programação…",
+        "image": "https://jornalpanoramico.com.br/wp-content/uploads/2025/02/original_Novas-atracoes-sao-confirmadas-no-Natal-Encantado-em-Itapetininga.jpg",
+        "published_at": "2026-11-29T10:25:56-03:00",
+        "collected_at": "2026-11-29T11:13:25-03:00",
+        "cluster": "28a0854b549476f3",
+        "hidden": false
+    },
+    {
+        "id": "6ee49a3a22df8a63",
+        "source": "panoramico",
+        "url": "https://jornalpanoramico.com.br/homem-e-preso-suspeito-de-perseguir-ameacar-e-divulgar-imagens-intimas-de-mulher-em-itapetininga/",
+        "title": "Homem é preso suspeito de perseguir, ameaçar e divulgar imagens íntimas de mulher em Itapetininga",
+        "summary": "Um homem investigado por perseguir, ameaçar e divulgar imagens íntimas de uma mulher foi preso nesta sexta-feira, 27 de novembro, em uma comunidade na zona sul de São Paulo. Segundo a Polícia Civil, ele estava escondido na capital paulista…",
+        "image": "https://jornalpanoramico.com.br/wp-content/uploads/2025/10/daniel_gouveia-1560170.jpg",
+        "published_at": "2026-11-29T10:19:43-03:00",
+        "collected_at": "2026-11-29T11:13:25-03:00",
+        "cluster": "6ee49a3a22df8a63",
+        "hidden": false
+    },
+    {
+        "id": "c4dad7c0dc1a045d",
+        "source": "panoramico",
+        "url": "https://jornalpanoramico.com.br/pat-de-itapetininga-oferece-324-vagas-de-emprego-nesta-segunda-feira-2/",
+        "title": "PAT de Itapetininga oferece 324 vagas de emprego nesta segunda-feira",
+        "summary": "O Posto de Atendimento ao Trabalhador (PAT) de Itapetininga disponibiliza 324 vagas de emprego nesta segunda-feira, dia 30 de novembro. As oportunidades estão distribuídas entre candidatos com e sem experiência, jovens aprendizes…",
+        "image": "https://assets.mktnaweb.com/accounts/2021/11/12/171464/pictures/7225/original_PAT%2027%20NOV.png?1795801859",
+        "published_at": "2026-11-29T10:11:07-03:00",
+        "collected_at": "2026-11-29T11:13:25-03:00",
+        "cluster": "fa733e07ff12b81f",
+        "hidden": false
+    },
+    {
+        "id": "bb6b719fff7e4019",
+        "source": "g1",
+        "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/11/29/dia-da-onca-pintada-orgaos-ambientais-unem-esforcos-para-proteger-maior-felino-das-americas.ghtml",
+        "title": "Dia da Onça-Pintada: órgãos ambientais unem esforços para proteger maior felino das Américas",
+        "summary": "Neste domingo (29), é celebrado o Dia Nacional da Onça-Pintada, data oficializada em 2018 pelo Ministério do Meio Ambiente para reconhecer a espécie como Símbolo Brasileiro da Conservação da Biodiversidade. Para combater essas ameaças, a…",
+        "image": "https://s2-g1.glbimg.com/ZjwhlgdfzZNjB35MBQMI6HNdxhE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/t/T/NwECPMQkawi75FD8YRJg/whatsapp-image-2026-11-27-at-14.01.02.jpeg",
+        "published_at": "2026-11-29T08:00:00-03:00",
+        "collected_at": "2026-11-29T11:13:25-03:00",
+        "cluster": "bb6b719fff7e4019",
+        "hidden": false
+    },
+    {
         "id": "7a25639a528c9d84",
         "source": "prefeitura",
         "url": "https://www.itapetininga.sp.gov.br/noticia/11076/programacao-do-natal-encantado-em-itapetininga-tera-dezenas-de-atracoes-na-praca-peixoto-gomide/",
