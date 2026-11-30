@@ -1,0 +1,93 @@
+{
+    "date": "2026-11-29",
+    "attempts": 1,
+    "kind": "ia",
+    "article": {
+        "titulo": "Natal Encantado começa em dezembro; homem é preso por perseguição",
+        "linha_fina": "Praça Peixoto Gomide terá roda-gigante e atrações gratuitas; Polícia Civil prende investigado por divulgar imagens íntimas.",
+        "lide": "Neste domingo (29), a cidade se prepara para a chegada do Natal Encantado, que começa na próxima quinta-feira (3) com atrações gratuitas na Praça Peixoto Gomide. Além disso, a segurança pública registrou a prisão de um homem na capital paulista por perseguição e divulgação de imagens íntimas.",
+        "blocos": [
+            {
+                "intertitulo": "Natal Encantado",
+                "paragrafos": [
+                    "A partir da próxima quinta-feira (3), a Praça Peixoto Gomide recebe a programação do Natal Encantado em Itapetininga.",
+                    "O evento gratuito segue até o dia 23 de dezembro, reunindo opções como roda-gigante, carrossel, shows musicais, teatro e dança para toda a família."
+                ],
+                "noticias": [
+                    "n1",
+                    "n2",
+                    "n3"
+                ]
+            },
+            {
+                "intertitulo": "Prisão em São Paulo",
+                "paragrafos": [
+                    "Um homem investigado por perseguir, ameaçar e divulgar imagens íntimas de uma mulher foi preso em uma comunidade na zona sul de São Paulo.",
+                    "Segundo a Polícia Civil, o suspeito estava escondido na capital paulista."
+                ],
+                "noticias": [
+                    "n4"
+                ]
+            }
+        ]
+    },
+    "news": [
+        {
+            "id": "n1",
+            "title": "'Natal Encantado' reúne música, teatro, cinema e roda-gigante gratuita em Itapetininga; confira a programação",
+            "summary": "A Prefeitura de Itapetininga (SP) divulgou as primeiras atrações do Natal Encantado, que ocorrerá entre os dias 3 e 23 de dezembro, na Praça Peixoto Gomide. O evento é gratuito e reúne diferentes tipos de atrações. Entre as novidades da…",
+            "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/11/29/natal-encantado-reune-musica-teatro-cinema-e-roda-gigante-gratuita-em-itapetininga-confira-a-programacao.ghtml",
+            "image": "https://s2-g1.glbimg.com/INQf0y9rLcTd-tJEIoGzWMdPVwA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/e/g/KwAgHESlKoeltwGAxbcg/natal-itape.jpg",
+            "sources": [
+                "g1"
+            ],
+            "time": "18:45"
+        },
+        {
+            "id": "n2",
+            "title": "Natal Encantado de Itapetininga começa quinta com roda-gigante e shows gratuitos",
+            "summary": "Evento será realizado de 3 a 23 de dezembro, na Praça Peixoto Gomide, com música, dança, teatro e opções de lazer para toda a família",
+            "url": "https://www.tvsmais.com.br/natal-encantado-de-itapetininga-comeca-quinta-com-roda-gigante-e-shows-gratuitos/",
+            "image": "https://www.tvsmais.com.br/wp-content/uploads/2021/12/decoracao-natal.jpg",
+            "sources": [
+                "TVS+"
+            ],
+            "time": "13:08"
+        },
+        {
+            "id": "n3",
+            "title": "Natal Encantado começa em 3 de dezembro com atrações gratuitas em Itapetininga",
+            "summary": "Evento será realizado na Praça Peixoto Gomide até o dia 23 de dezembro e terá shows, teatro, dança, roda-gigante e carrossel. O Natal Encantado 2026 começa na próxima quinta-feira, 03 de dezembro, em Itapetininga (SP), com uma programação…",
+            "url": "https://jornalpanoramico.com.br/natal-encantado-comeca-em-3-de-dezembro-com-atracoes-gratuitas-em-itapetininga/",
+            "image": "https://jornalpanoramico.com.br/wp-content/uploads/2025/02/original_Novas-atracoes-sao-confirmadas-no-Natal-Encantado-em-Itapetininga.jpg",
+            "sources": [
+                "Panorâmico"
+            ],
+            "time": "10:25"
+        },
+        {
+            "id": "n4",
+            "title": "Homem é preso suspeito de perseguir, ameaçar e divulgar imagens íntimas de mulher em Itapetininga",
+            "summary": "Um homem investigado por perseguir, ameaçar e divulgar imagens íntimas de uma mulher foi preso nesta sexta-feira, 27 de novembro, em uma comunidade na zona sul de São Paulo. Segundo a Polícia Civil, ele estava escondido na capital paulista…",
+            "url": "https://jornalpanoramico.com.br/homem-e-preso-suspeito-de-perseguir-ameacar-e-divulgar-imagens-intimas-de-mulher-em-itapetininga/",
+            "image": "https://jornalpanoramico.com.br/wp-content/uploads/2025/10/daniel_gouveia-1560170.jpg",
+            "sources": [
+                "Panorâmico"
+            ],
+            "time": "10:19"
+        },
+        {
+            "id": "n5",
+            "title": "Dia da Onça-Pintada: órgãos ambientais unem esforços para proteger maior felino das Américas",
+            "summary": "Neste domingo (29), é celebrado o Dia Nacional da Onça-Pintada, data oficializada em 2018 pelo Ministério do Meio Ambiente para reconhecer a espécie como Símbolo Brasileiro da Conservação da Biodiversidade. Para combater essas ameaças, a…",
+            "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/11/29/dia-da-onca-pintada-orgaos-ambientais-unem-esforcos-para-proteger-maior-felino-das-americas.ghtml",
+            "image": "https://s2-g1.glbimg.com/ZjwhlgdfzZNjB35MBQMI6HNdxhE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/t/T/NwECPMQkawi75FD8YRJg/whatsapp-image-2026-11-27-at-14.01.02.jpeg",
+            "sources": [
+                "g1"
+            ],
+            "time": "08:00"
+        }
+    ],
+    "written_by": "gemini:gemini-3.5-flash-lite",
+    "written_at": "2026-11-30T05:34:38-03:00"
+}
