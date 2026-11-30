@@ -1,5 +1,65 @@
 [
     {
+        "id": "b7ca4ebbcbb494cc",
+        "source": "correio",
+        "url": "https://correiodeitapetininga.com.br/noticia/80911/roda-gigante-carrossel-e-shows-integram-programacao-do-natal-encantado-em-itapetininga",
+        "title": "Roda-gigante, carrossel e shows integram programação do Natal Encantado em Itapetininga",
+        "summary": "A programação do Natal Encantado de Itapetininga começa na próxima quinta-feira, dia 3 de dezembro, na Praça Peixoto Gomide, com atrações gratuitas para diferen...",
+        "image": "https://correiodeitapetininga.com.br/api/share-image/report/80911?v=Banner_2a603ca1-65a8-4da0-8a6b-978542ed52cc_20261130155639.jpg",
+        "published_at": "2026-11-30T12:46:53-03:00",
+        "collected_at": "2026-11-30T13:52:54-03:00",
+        "cluster": "d47329d329b9b8c7",
+        "hidden": false
+    },
+    {
+        "id": "d4d368d33f0a1a83",
+        "source": "g1",
+        "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/11/30/professor-registra-lua-jupiter-marte-e-estrela-no-interior-de-sp-bela-configuracao-celeste.ghtml",
+        "title": "Professor registra Lua, Júpiter, Marte e estrela no interior de SP: 'Bela configuração celeste'",
+        "summary": "🔎 O apulso acontece quando dois astros apresentam uma pequena separação angular quando observados da Terra. Na ocasião, a Lua passou a aproximadamente 1°09' ao sul de Júpiter. Os dois estavam posicionados na direção da constelação de Leão…",
+        "image": "https://s2-g1.glbimg.com/PtO2VSarMHlKVQ5rpa_gm4JawYk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/u/A/xbpGJgSPCDzJckdYAGmg/whatsapp-image-2026-11-30-at-10.27.31.jpeg",
+        "published_at": "2026-11-30T11:46:15-03:00",
+        "collected_at": "2026-11-30T13:52:54-03:00",
+        "cluster": "d4d368d33f0a1a83",
+        "hidden": false
+    },
+    {
+        "id": "f8e277b30aa33560",
+        "source": "correio",
+        "url": "https://correiodeitapetininga.com.br/noticia/80909/banda-sinfonica-do-ifsp-itapetininga-e-campea-em-duas-modalidades-no-campeonato-nacional-de-bandas",
+        "title": "Banda Sinfônica do IFSP Itapetininga é campeã em duas modalidades no Campeonato Nacional de Bandas",
+        "summary": "A Banda Sinfônica do Instituto Federal de São Paulo – Campus Itapetininga (BSIFSP) encerrou sua participação no Campeonato Nacional de Bandas e Fanfarras de 202...",
+        "image": "https://correiodeitapetininga.com.br/api/share-image/report/80909?v=Banner_d91fc61c-fe1d-4dea-ba56-7fa01d166a12_20261130132054.jpg",
+        "published_at": "2026-11-30T11:45:00-03:00",
+        "collected_at": "2026-11-30T13:52:54-03:00",
+        "cluster": "f8e277b30aa33560",
+        "hidden": false
+    },
+    {
+        "id": "b8e0486e9be3d8e2",
+        "source": "correio",
+        "url": "https://correiodeitapetininga.com.br/noticia/80910/seduc-anuncia-concurso-com-5-mil-vagas-para-professores",
+        "title": "Seduc anuncia concurso com 5 mil vagas para professores",
+        "summary": "A Secretaria da Educação do Estado de São Paulo (Seduc-SP) abriu as inscrições para o concurso público destinado à contratação de cinco mil professores efetivos...",
+        "image": "https://correiodeitapetininga.com.br/api/share-image/report/80910?v=Banner_9f39896c-e41d-4d4e-a258-3d615e6fb7f8_20261130135219.jpg",
+        "published_at": "2026-11-30T10:31:12-03:00",
+        "collected_at": "2026-11-30T13:52:54-03:00",
+        "cluster": "b8e0486e9be3d8e2",
+        "hidden": false
+    },
+    {
+        "id": "cc9be4dfc84bce23",
+        "source": "g1",
+        "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/11/30/sem-diagnostico-familia-luta-por-transferencia-de-bebe-internada-ha-dois-meses-em-sorocaba.ghtml",
+        "title": "Sem diagnóstico, família luta por transferência de bebê internada há dois meses em Sorocaba",
+        "summary": "As bebês nasceram prematuras no dia 31 de agosto, data que também marcou o início da luta de Maria Stella de Oliveira Queiroz da Silva. A família, que é de Itapetininga (SP), deseja que o diagnóstico e a especialidade do caso sejam…",
+        "image": "https://s2-g1.glbimg.com/5TzZxObUa6KZT32pGBGGvBnVEiU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/m/C/VAiyLSTAmEECmAAqGWqg/bebe-5-.jpg",
+        "published_at": "2026-11-30T07:30:29-03:00",
+        "collected_at": "2026-11-30T13:52:54-03:00",
+        "cluster": "cc9be4dfc84bce23",
+        "hidden": false
+    },
+    {
         "id": "d47329d329b9b8c7",
         "source": "g1",
         "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/11/29/natal-encantado-reune-musica-teatro-cinema-e-roda-gigante-gratuita-em-itapetininga-confira-a-programacao.ghtml",
