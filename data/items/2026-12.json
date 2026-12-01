@@ -1,0 +1,50 @@
+[
+    {
+        "id": "78defccc33cc8429",
+        "source": "prefeitura",
+        "url": "https://www.itapetininga.sp.gov.br/noticia/11082/tarde-de-historias-ultrapassa-fronteiras-e-recebe-reconhecimento-das-criadoras-de-obra-literaria/",
+        "title": "Tarde de Histórias ultrapassa fronteiras e recebe reconhecimento das criadoras de obra literária",
+        "summary": "A 5ª edição da Tarde de Histórias, realizada pela Biblioteca Comunitária, ganhou uma repercussão muito especial nas redes sociais e chegou até as próprias criadoras da obra apresentada.",
+        "image": "https://www.itapetininga.sp.gov.br/admin/globalarq/noticia/noticia/651_366/57df3340a6373e685ec1585b4f2eb260.webp",
+        "published_at": "2026-12-01T13:11:49-03:00",
+        "collected_at": "2026-12-01T13:11:49-03:00",
+        "cluster": "78defccc33cc8429",
+        "hidden": false
+    },
+    {
+        "id": "ab7b026ab7caaa26",
+        "source": "correio",
+        "url": "https://correiodeitapetininga.com.br/noticia/80914/atletas-de-itapetininga-conquistam-22-medalhas-no-campeonato-estadual-de-badminton",
+        "title": "Atletas de Itapetininga conquistam 22 medalhas no Campeonato Estadual de Badminton",
+        "summary": "Atletas de badminton de Itapetininga conquistaram 22 medalhas, sendo seis de ouro, nove de prata e sete de bronze, na última etapa do Campeonato Estadual da mod...",
+        "image": "https://correiodeitapetininga.com.br/api/share-image/report/80914?v=Banner_3b63e273-aeb2-41e9-8fe2-4bcfd4759126_20261201144340.jpg",
+        "published_at": "2026-12-01T11:40:40-03:00",
+        "collected_at": "2026-12-01T13:11:49-03:00",
+        "cluster": "413ee398e5a08919",
+        "hidden": false
+    },
+    {
+        "id": "34d15f795f3e4b0e",
+        "source": "correio",
+        "url": "https://correiodeitapetininga.com.br/noticia/80913/escola-estadual-de-itapetininga-busca-familias-para-receber-intercambistas-em-2027",
+        "title": "Escola estadual de Itapetininga busca famílias para receber intercambistas em 2027",
+        "summary": "A Escola Estadual Adherbal de Paula Ferreira, em Itapetininga, está em busca de famílias interessadas em acolher voluntariamente estudantes estrangeiros durante...",
+        "image": "https://correiodeitapetininga.com.br/api/share-image/report/80913?v=Banner_cc903456-3351-485e-9828-c497659102bc_20261201135345.jpg",
+        "published_at": "2026-12-01T10:52:53-03:00",
+        "collected_at": "2026-12-01T13:11:49-03:00",
+        "cluster": "34d15f795f3e4b0e",
+        "hidden": false
+    },
+    {
+        "id": "6be4f3b72e588708",
+        "source": "jornal",
+        "url": "https://www.jornaldeitapetininga.com.br/noticias/nota-de-falecimento-natali-caroline-antunes-de-almeida",
+        "title": "Nota de falecimento: Natali Caroline Antunes de Almeida",
+        "summary": "Natali Caroline Antunes de Almeida, de 30 anos, faleceu nesta terça-feira, 1º de dezembro de 2026, às 0h42, em Itapetininga (SP). Casada com Lucas Antonio Lobo de Souza, Natali era filha de Claudinei Antunes de Almeida e Renata Antunes…",
+        "image": "https://www.jornaldeitapetininga.com.br/arquivos_personalizados/uploads/noticias/fotos/nota-de-falecimento-natali-caroline-antunes-de-almeida-30287d8eac.png",
+        "published_at": "2026-12-01T08:00:19-03:00",
+        "collected_at": "2026-12-01T13:11:49-03:00",
+        "cluster": "6be4f3b72e588708",
+        "hidden": false
+    }
+]

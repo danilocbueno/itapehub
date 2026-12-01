@@ -1,0 +1,186 @@
+{
+    "date": "2026-11-30",
+    "attempts": 1,
+    "kind": "ia",
+    "article": {
+        "titulo": "Atletas conquistam 22 medalhas no badminton; Prefeitura abre vagas no PAT",
+        "linha_fina": "Itapetininga registra títulos no esporte e na cultura, além de novas oportunidades de emprego nesta segunda-feira (30).",
+        "lide": "Nesta segunda-feira (30), Itapetininga teve destaque com conquistas expressivas no esporte e em competições de bandas. A cidade também registrou anúncios de vagas de emprego e interdições em rodovia.",
+        "blocos": [
+            {
+                "intertitulo": "Esporte e Conquistas",
+                "paragrafos": [
+                    "Os atletas de badminton de Itapetininga conquistaram 22 medalhas na última etapa do Campeonato Estadual, sendo seis de ouro, nove de prata e sete de bronze.",
+                    "O Campeonato Municipal Varzeano encerrou suas disputas com os títulos do Nova Baixada na 1ª Divisão, do Nostravamos na 2ª Divisão e do Roma na categoria Municipal."
+                ],
+                "noticias": [
+                    "n1",
+                    "n2",
+                    "n4",
+                    "n5"
+                ]
+            },
+            {
+                "intertitulo": "Emprego e Educação",
+                "paragrafos": [
+                    "O Posto de Atendimento ao Trabalhador (PAT) de Itapetininga disponibiliza 361 vagas de emprego em diferentes áreas. Além disso, a Prefeitura abriu processo seletivo para 80 bolsistas no programa Mãos à Obra.",
+                    "A Banda Sinfônica do Instituto Federal de São Paulo, campus Itapetininga, conquistou o título em duas modalidades no Campeonato Nacional de Bandas e Fanfarras."
+                ],
+                "noticias": [
+                    "n3",
+                    "n7",
+                    "n10"
+                ]
+            },
+            {
+                "intertitulo": "Trânsito e Obras",
+                "paragrafos": [
+                    "Obras na Rodovia Raposo Tavares provocam interdições de faixas e acostamentos, contando com serviços noturnos de pavimentação nas alças de acesso no município."
+                ],
+                "noticias": [
+                    "n6"
+                ]
+            }
+        ]
+    },
+    "news": [
+        {
+            "id": "n1",
+            "title": "Atletas de badminton de Itapetininga conquistam 22 medalhas em etapa do Campeonato Estadual",
+            "summary": "Os atletas de badminton de Itapetininga conquistaram 22 medalhas, sendo seis de ouro, nove de prata e sete de bronze, na última etapa do Campeonato Estadual da modalidade, realizada nos dias 28 e 29 de novembro, no Ginásio Poliesportivo…",
+            "url": "https://jornalpanoramico.com.br/atletas-de-badminton-de-itapetininga-conquistam-22-medalhas-em-etapa-do-campeonato-estadual/",
+            "image": "https://jornalpanoramico.com.br/wp-content/uploads/2026/11/original_WhatsApp-Image-2026-11-30-at-16.33.14.jpeg",
+            "sources": [
+                "Panorâmico",
+                "Prefeitura",
+                "Correio"
+            ],
+            "time": "18:39"
+        },
+        {
+            "id": "n2",
+            "title": "Nova Baixada, Nostravamos e Roma conquistam títulos do Campeonato Varzeano de Itapetininga",
+            "summary": "O Nova Baixada conquistou o título da 1ª Divisão do Campeonato Municipal Varzeano de Itapetininga, enquanto o Nostravamos venceu a 2ª Divisão e o Roma ficou com o título da categoria Municipal. As três finais foram disputadas no último…",
+            "url": "https://jornalpanoramico.com.br/nova-baixada-nostravamos-e-roma-conquistam-titulos-do-campeonato-varzeano-de-itapetininga/",
+            "image": "https://jornalpanoramico.com.br/wp-content/uploads/2026/11/original_WhatsApp-Image-2026-11-30-at-14.54.49-768x1024-1.jpeg",
+            "sources": [
+                "Panorâmico",
+                "Prefeitura"
+            ],
+            "time": "18:20"
+        },
+        {
+            "id": "n3",
+            "title": "Itapetininga inicia dezembro com 361 vagas de emprego no PAT",
+            "summary": "O Posto de Atendimento ao Trabalhador (PAT) de Itapetininga oferece 361 vagas de emprego nesta terça-feira, 1º de dezembro, em diferentes áreas e níveis de escolaridade e experiência. Do total, 138 oportunidades não exigem experiência…",
+            "url": "https://jornalpanoramico.com.br/itapetininga-inicia-dezembro-com-361-vagas-de-emprego-no-pat/",
+            "image": "https://assets.mktnaweb.com/accounts/2021/11/12/171464/pictures/7242/original_PAT%2001%20DEZ.png?1796066765",
+            "sources": [
+                "Panorâmico",
+                "Prefeitura"
+            ],
+            "time": "17:50"
+        },
+        {
+            "id": "n4",
+            "title": "Roma é o Campeão da categoria Municipal do Campeonato Varzeano de Itapetininga",
+            "summary": "O time Roma enfrentou o Horizonte Futebol Clube na Grande Final do Campeonato Municipal Varzeano. A partida foi realizada no Campo do Clube dos Veteranos de Itapetininga, no último domingo dia 29.",
+            "url": "https://www.itapetininga.sp.gov.br/noticia/11079/roma-e-o-campeao-da-categoria-municipal-do-campeonato-varzeano-de-itapetininga/",
+            "image": "https://www.itapetininga.sp.gov.br/admin/globalarq/noticia/noticia/651_366/de32c14d9c9a2d4b9025ab5cf1eb6556.webp",
+            "sources": [
+                "Prefeitura"
+            ],
+            "time": "20:25"
+        },
+        {
+            "id": "n5",
+            "title": "Nova Baixada é o Campeão da 1ª Divisão do Campeonato Varzeano de Itapetininga",
+            "summary": "O time Nova Baixada enfrentou a Associação Atlética Itapetininga na Grande Final do Campeonato Municipal Varzeano. A partida foi realizada no Campo do Clube dos Veteranos de Itapetininga, no último domingo dia 29.",
+            "url": "https://www.itapetininga.sp.gov.br/noticia/11077/nova-baixada-e-o-campeao-da-1-divisao-do-campeonato-varzeano-de-itapetininga/",
+            "image": "https://www.itapetininga.sp.gov.br/admin/globalarq/noticia/noticia/651_366/809298d96b2bba0fe0f7ecd4a477fb4c.webp",
+            "sources": [
+                "Prefeitura"
+            ],
+            "time": "20:25"
+        },
+        {
+            "id": "n6",
+            "title": "Obras na Raposo Tavares interditam faixas em Itapetininga; veja outros trechos com serviços na região",
+            "summary": "Obras em rodovias do sudoeste paulista provocam interdições de faixas e acostamentos nesta semana. Em Itapetininga, os trabalhos na Rodovia Raposo Tavares (SP-270) incluem serviços noturnos de pavimentação nas alças de acesso do…",
+            "url": "https://jornalpanoramico.com.br/obras-na-raposo-tavares-interditam-faixas-em-itapetininga-veja-outros-trechos-com-servicos-na-regiao/",
+            "image": "https://jornalpanoramico.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-30-at-17.37.56.jpeg",
+            "sources": [
+                "Panorâmico"
+            ],
+            "time": "18:06"
+        },
+        {
+            "id": "n7",
+            "title": "Prefeitura de Itapetininga abre 80 vagas para o programa Mãos à Obra com bolsa de R$ 1.050",
+            "summary": "A Prefeitura de Itapetininga abriu processo seletivo para a contratação de 80 bolsistas do programa Mãos à Obra. Os selecionados receberão auxílio mensal de R$...",
+            "url": "https://correiodeitapetininga.com.br/noticia/80912/prefeitura-de-itapetininga-abre-80-vagas-para-o-programa-maos-a-obra-com-bolsa-de-r-1050",
+            "image": "https://correiodeitapetininga.com.br/api/share-image/report/80912?v=Banner_f57c6751-4bd0-40a7-bd71-26cb4e47750f_20261130174426.jpg",
+            "sources": [
+                "Correio"
+            ],
+            "time": "14:42"
+        },
+        {
+            "id": "n8",
+            "title": "Final da Copa dos Comerciários em Itapetininga será em 3 de dezembro",
+            "summary": "Partidas decisivas das séries Ouro e Prata acontecem no Ginásio Ayrton Senna da Silva, com entrada gratuita e doação de bolas para o Fundo Social.",
+            "url": "https://itapehub.com/programas/telescopio/2026-11-30-final-da-copa-dos-comerciarios/",
+            "image": "https://i.ytimg.com/vi/0YbprS6pX44/hqdefault.jpg",
+            "sources": [
+                "TV Itapê · Telescópio"
+            ],
+            "time": "13:03"
+        },
+        {
+            "id": "n9",
+            "title": "Professor registra Lua, Júpiter, Marte e estrela no interior de SP: 'Bela configuração celeste'",
+            "summary": "🔎 O apulso acontece quando dois astros apresentam uma pequena separação angular quando observados da Terra. Na ocasião, a Lua passou a aproximadamente 1°09' ao sul de Júpiter. Os dois estavam posicionados na direção da constelação de Leão…",
+            "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/11/30/professor-registra-lua-jupiter-marte-e-estrela-no-interior-de-sp-bela-configuracao-celeste.ghtml",
+            "image": "https://s2-g1.glbimg.com/PtO2VSarMHlKVQ5rpa_gm4JawYk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/u/A/xbpGJgSPCDzJckdYAGmg/whatsapp-image-2026-11-30-at-10.27.31.jpeg",
+            "sources": [
+                "g1"
+            ],
+            "time": "11:46"
+        },
+        {
+            "id": "n10",
+            "title": "Banda Sinfônica do IFSP Itapetininga é campeã em duas modalidades no Campeonato Nacional de Bandas",
+            "summary": "A Banda Sinfônica do Instituto Federal de São Paulo – Campus Itapetininga (BSIFSP) encerrou sua participação no Campeonato Nacional de Bandas e Fanfarras de 202...",
+            "url": "https://correiodeitapetininga.com.br/noticia/80909/banda-sinfonica-do-ifsp-itapetininga-e-campea-em-duas-modalidades-no-campeonato-nacional-de-bandas",
+            "image": "https://correiodeitapetininga.com.br/api/share-image/report/80909?v=Banner_d91fc61c-fe1d-4dea-ba56-7fa01d166a12_20261130132054.jpg",
+            "sources": [
+                "Correio"
+            ],
+            "time": "11:45"
+        },
+        {
+            "id": "n11",
+            "title": "Seduc anuncia concurso com 5 mil vagas para professores",
+            "summary": "A Secretaria da Educação do Estado de São Paulo (Seduc-SP) abriu as inscrições para o concurso público destinado à contratação de cinco mil professores efetivos...",
+            "url": "https://correiodeitapetininga.com.br/noticia/80910/seduc-anuncia-concurso-com-5-mil-vagas-para-professores",
+            "image": "https://correiodeitapetininga.com.br/api/share-image/report/80910?v=Banner_9f39896c-e41d-4d4e-a258-3d615e6fb7f8_20261130135219.jpg",
+            "sources": [
+                "Correio"
+            ],
+            "time": "10:31"
+        },
+        {
+            "id": "n12",
+            "title": "Sem diagnóstico, família luta por transferência de bebê internada há dois meses em Sorocaba",
+            "summary": "As bebês nasceram prematuras no dia 31 de agosto, data que também marcou o início da luta de Maria Stella de Oliveira Queiroz da Silva. A família, que é de Itapetininga (SP), deseja que o diagnóstico e a especialidade do caso sejam…",
+            "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/11/30/sem-diagnostico-familia-luta-por-transferencia-de-bebe-internada-ha-dois-meses-em-sorocaba.ghtml",
+            "image": "https://s2-g1.glbimg.com/5TzZxObUa6KZT32pGBGGvBnVEiU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/m/C/VAiyLSTAmEECmAAqGWqg/bebe-5-.jpg",
+            "sources": [
+                "g1"
+            ],
+            "time": "07:30"
+        }
+    ],
+    "written_by": "gemini:gemini-3.5-flash-lite",
+    "written_at": "2026-12-01T13:13:38-03:00"
+}
