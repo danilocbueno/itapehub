@@ -1,0 +1,35 @@
+{
+    "program": "telescopio",
+    "video": "-wG1MTEmuBw",
+    "title": "Telescópio - 01/12/2026 - Photolab Natal Artesanal",
+    "topic": "Photolab Natal Artesanal",
+    "date": "2026-12-01",
+    "seconds": 5324,
+    "found_at": "2026-12-01T20:50:23-03:00",
+    "attempts": 1,
+    "article": {
+        "titulo": "Telescópio destaca o Photolab Natal Artesanal",
+        "linha_fina": "Iniciativa foi o tema principal da edição do programa de terça-feira (1) na TV Itapê.",
+        "lide": "No programa Telescópio, da TV Itapê, transmitido no programa de terça-feira (1), foi apresentado o Photolab Natal Artesanal. A edição trouxe informações sobre o projeto voltado às festividades de fim de ano.",
+        "blocos": [
+            {
+                "intertitulo": "Natal Artesanal",
+                "paragrafos": [
+                    "A edição do programa detalhou aspectos relacionados ao Photolab Natal Artesanal, iniciativa voltada ao período festivo."
+                ]
+            }
+        ],
+        "fechamento": "",
+        "participantes": [],
+        "momentos": [
+            {
+                "inicio": "00:00",
+                "segundos": 0,
+                "assunto": "Photolab Natal Artesanal"
+            }
+        ],
+        "omitidos": []
+    },
+    "written_by": "gemini:gemini-3.5-flash-lite agentic",
+    "written_at": "2026-12-01T20:50:23-03:00"
+}
