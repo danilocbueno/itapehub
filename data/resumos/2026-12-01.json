@@ -1,0 +1,195 @@
+{
+    "date": "2026-12-01",
+    "attempts": 1,
+    "kind": "ia",
+    "article": {
+        "titulo": "PAT oferece vagas de emprego e Prefeitura abre inscrições para programa de bolsistas",
+        "linha_fina": "Outros destaques envolvem o mercado de trabalho em outubro, segurança, cultura e a despedida de professora na cidade.",
+        "lide": "Nesta terça-feira (1), Itapetininga registrou novas oportunidades de emprego e o lançamento de programa de bolsas pela Prefeitura. O dia também foi marcado por notícias sobre segurança pública, cultura e comoção com o falecimento de uma professora.",
+        "blocos": [
+            {
+                "intertitulo": "Emprego e Economia",
+                "paragrafos": [
+                    "O Posto de Atendimento ao Trabalhador (PAT) de Itapetininga disponibiliza 364 vagas de emprego nesta quarta-feira (2). Além disso, a Prefeitura abriu 80 vagas para bolsistas pelo programa Mãos à Obra, com bolsa de R$ 1.050 por 30 horas semanais e inscrições até quinta-feira (3).",
+                    "No cenário econômico, a cidade fechou o mês de outubro no negativo em termos de contratações, resultado puxado principalmente pelo setor da agropecuária."
+                ],
+                "noticias": [
+                    "n1",
+                    "n10",
+                    "n5"
+                ]
+            },
+            {
+                "intertitulo": "Segurança Pública",
+                "paragrafos": [
+                    "Uma família de Itapetininga busca por um homem de 26 anos que está desaparecido há 20 dias, após sair de casa sem informar destino. Em outro caso, a polícia registrou a prisão de um homem suspeito de matar o padrasto de sua companheira para defender a enteada de agressões."
+                ],
+                "noticias": [
+                    "n2",
+                    "n8"
+                ]
+            },
+            {
+                "intertitulo": "Cultura e Educação",
+                "paragrafos": [
+                    "O longa-metragem sobre Júlio Prestes, idealizado em Itapetininga, foi apresentado no Uruguai durante o festival Ventana Sur. A Biblioteca Comunitária também recebeu reconhecimento pelas criadoras da obra literária da 5ª edição da Tarde de Histórias.",
+                    "A Escola Estadual Adherbal de Paula Ferreira busca famílias voluntárias para receber intercambistas em 2027. Já a indústria Mezcladón Sorvetes e Açaí completa 32 anos com investimentos em modernização, enquanto a TV Itapê destacou o Photolab Natal Artesanal."
+                ],
+                "noticias": [
+                    "n4",
+                    "n9",
+                    "n11",
+                    "n3",
+                    "n7"
+                ]
+            },
+            {
+                "intertitulo": "Nota de Falecimento",
+                "paragrafos": [
+                    "A morte da professora Nátali Caroline Antunes de Almeida, aos 30 anos, gerou forte comoção nas redes sociais nesta terça-feira (1). A profissional lecionava em uma escola particular da cidade."
+                ],
+                "noticias": [
+                    "n6",
+                    "n12"
+                ]
+            }
+        ]
+    },
+    "news": [
+        {
+            "id": "n1",
+            "title": "PAT de Itapetininga oferece 364 vagas de emprego nesta quarta-feira",
+            "summary": "O Posto de Atendimento ao Trabalhador (PAT) de Itapetininga disponibiliza 364 vagas de emprego nesta quarta-feira, dia 2 de dezembro. As oportunidades estão distribuídas entre candidatos sem experiência, profissionais com experiência…",
+            "url": "https://jornalpanoramico.com.br/pat-de-itapetininga-oferece-364-vagas-de-emprego-nesta-quarta-feira/",
+            "image": "https://assets.mktnaweb.com/accounts/2021/11/12/171464/pictures/7247/original_PAT%2001%20DEZ.png?1796145208",
+            "sources": [
+                "Panorâmico",
+                "Prefeitura"
+            ],
+            "time": "17:54"
+        },
+        {
+            "id": "n2",
+            "title": "Família procura por homem de 26 anos que desapareceu após sair de casa há 20 dias em Itapetininga",
+            "summary": "Uma família de Itapetininga (SP) faz buscas para encontrar um homem de 26 anos que está desaparecido há 20 dias. Agora no g1 Conforme o boletim de ocorrência, Otávio Bueno dos Santos saiu de casa no dia 11 de novembro sem informar para…",
+            "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/01/familia-procura-por-homem-de-26-anos-que-desapareceu-apos-sair-de-casa-ha-20-dias-em-itapetininga.ghtml",
+            "image": "https://s2-g1.glbimg.com/_cDYaKKbx1xVCPrwQzccY9wy7Ig=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/a/C/tvhs1NR32XhB8cI4gsRQ/whatsapp-image-2026-12-01-at-12.00.13.jpeg",
+            "sources": [
+                "g1"
+            ],
+            "time": "19:17"
+        },
+        {
+            "id": "n3",
+            "title": "Indústria de sorvetes de Itapetininga completa 32 anos e anuncia modernização da produção",
+            "summary": "A Mezcladón Sorvetes e Açaí, indústria fundada em Itapetininga (SP), completa 32 anos de atuação em dezembro de 2026 e prepara uma nova fase de expansão. A empresa investiu na modernização de sua estrutura produtiva e incorporou…",
+            "url": "https://jornalpanoramico.com.br/industria-de-sorvetes-de-itapetininga-completa-32-anos-e-anuncia-modernizacao-da-producao/",
+            "image": "https://jornalpanoramico.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-30-at-11.55.43.jpeg",
+            "sources": [
+                "Panorâmico"
+            ],
+            "time": "18:31"
+        },
+        {
+            "id": "n4",
+            "title": "Filme sobre Júlio Prestes avança com parceria da Quadrophenia Films e é apresentado no Uruguai",
+            "summary": "O longa-metragem Júlio Prestes – A História que Não Foi Contada, idealizado em Itapetininga (SP), foi apresentado nesta segunda-feira (30) durante o Ventana Sur, mercado audiovisual realizado em Montevidéu, no Uruguai. O projeto também…",
+            "url": "https://jornalpanoramico.com.br/filme-sobre-julio-prestes-avanca-com-parceria-da-quadrophenia-films-e-e-apresentado-no-uruguai/",
+            "image": "https://jornalpanoramico.com.br/wp-content/uploads/2026/12/unnamed-1.jpg",
+            "sources": [
+                "Panorâmico"
+            ],
+            "time": "18:05"
+        },
+        {
+            "id": "n5",
+            "title": "Agropecuária lidera perda de empregos em outubro e Itapetininga fecha mês no negativo",
+            "summary": "Itapetininga registrou mais desligamentos do que contratações no mercado de trabalho em outubro, resultado puxado principalmente pela agropecuária, que teve sal...",
+            "url": "https://correiodeitapetininga.com.br/noticia/80917/agropecuaria-lidera-perda-de-empregos-em-outubro-e-itapetininga-fecha-mes-no-negativo",
+            "image": "https://correiodeitapetininga.com.br/api/share-image/report/80917?v=Banner_3467a39f-1b1d-4fa3-bcec-c5eced52d358_20261201182828.jpg",
+            "sources": [
+                "Correio"
+            ],
+            "time": "15:25"
+        },
+        {
+            "id": "n6",
+            "title": "Professora de Itapetininga morre aos 30 anos e gera comoção nas redes sociais: 'Perda irreparável', diz internauta",
+            "summary": "A morte de uma professora de uma escola particular de Itapetininga (SP), aos 30 anos, gerou comoção nas redes sociais nesta segunda-feira (1º). A causa da morte ainda é desconhecida. Conforme apurado pelo g1, Nátali Caroline Antunes de…",
+            "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/01/professora-de-itapetininga-morre-aos-30-anos-e-gera-comocao-nas-redes-sociais-perda-irreparavel-diz-internauta.ghtml",
+            "image": "https://s2-g1.glbimg.com/qa1ttkI401gqiLT_vZG3cpRWxPA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/C/w/BA9clzQZSbWp6WKT2CAw/untitled.jpg",
+            "sources": [
+                "g1"
+            ],
+            "time": "15:23"
+        },
+        {
+            "id": "n7",
+            "title": "Telescópio destaca o Photolab Natal Artesanal",
+            "summary": "Iniciativa foi o tema principal da edição do programa de terça-feira (1) na TV Itapê.",
+            "url": "https://itapehub.com/programas/telescopio/2026-12-01-photolab-natal-artesanal/",
+            "image": "https://i.ytimg.com/vi/-wG1MTEmuBw/hqdefault.jpg",
+            "sources": [
+                "TV Itapê · Telescópio"
+            ],
+            "time": "13:28"
+        },
+        {
+            "id": "n8",
+            "title": "Vítima de homicídio em Itapetininga tentava defender enteada de agressões",
+            "summary": "Um homem de 30 anos foi preso na tarde de quinta-feira, dia 26, no bairro Vila Arruda, em Itapetininga, suspeito de matar o padrasto de sua companheira, de 31 a...",
+            "url": "https://correiodeitapetininga.com.br/noticia/80915/vitima-de-homicidio-em-itapetininga-tentava-defender-enteada-de-agressoes",
+            "image": "https://correiodeitapetininga.com.br/api/share-image/report/80915?v=Banner_191cd1ee-cd20-411f-b7d9-f157ba0ff145_20261201162834.jpg",
+            "sources": [
+                "Correio"
+            ],
+            "time": "13:22"
+        },
+        {
+            "id": "n9",
+            "title": "Tarde de Histórias ultrapassa fronteiras e recebe reconhecimento das criadoras de obra literária",
+            "summary": "A 5ª edição da Tarde de Histórias, realizada pela Biblioteca Comunitária, ganhou uma repercussão muito especial nas redes sociais e chegou até as próprias criadoras da obra apresentada.",
+            "url": "https://www.itapetininga.sp.gov.br/noticia/11082/tarde-de-historias-ultrapassa-fronteiras-e-recebe-reconhecimento-das-criadoras-de-obra-literaria/",
+            "image": "https://www.itapetininga.sp.gov.br/admin/globalarq/noticia/noticia/651_366/57df3340a6373e685ec1585b4f2eb260.webp",
+            "sources": [
+                "Prefeitura"
+            ],
+            "time": "13:11"
+        },
+        {
+            "id": "n10",
+            "title": "Prefeitura de Itapetininga abre 80 vagas para bolsistas",
+            "summary": "Programa Mãos à Obra paga bolsa de R$ 1.050 por 30 horas semanais de trabalho; inscrições seguem abertas até quinta-feira (3).",
+            "url": "https://itapehub.com/programas/jornal-do-meio-dia/2026-12-01/",
+            "image": "https://i.ytimg.com/vi/BfTyn3XiHcg/hqdefault.jpg",
+            "sources": [
+                "Rádio Super Difusora · Jornal do Meio-Dia"
+            ],
+            "time": "12:59"
+        },
+        {
+            "id": "n11",
+            "title": "Escola estadual de Itapetininga busca famílias para receber intercambistas em 2027",
+            "summary": "A Escola Estadual Adherbal de Paula Ferreira, em Itapetininga, está em busca de famílias interessadas em acolher voluntariamente estudantes estrangeiros durante...",
+            "url": "https://correiodeitapetininga.com.br/noticia/80913/escola-estadual-de-itapetininga-busca-familias-para-receber-intercambistas-em-2027",
+            "image": "https://correiodeitapetininga.com.br/api/share-image/report/80913?v=Banner_cc903456-3351-485e-9828-c497659102bc_20261201135345.jpg",
+            "sources": [
+                "Correio"
+            ],
+            "time": "10:52"
+        },
+        {
+            "id": "n12",
+            "title": "Nota de falecimento: Natali Caroline Antunes de Almeida",
+            "summary": "Natali Caroline Antunes de Almeida, de 30 anos, faleceu nesta terça-feira, 1º de dezembro de 2026, às 0h42, em Itapetininga (SP). Casada com Lucas Antonio Lobo de Souza, Natali era filha de Claudinei Antunes de Almeida e Renata Antunes…",
+            "url": "https://www.jornaldeitapetininga.com.br/noticias/nota-de-falecimento-natali-caroline-antunes-de-almeida",
+            "image": "https://www.jornaldeitapetininga.com.br/arquivos_personalizados/uploads/noticias/fotos/nota-de-falecimento-natali-caroline-antunes-de-almeida-30287d8eac.png",
+            "sources": [
+                "Jornal"
+            ],
+            "time": "08:00"
+        }
+    ],
+    "written_by": "gemini:gemini-3.5-flash-lite",
+    "written_at": "2026-12-02T05:02:21-03:00"
+}

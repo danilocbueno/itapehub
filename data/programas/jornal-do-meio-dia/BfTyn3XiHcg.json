@@ -5,5 +5,75 @@
     "topic": "",
     "date": "2026-12-01",
     "seconds": 3546,
-    "found_at": "2026-12-01T20:50:23-03:00"
+    "found_at": "2026-12-01T20:50:23-03:00",
+    "attempts": 1,
+    "article": {
+        "titulo": "Prefeitura de Itapetininga abre 80 vagas para bolsistas",
+        "linha_fina": "Programa Mãos à Obra paga bolsa de R$ 1.050 por 30 horas semanais de trabalho; inscrições seguem abertas até quinta-feira (3).",
+        "lide": "No programa de terça-feira (1) do Jornal do Meio-Dia, da Rádio Super Difusora, a Prefeitura de Itapetininga anunciou a abertura de inscrições para contratar 80 bolsistas do programa Mãos à Obra. Os selecionados receberão R$ 1.050 mensais para atuar em serviços de zeladoria nos bairros da cidade.",
+        "blocos": [
+            {
+                "intertitulo": "Inscrições Abertas",
+                "paragrafos": [
+                    "O processo seletivo do programa Mãos à Obra oferece 80 vagas divididas em três grupos, voltados para pessoas cadastradas no posto de atendimento ao trabalhador com baixa renda, beneficiários de programas sociais e participantes de projetos de assistência social em situação de vulnerabilidade.",
+                    "A jornada de trabalho será de 30 horas semanais, de segunda-feira a sábado, com remuneração mensal de R$ 1.050. As inscrições terminam nesta quinta-feira (3), com atendimento presencial das 9h às 16h em endereços específicos conforme o perfil do candidato."
+                ]
+            },
+            {
+                "intertitulo": "Títulos Nacionais",
+                "paragrafos": [
+                    "A banda sinfônica do Instituto Federal de São Paulo (IFSP), campus Itapetininga, conquistou dois títulos de campeã nacional no Campeonato Nacional de Bandas e Fanfarras de 2026, realizado no Rio de Janeiro.",
+                    "O grupo venceu nas categorias banda sinfônica juvenil e banda de concerto juvenil, sob a regência do maestro e professor Emmanuel Benedito de Melo."
+                ]
+            },
+            {
+                "intertitulo": "Concurso Público",
+                "paragrafos": [
+                    "A Prefeitura de Cerquilho também anunciou a abertura de inscrições para um concurso público com 35 vagas para diferentes áreas e níveis de escolaridade.",
+                    "Os salários oferecidos variam de R$ 1.660,20 a R$ 5.078,62, com taxas de inscrição entre R$ 55 e R$ 86. Os interessados podem se inscrever pela internet até o dia 7 de dezembro."
+                ]
+            }
+        ],
+        "fechamento": "Para participar do programa Mãos à Obra em Itapetininga, os candidatos devem apresentar documentos pessoais e comprovantes de renda e residência nos locais indicados pela prefeitura até o dia 3 de dezembro.",
+        "participantes": [
+            {
+                "nome": "Djalma Monti",
+                "papel": "coordenador de corridas da Secretaria Municipal de Esportes"
+            },
+            {
+                "nome": "Abel Pereira",
+                "papel": "cardiologista"
+            },
+            {
+                "nome": "",
+                "papel": "apresentador"
+            },
+            {
+                "nome": "",
+                "papel": "apresentadora"
+            }
+        ],
+        "momentos": [
+            {
+                "inicio": "02:27",
+                "segundos": 147,
+                "assunto": "Prefeitura de Itapetininga abre inscrições para bolsistas"
+            },
+            {
+                "inicio": "02:49",
+                "segundos": 169,
+                "assunto": "Banda sinfônica do IFSP conquista títulos nacionais"
+            },
+            {
+                "inicio": "28:35",
+                "segundos": 1715,
+                "assunto": "Prefeitura de Cerquilho abre concurso público"
+            }
+        ],
+        "omitidos": [
+            "043:21 - Nota de falecimento de Nataly Caroline Antunes de Almeida, omitida por se tratar de assunto sensível sobre morte de pessoa identificada."
+        ]
+    },
+    "written_by": "gemini:gemini-3.5-flash-lite static",
+    "written_at": "2026-12-02T05:01:12-03:00"
 }
