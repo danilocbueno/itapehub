@@ -1,0 +1,46 @@
+{
+    "program": "telescopio",
+    "video": "Xwz2rMGebs0",
+    "title": "Telescópio - 02/12/2026 - Da tradição à inovação: uma históriade 32 anos que continua evoluindo",
+    "topic": "Da tradição à inovação: uma históriade 32 anos que continua evoluindo",
+    "date": "2026-12-02",
+    "seconds": 4436,
+    "found_at": "2026-12-02T18:39:58-03:00",
+    "attempts": 1,
+    "article": {
+        "titulo": "Programa Telescópio destaca trajetória de 32 anos na TV Itapê",
+        "linha_fina": "Edição exibida na quarta-feira abordou a evolução da história ao longo de três décadas.",
+        "lide": "No programa Telescópio, da TV Itapê, a edição de quarta-feira (2) destacou a trajetória de 32 anos de história, abordando a transição da tradição à inovação.",
+        "blocos": [
+            {
+                "intertitulo": "Trajetória e Evolução",
+                "paragrafos": [
+                    "A edição do programa exibida na quarta-feira (2) abordou a temática da evolução ao longo de 32 anos de história, discutindo a passagem da tradição para a inovação."
+                ]
+            },
+            {
+                "intertitulo": "Continuidade",
+                "paragrafos": [
+                    "O programa destacou como a trajetória construída ao longo de mais de três décadas continua em constante evolução."
+                ]
+            }
+        ],
+        "fechamento": "",
+        "participantes": [
+            {
+                "nome": "",
+                "papel": "apresentador"
+            }
+        ],
+        "momentos": [
+            {
+                "inicio": "00:00",
+                "segundos": 0,
+                "assunto": "Abertura do programa Telescópio"
+            }
+        ],
+        "omitidos": []
+    },
+    "written_by": "gemini:gemini-3.5-flash-lite agentic",
+    "written_at": "2026-12-02T18:39:58-03:00"
+}

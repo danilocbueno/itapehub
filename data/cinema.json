@@ -1,5 +1,5 @@
 {
-    "fetched_at": "2026-12-02T05:01:02-03:00",
+    "fetched_at": "2026-12-02T18:39:36-03:00",
     "name": "Grupo Cine Itapetininga",
     "url": "https://www.grupocine.com.br/itapetininga/programacao",
     "days": [
@@ -17,30 +17,15 @@
                     "sessions": [
                         {
                             "info": "Sala 3 · Dublado · 2D",
-                            "times": [
-                                {
-                                    "time": "14:45",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9lbmZlaXRpY2FkYXMtYmVtLXZpbmRvcy1hLWhleGUtZHViL2dydXBvLWNpbmUtaXRhcGV0aW5pbmdhLzIwMjYtMDItMTIvMTFmMWU4NDM3ZjkwOWRkZjgwZTY5YWU5YmJiYzVhMTI"
-                                }
-                            ]
+                            "times": []
                         },
                         {
                             "info": "Sala 5 · Dublado · 2D · PREMIUM",
-                            "times": [
-                                {
-                                    "time": "16:00",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9lbmZlaXRpY2FkYXMtYmVtLXZpbmRvcy1hLWhleGUtZHViL2dydXBvLWNpbmUtaXRhcGV0aW5pbmdhLzIwMjYtMDItMTIvMTFmMWU4NDM3ZjkwOWRlZDgwZTY5YWU5YmJiYzVhMTI"
-                                }
-                            ]
+                            "times": []
                         },
                         {
                             "info": "Sala 1 · Dublado · 3D",
-                            "times": [
-                                {
-                                    "time": "16:45",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9lbmZlaXRpY2FkYXMtYmVtLXZpbmRvcy1hLWhleGUtM2QtZHViL2dydXBvLWNpbmUtaXRhcGV0aW5pbmdhLzIwMjYtMDItMTIvMTFmMWU4NDM3ZjkwOWRmYjgwZTY5YWU5YmJiYzVhMTI"
-                                }
-                            ]
+                            "times": []
                         },
                         {
                             "info": "Sala 1 · Dublado · 2D",
@@ -65,10 +50,6 @@
                         {
                             "info": "Sala 3 · Dublado · 2D",
                             "times": [
-                                {
-                                    "time": "17:00",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9lbnRyYW5kby1udW1hLWdyYW5kZS1mcmlhLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTAyLTEyLzExZjFlODQzN2Y5MDllMTU4MGU2OWFlOWJiYmM1YTEy"
-                                },
                                 {
                                     "time": "19:15",
                                     "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9lbnRyYW5kby1udW1hLWdyYW5kZS1mcmlhLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTAyLTEyLzExZjFlODQzN2Y5MDllNzM4MGU2OWFlOWJiYmM1YTEy"
@@ -99,10 +80,6 @@
                             "info": "Sala 2 · Dublado · 2D",
                             "times": [
                                 {
-                                    "time": "17:30",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9qb2dvcy12b3JhemVzLWFtYW5oZWNlci1uYS1jb2xoZWl0YS1kdWIvZ3J1cG8tY2luZS1pdGFwZXRpbmluZ2EvMjAyNi0wMi0xMi8xMWYxZTg0MzdmOTA5ZTMxODBlNjlhZTliYmJjNWExMg"
-                                },
-                                {
                                     "time": "20:40",
                                     "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9qb2dvcy12b3JhemVzLWFtYW5oZWNlci1uYS1jb2xoZWl0YS1kdWIvZ3J1cG8tY2luZS1pdGFwZXRpbmluZ2EvMjAyNi0wMi0xMi8xMWYxZTg0MzdmOTA5ZThmODBlNjlhZTliYmJjNWExMg"
                                 }
@@ -110,12 +87,7 @@
                         },
                         {
                             "info": "Sala 5 · Dublado · 2D · PREMIUM",
-                            "times": [
-                                {
-                                    "time": "18:15",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9qb2dvcy12b3JhemVzLWFtYW5oZWNlci1uYS1jb2xoZWl0YS1kdWIvZ3J1cG8tY2luZS1pdGFwZXRpbmluZ2EvMjAyNi0wMi0xMi8xMWYxZTg0MzdmOTA5ZTRiODBlNjlhZTliYmJjNWExMg"
-                                }
-                            ]
+                            "times": []
                         },
                         {
                             "info": "Sala 4 · Dublado · 2D",
@@ -139,12 +111,7 @@
                     "sessions": [
                         {
                             "info": "Sala 4 · Nacional · 2D",
-                            "times": [
-                                {
-                                    "time": "17:15",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9vcy1mYXJvZmVpcm9zLTMtbmFjL2dydXBvLWNpbmUtaXRhcGV0aW5pbmdhLzIwMjYtMDItMTIvMTFmMWU4NDM3ZjkwOWUyMzgwZTY5YWU5YmJiYzVhMTI"
-                                }
-                            ]
+                            "times": []
                         },
                         {
                             "info": "Sala 1 · Nacional · 2D",
@@ -168,12 +135,7 @@
                     "sessions": [
                         {
                             "info": "Sala 2 · Nacional · 2D",
-                            "times": [
-                                {
-                                    "time": "14:45",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9hLXZpcmFkYS1pZ25pY2FvLWRhLWFsbWEtbmFjL2dydXBvLWNpbmUtaXRhcGV0aW5pbmdhLzIwMjYtMDItMTIvMTFmMWU4NDM3ZjkwOWRjNTgwZTY5YWU5YmJiYzVhMTI"
-                                }
-                            ]
+                            "times": []
                         }
                     ]
                 },
@@ -297,9 +259,9 @@
                     "url": "https://www.grupocine.com.br/filme/17239/o-nascimento-de-cristo-zero-d-c",
                     "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/17239_medio.jpg",
                     "tag": "Pré-Venda",
-                    "rating": "",
+                    "rating": "12",
                     "genre": "Suspense, Drama",
-                    "minutes": null,
+                    "minutes": 105,
                     "sessions": [
                         {
                             "info": "Sala 5 · Dublado · 2D · PREMIUM",
@@ -528,9 +490,9 @@
                     "url": "https://www.grupocine.com.br/filme/17239/o-nascimento-de-cristo-zero-d-c",
                     "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/17239_medio.jpg",
                     "tag": "Pré-Venda",
-                    "rating": "",
+                    "rating": "12",
                     "genre": "Suspense, Drama",
-                    "minutes": null,
+                    "minutes": 105,
                     "sessions": [
                         {
                             "info": "Sala 5 · Dublado · 2D · PREMIUM",
@@ -753,9 +715,9 @@
                     "url": "https://www.grupocine.com.br/filme/17239/o-nascimento-de-cristo-zero-d-c",
                     "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/17239_medio.jpg",
                     "tag": "Pré-Venda",
-                    "rating": "",
+                    "rating": "12",
                     "genre": "Suspense, Drama",
-                    "minutes": null,
+                    "minutes": 105,
                     "sessions": [
                         {
                             "info": "Sala 5 · Dublado · 2D · PREMIUM",
@@ -979,9 +941,9 @@
                     "url": "https://www.grupocine.com.br/filme/17239/o-nascimento-de-cristo-zero-d-c",
                     "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/17239_medio.jpg",
                     "tag": "Pré-Venda",
-                    "rating": "",
+                    "rating": "12",
                     "genre": "Suspense, Drama",
-                    "minutes": null,
+                    "minutes": 105,
                     "sessions": [
                         {
                             "info": "Sala 5 · Dublado · 2D · PREMIUM",
@@ -1215,9 +1177,9 @@
                     "url": "https://www.grupocine.com.br/filme/17239/o-nascimento-de-cristo-zero-d-c",
                     "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/17239_medio.jpg",
                     "tag": "Pré-Venda",
-                    "rating": "",
+                    "rating": "12",
                     "genre": "Suspense, Drama",
-                    "minutes": null,
+                    "minutes": 105,
                     "sessions": [
                         {
                             "info": "Sala 5 · Dublado · 2D · PREMIUM",
@@ -1446,9 +1408,9 @@
                     "url": "https://www.grupocine.com.br/filme/17239/o-nascimento-de-cristo-zero-d-c",
                     "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/17239_medio.jpg",
                     "tag": "Pré-Venda",
-                    "rating": "",
+                    "rating": "12",
                     "genre": "Suspense, Drama",
-                    "minutes": null,
+                    "minutes": 105,
                     "sessions": [
                         {
                             "info": "Sala 5 · Dublado · 2D · PREMIUM",
