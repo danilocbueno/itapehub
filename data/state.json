@@ -1,16 +1,16 @@
 {
     "sources": {
         "camara": {
-            "last_success": "2026-12-02T18:39:36-03:00",
+            "last_success": "2026-12-03T01:59:08-03:00",
             "last_count": 10,
             "etag": null,
-            "last_modified": "Wed, 02 Dec 2026 21:39:35 GMT",
+            "last_modified": "Thu, 03 Dec 2026 04:59:05 GMT",
             "errors": 0,
             "last_error": null,
             "last_new_at": "2026-11-27T16:29:18-03:00"
         },
         "correio": {
-            "last_success": "2026-12-02T18:39:36-03:00",
+            "last_success": "2026-12-03T01:59:08-03:00",
             "last_count": 25,
             "etag": null,
             "last_modified": null,
@@ -20,7 +20,7 @@
             "last_error_at": "2026-11-03T09:46:59-03:00"
         },
         "folha": {
-            "last_success": "2026-12-02T18:39:36-03:00",
+            "last_success": "2026-12-03T01:59:08-03:00",
             "last_count": 3,
             "etag": null,
             "last_modified": null,
@@ -29,26 +29,26 @@
             "last_error_at": "2026-12-01T20:50:11-03:00"
         },
         "g1": {
-            "last_success": "2026-12-02T18:39:36-03:00",
+            "last_success": "2026-12-03T01:59:08-03:00",
             "last_count": 100,
-            "etag": "\"ba51d6a20afce7a44cb2d49d989926200e5ff9a6\"",
+            "etag": "\"2ff05304eef98bd0f4720d0b5b4e646efffe3d74\"",
             "last_modified": null,
             "errors": 0,
             "last_error": null,
             "last_new_at": "2026-12-02T18:39:36-03:00"
         },
         "jornal": {
-            "last_success": "2026-12-02T05:01:02-03:00",
+            "last_success": "2026-12-03T01:59:08-03:00",
             "last_count": 50,
             "etag": null,
             "last_modified": null,
-            "errors": 1,
-            "last_error": "cURL error 28: Connection timed out after 10000 milliseconds (see https://curl.se/libcurl/c/libcurl-errors.html) for https://www.jornaldeitapetininga.com.br/feed",
+            "errors": 0,
+            "last_error": null,
             "last_new_at": "2026-12-01T13:11:49-03:00",
             "last_error_at": "2026-12-02T18:39:36-03:00"
         },
         "ola": {
-            "last_success": "2026-12-02T18:39:36-03:00",
+            "last_success": "2026-12-03T01:59:08-03:00",
             "last_count": 50,
             "etag": "W/\"a349545128ccd2d49fd785cf982641ae\"",
             "last_modified": null,
@@ -57,16 +57,16 @@
             "last_new_at": "2026-11-09T20:37:21-03:00"
         },
         "panoramico": {
-            "last_success": "2026-12-02T18:39:36-03:00",
+            "last_success": "2026-12-03T01:59:08-03:00",
             "last_count": 10,
-            "etag": "W/\"cd7adc581034a3140cc875bb0be74248\"",
-            "last_modified": "Wed, 02 Dec 2026 21:26:29 GMT",
+            "etag": "W/\"489531391602694d03bfaae641ecb60d\"",
+            "last_modified": "Wed, 02 Dec 2026 21:40:05 GMT",
             "errors": 0,
             "last_error": null,
-            "last_new_at": "2026-12-02T18:39:36-03:00"
+            "last_new_at": "2026-12-03T01:59:08-03:00"
         },
         "prefeitura": {
-            "last_success": "2026-12-02T18:39:36-03:00",
+            "last_success": "2026-12-03T01:59:08-03:00",
             "last_count": 7,
             "etag": null,
             "last_modified": null,
@@ -75,17 +75,17 @@
             "last_new_at": "2026-12-02T18:39:36-03:00"
         },
         "tvsmais": {
-            "last_success": "2026-12-02T18:39:36-03:00",
+            "last_success": "2026-12-03T01:59:08-03:00",
             "last_count": 10,
             "etag": null,
-            "last_modified": "Wed, 02 Dec 2026 20:38:57 GMT",
+            "last_modified": "Wed, 02 Dec 2026 23:42:36 GMT",
             "errors": 0,
             "last_error": null,
             "last_new_at": "2026-11-29T15:42:21-03:00",
             "last_error_at": "2026-11-29T04:36:12-03:00"
         },
         "xeh": {
-            "last_success": "2026-12-02T18:39:36-03:00",
+            "last_success": "2026-12-03T01:59:08-03:00",
             "last_count": 10,
             "etag": null,
             "last_modified": "Tue, 03 Nov 2026 20:55:17 GMT",

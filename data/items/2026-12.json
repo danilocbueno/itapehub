@@ -1,5 +1,17 @@
 [
     {
+        "id": "c000c344c1153fc1",
+        "source": "panoramico",
+        "url": "https://jornalpanoramico.com.br/festival-de-xadrez-sera-realizado-em-12-de-dezembro-em-itapetininga/",
+        "title": "Festival de Xadrez será realizado em 12 de dezembro em Itapetininga",
+        "summary": "A Prefeitura de Itapetininga realiza, no dia 12 de dezembro (sábado), o Festival de Xadrez 2026. O evento será promovido pela Secretaria Municipal de Esporte, Lazer e Juventude, a partir das 12h30, no Ginásio Municipal “Ayrton Senna da…",
+        "image": "https://jornalpanoramico.com.br/wp-content/uploads/2026/12/Sem-nome-Site-24.png",
+        "published_at": "2026-12-02T18:40:04-03:00",
+        "collected_at": "2026-12-03T01:59:08-03:00",
+        "cluster": "95fc186cf306530a",
+        "hidden": false
+    },
+    {
         "id": "95fc186cf306530a",
         "source": "prefeitura",
         "url": "https://www.itapetininga.sp.gov.br/noticia/11088/prefeitura-de-itapetininga-realiza-festival-de-xadrez-no-ginasio-municipal-ayrton-senna-da-silva-no-proximo-dia-12-de-dezembro/",

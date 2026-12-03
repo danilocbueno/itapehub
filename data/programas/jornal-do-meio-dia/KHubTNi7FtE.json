@@ -5,5 +5,116 @@
     "topic": "",
     "date": "2026-12-02",
     "seconds": 3565,
-    "found_at": "2026-12-02T18:39:58-03:00"
+    "found_at": "2026-12-02T18:39:58-03:00",
+    "attempts": 1,
+    "article": {
+        "titulo": "Itapetininga em alerta laranja para temporais e monitoramento de rio",
+        "linha_fina": "Previsão indica pancadas fortes de chuva e risco de cheia; cidade também se prepara para a chegada da Caravana da Coca-Cola e eventos natalinos.",
+        "lide": "No Jornal do Meio-Dia, da Rádio Super Difusora, transmitido na quarta-feira (2), o repórter Antônio Rodrigo alertou sobre o risco de temporais e a elevação do nível do Rio Itapetininga. O programa também divulgou a passagem da Caravana da Coca-Cola pela cidade e os prazos para o Vestibulinho das Etecs.",
+        "blocos": [
+            {
+                "intertitulo": "Alerta de temporais",
+                "paragrafos": [
+                    "De acordo com a meteorologia apresentada no programa, Itapetininga está em alerta laranja do Inmet para tempestades, com possibilidade de ventos de até 100 km/h e volumes elevados de chuva.",
+                    "Moradores de áreas próximas ao Rio Itapetininga mantêm atenção redobrada devido à oscilação e nova elevação no nível da água registrada entre ontem e hoje."
+                ]
+            },
+            {
+                "intertitulo": "Caravana e Etecs",
+                "paragrafos": [
+                    "A Caravana de Natal da Coca-Cola passa por Itapetininga nesta quinta-feira (3), com saída às 19h no Jardim Paulista e um trecho inclusivo na Vila Rio Branco com volume reduzido para pessoas com sensibilidade a ruídos.",
+                    "As inscrições para o Vestibulinho das Etecs antecedem a prova marcada para este domingo (6), cujos portões abrem ao meio-dia e meia, enquanto a Escola Estadual Aderbal de Paula Ferreira recebe inscrições até a próxima terça-feira (8) para intercâmbio de estudantes."
+                ]
+            },
+            {
+                "intertitulo": "Empregos e eventos",
+                "paragrafos": [
+                    "A empresa Nova Era abriu 30 vagas de emprego em Itapetininga para funções na construção civil e na área de produção, oferecendo benefícios como convênio médico e cesta básica.",
+                    "A Apae de Itapetininga recebe até amanhã a entrega de cartinhas adotadas na Campanha Natal Solidário, e o Projeto Guri realiza sua Cantata de Natal neste sábado na Casa Kennedy."
+                ]
+            }
+        ],
+        "fechamento": "Os interessados em participar das vagas de emprego, campanhas e inscrições devem conferir os contatos e links detalhados no vídeo.",
+        "participantes": [
+            {
+                "nome": "Juliana Fernandes",
+                "papel": "apresentadora"
+            },
+            {
+                "nome": "Antônio Luiz",
+                "papel": "apresentador"
+            },
+            {
+                "nome": "Antônio Rodrigo",
+                "papel": "repórter"
+            },
+            {
+                "nome": "Daniele Esperón",
+                "papel": "repórter"
+            },
+            {
+                "nome": "Silas Guerin Cardoso",
+                "papel": "comentarista"
+            },
+            {
+                "nome": "Yuri Hudson",
+                "papel": "repórter"
+            }
+        ],
+        "momentos": [
+            {
+                "inicio": "04:21",
+                "segundos": 261,
+                "assunto": "Previsão do tempo e alerta de temporais"
+            },
+            {
+                "inicio": "09:00",
+                "segundos": 540,
+                "assunto": "Vestibulinho das Etecs"
+            },
+            {
+                "inicio": "10:39",
+                "segundos": 639,
+                "assunto": "Inscrições para intercâmbio estudantil"
+            },
+            {
+                "inicio": "12:21",
+                "segundos": 741,
+                "assunto": "Caravana de Natal da Coca-Cola"
+            },
+            {
+                "inicio": "14:41",
+                "segundos": 881,
+                "assunto": "Natal Encantado e festas de fim de ano"
+            },
+            {
+                "inicio": "21:10",
+                "segundos": 1270,
+                "assunto": "Validação para o circuito de corrida e caminhada"
+            },
+            {
+                "inicio": "32:20",
+                "segundos": 1940,
+                "assunto": "Campanha Natal Solidário da Apae"
+            },
+            {
+                "inicio": "34:30",
+                "segundos": 2070,
+                "assunto": "Vagas de emprego na Nova Era"
+            },
+            {
+                "inicio": "40:00",
+                "segundos": 2400,
+                "assunto": "Desaparecimento de jovem em Itapetininga"
+            }
+        ],
+        "omitidos": [
+            "07:23 - Morte de trabalhadores em enxurrada em Lins e Jaú",
+            "41:39 - Investigação sobre morte de criança em Capão Bonito",
+            "50:41 - Investigação da Polícia Federal sobre diretor da Anvisa",
+            "53:05 - Caso de aborto legal de menina no Rio de Janeiro"
+        ]
+    },
+    "written_by": "gemini:gemini-3.5-flash-lite agentic",
+    "written_at": "2026-12-03T01:59:17-03:00"
 }
