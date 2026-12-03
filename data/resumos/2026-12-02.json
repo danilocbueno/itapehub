@@ -1,0 +1,186 @@
+{
+    "date": "2026-12-02",
+    "attempts": 1,
+    "kind": "ia",
+    "article": {
+        "titulo": "Itapetininga entra em alerta laranja para temporais; cidade recebe Caravana da Coca-Cola",
+        "linha_fina": "Confira os destaques desta quarta-feira, que incluem alerta de chuva forte, espera por consultas médicas na rede pública, interdição de ruas para corrida e reajuste na tarifa de água.",
+        "lide": "Itapetininga está em alerta laranja para pancadas fortes de chuva e risco de cheia de rio nesta quarta-feira (2). O dia também é marcado pela passagem da Caravana de Natal da Coca-Cola e por relatos de pacientes sobre a longa espera por médicos especialistas na rede pública.",
+        "blocos": [
+            {
+                "intertitulo": "Clima e Alerta",
+                "paragrafos": [
+                    "O município foi colocado em alerta laranja devido à previsão de pancadas fortes de chuva e ao monitoramento do nível do rio na cidade."
+                ],
+                "noticias": [
+                    "n10"
+                ]
+            },
+            {
+                "intertitulo": "Saúde e Serviços",
+                "paragrafos": [
+                    "Pacientes da rede pública de saúde em Itapetininga relataram enfrentar uma espera de meses e até de anos por consultas com médicos especialistas.",
+                    "Moradores da Vila Deyse expressaram preocupação com o mato alto e o acúmulo de lixo em terrenos abandonados na região.",
+                    "Além disso, a Sabesp informou que a tarifa de água em municípios do interior paulista passará por um reajuste de 6,2% a partir de 2027."
+                ],
+                "noticias": [
+                    "n7",
+                    "n12",
+                    "n6"
+                ]
+            },
+            {
+                "intertitulo": "Eventos e Esporte",
+                "paragrafos": [
+                    "Itapetininga recebe nesta quarta-feira a tradicional Caravana de Natal da Coca-Cola, com concentração marcada na Rua Acácio de Moraes Terra a partir das 19h.",
+                    "No esporte, o município registrou a realização do Festival de Damas e a preparação para o Festival de Xadrez no dia 12 de dezembro, ambos no Ginásio Municipal. Já no próximo domingo (6), oito vias terão o tráfego interditado para o Circuito Correr e Caminhar com Saúde."
+                ],
+                "noticias": [
+                    "n4",
+                    "n5",
+                    "n1",
+                    "n2",
+                    "n3"
+                ]
+            }
+        ]
+    },
+    "news": [
+        {
+            "id": "n1",
+            "title": "Prefeitura de Itapetininga realiza Festival de Xadrez no Ginásio Municipal “Ayrton Senna da Silva” no próximo dia 12 de dezembro",
+            "summary": "O Festival de Xadrez 2026, organizado pela Prefeitura de Itapetininga, por meio da Secretaria de Esporte, Lazer e Juventude, será realizado no próximo dia 12 de dezembro (sábado) no Ginásio Municipal “Ayrton Senna da Silva”, a partir das…",
+            "url": "https://www.itapetininga.sp.gov.br/noticia/11088/prefeitura-de-itapetininga-realiza-festival-de-xadrez-no-ginasio-municipal-ayrton-senna-da-silva-no-proximo-dia-12-de-dezembro/",
+            "image": "https://www.itapetininga.sp.gov.br/admin/globalarq/noticia/noticia/651_366/807d81071e026cc0b0d3ee1672c00517.webp",
+            "sources": [
+                "Prefeitura",
+                "Panorâmico"
+            ],
+            "time": "18:39"
+        },
+        {
+            "id": "n2",
+            "title": "Oito ruas serão interditadas em Itapetininga para etapa do Circuito Correr e Caminhar com Saúde",
+            "summary": "Oito vias de Itapetininga (SP) terão o tráfego de veículos interditado neste domingo, 06 de dezembro, das 6h às 10h, por causa da última etapa do Circuito Correr e Caminhar com Saúde. A concentração dos participantes será no estacionamento…",
+            "url": "https://jornalpanoramico.com.br/oito-ruas-serao-interditadas-em-itapetininga-para-etapa-do-circuito-correr-e-caminhar-com-saude/",
+            "image": "https://jornalpanoramico.com.br/wp-content/uploads/2025/08/Sem-nome-Site-2-4.png",
+            "sources": [
+                "Panorâmico",
+                "Prefeitura"
+            ],
+            "time": "18:26"
+        },
+        {
+            "id": "n3",
+            "title": "Festival de Damas reúne jogadores no Ginásio Municipal “Ayrton Senna da Silva”",
+            "summary": "O Festival de Damas 2026, organizado pela Prefeitura de Itapetininga, por meio da Secretaria de Esporte, Lazer e Juventude, contou com 32 jogadores em várias categorias masculinas e femininas, com idades que variaram entre 10 e 60+.",
+            "url": "https://www.itapetininga.sp.gov.br/noticia/11086/festival-de-damas-reune-jogadores-no-ginasio-municipal-ayrton-senna-da-silva/",
+            "image": "https://www.itapetininga.sp.gov.br/admin/globalarq/noticia/noticia/651_366/3c35408ba1c066a82c818b4967350470.webp",
+            "sources": [
+                "Prefeitura"
+            ],
+            "time": "18:39"
+        },
+        {
+            "id": "n4",
+            "title": "Caravana de Natal da Coca-Cola passará por Itapetininga no dia 03 de dezembro",
+            "summary": "Itapetininga já vive a expectativa da chegada da tradicional Caravana de Natal da Coca-Cola, um dos eventos mais aguardados do período natalino. Com caminhões decorados, iluminação especial, música temática e personagens que encantam…",
+            "url": "https://www.itapetininga.sp.gov.br/noticia/11084/caravana-de-natal-da-coca-cola-passara-por-itapetininga-no-dia-03-de-dezembro/",
+            "image": "https://www.itapetininga.sp.gov.br/admin/globalarq/noticia/noticia/651_366/a979ed997dc370abc5b086939a923063.webp",
+            "sources": [
+                "Prefeitura"
+            ],
+            "time": "18:39"
+        },
+        {
+            "id": "n5",
+            "title": "Caravana de Natal da Coca-Cola passa por Itapetininga nesta quarta-feira; veja o trajeto",
+            "summary": "A Caravana de Natal da Coca-Cola passa por Itapetininga nesta quarta-feira, 03 de novembro, a partir das 19h. A concentração será na Rua Acácio de Moraes Terra, próximo ao Supermercado Cofesa Max. O percurso inclui a Abertura Oficial do…",
+            "url": "https://jornalpanoramico.com.br/caravana-de-natal-da-coca-cola-passa-por-itapetininga-nesta-quarta-feira-veja-o-trajeto/",
+            "image": "https://jornalpanoramico.com.br/wp-content/uploads/2026/12/original_Caravana-de-Natal-da-Coca-Cola-passara-por-Itapetininga-no-dia-03-de-dezembro.jpeg",
+            "sources": [
+                "Panorâmico"
+            ],
+            "time": "18:16"
+        },
+        {
+            "id": "n6",
+            "title": "Sabesp vai reajustar tarifa de água em cidades do interior de SP a partir de 2027; veja valores",
+            "summary": "Segundo a companhia, o reajuste é de 6,2% e foi aprovado pela Agência Reguladora de Serviços Públicos do Estado de São Paulo (Arcesp). O órgão justifica que a diferença no valor, que está 1,5% acima da inflação, serve para compensar os…",
+            "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/02/sabesp-vai-reajustar-tarifa-de-agua-em-cidades-do-interior-de-sp-a-partir-de-2027-veja-valores.ghtml",
+            "image": "https://s2-g1.glbimg.com/LuBPZONCh2DXZM3NFJX3GvTlHus=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/e/h/AAmmK1Qz6LMvAwwn6Qbg/sabesp-itapeva.jpeg",
+            "sources": [
+                "g1"
+            ],
+            "time": "16:40"
+        },
+        {
+            "id": "n7",
+            "title": "Pacientes relatam espera de até quatro anos por consultas com médicos especialistas em Itapetininga",
+            "summary": "Pacientes de Itapetininga relatam esperar meses e até anos por consultas com médicos especialistas pela rede pública de saúde. As reclamações encaminhadas ao Jo...",
+            "url": "https://correiodeitapetininga.com.br/noticia/80920/pacientes-relatam-espera-de-ate-quatro-anos-por-consultas-com-medicos-especialistas-em-itapetininga",
+            "image": "https://correiodeitapetininga.com.br/api/share-image/report/80920?v=Banner_9a4cd89c-818b-42fc-81c9-6f92c4997028_20261202184753.jpg",
+            "sources": [
+                "Correio"
+            ],
+            "time": "15:47"
+        },
+        {
+            "id": "n8",
+            "title": "Operação contra fraude tributária identifica R$ 28,8 milhões em débitos compensados irregularmente no interior de SP",
+            "summary": "Uma operação deflagrada pela Receita Federal, pela Polícia Federal (PF) e pelo Ministério Público Federal (MPF) nesta quarta-feira (2) investiga um esquema de fraude tributária que envolve contribuintes de 24 municípios nas regiões de São…",
+            "url": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/02/operacao-contra-fraude-tributaria-identifica-r-288-milhoes-em-debitos-compensados-irregularmente-no-interior-de-sp.ghtml",
+            "image": "https://s2-g1.glbimg.com/O9UzcsDL1L4DfO6UeBv6ld7UdbM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/V/o/5bT6TUTmCgPqZ8Alcbvg/operacao-pf2.jpeg",
+            "sources": [
+                "g1"
+            ],
+            "time": "13:45"
+        },
+        {
+            "id": "n9",
+            "title": "Programa Telescópio destaca trajetória de 32 anos na TV Itapê",
+            "summary": "Edição exibida na quarta-feira abordou a evolução da história ao longo de três décadas.",
+            "url": "https://itapehub.com/programas/telescopio/2026-12-02-da-tradicao-a-inovacao-uma-historiade-32-anos-que-continua-evoluindo/",
+            "image": "https://i.ytimg.com/vi/Xwz2rMGebs0/hqdefault.jpg",
+            "sources": [
+                "TV Itapê · Telescópio"
+            ],
+            "time": "13:13"
+        },
+        {
+            "id": "n10",
+            "title": "Itapetininga em alerta laranja para temporais e monitoramento de rio",
+            "summary": "Previsão indica pancadas fortes de chuva e risco de cheia; cidade também se prepara para a chegada da Caravana da Coca-Cola e eventos natalinos.",
+            "url": "https://itapehub.com/programas/jornal-do-meio-dia/2026-12-02/",
+            "image": "https://i.ytimg.com/vi/KHubTNi7FtE/hqdefault.jpg",
+            "sources": [
+                "Rádio Super Difusora · Jornal do Meio-Dia"
+            ],
+            "time": "12:59"
+        },
+        {
+            "id": "n11",
+            "title": "Professores da rede estadual de Itapetininga são premiados por métodos inovadores de aprendizagem",
+            "summary": "Onze professores vinculados à Unidade Regional de Ensino (URE) de Itapetininga foram premiados pela Secretaria da Educação do Estado de São Paulo (Seduc-SP) na...",
+            "url": "https://correiodeitapetininga.com.br/noticia/80918/professores-da-rede-estadual-de-itapetininga-sao-premiados-por-metodos-inovadores-de-aprendizagem",
+            "image": "https://correiodeitapetininga.com.br/api/share-image/report/80918?v=Banner_abfebce4-7fc4-41dd-bbe8-d76598eb2b41_20261202144455.jpg",
+            "sources": [
+                "Correio"
+            ],
+            "time": "11:39"
+        },
+        {
+            "id": "n12",
+            "title": "Mato alto e acúmulo de lixo em terrenos abandonados geram preocupação em moradores de Itapetininga: 'Situação complicada'",
+            "summary": "Um dos bairros afetados pela falta de limpeza dos terrenos é a Vila Deyse. Eduardo Oliveira é morador do local e vizinho de um terreno baldio . Por causa do mato alto, ele está constantemente com medo de animais peçonhentos entrarem em sua…",
+            "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/02/mato-alto-e-acumulo-de-lixo-em-terrenos-abandonados-geram-preocupacao-em-moradores-de-itapetininga-situacao-complicada.ghtml",
+            "image": "https://s2-g1.glbimg.com/sybc6duqQrCq_TWxINbZs9-PV30=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/R/J/yyBy7XQo2M0vuqbksi2Q/vlcsnap-2026-12-01-15h29m11s336.png",
+            "sources": [
+                "g1"
+            ],
+            "time": "09:23"
+        }
+    ],
+    "written_by": "gemini:gemini-3.5-flash-lite",
+    "written_at": "2026-12-03T09:39:18-03:00"
+}

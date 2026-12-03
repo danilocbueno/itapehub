@@ -6,6 +6,54 @@
     "date": "2026-11-30",
     "seconds": 3561,
     "found_at": "2026-11-30T13:53:12-03:00",
-    "attempts": 0,
-    "error": "vídeo ainda não disponível para o Gemini: gemini-3.5-flash-lite agentic: HTTP 403: The caller does not have permission | gemini-3.5-flash-lite static: HTTP 403: The caller does not have permission"
+    "attempts": 1,
+    "article": {
+        "titulo": "Itapetininga abre programação do Natal Encantado nesta quinta-feira (3)",
+        "linha_fina": "Evento de fim de ano na cidade terá apresentações musicais, teatro e acendimento de luzes até o dia 23 de dezembro.",
+        "lide": "No Jornal do Meio-Dia, da Rádio Super Difusora, na segunda-feira (30), o secretário de Cultura e Turismo, Rafael Cobat, anunciou o início da programação do Natal Encantado em Itapetininga. As atividades começam nesta quinta-feira (3) e seguem até o dia 23 de dezembro, com atrações culturais na praça central.",
+        "blocos": [
+            {
+                "intertitulo": "Natal Encantado",
+                "paragrafos": [
+                    "De acordo com o secretário de Cultura e Turismo, Rafael Cobat, a abertura oficial do Natal Encantado será nesta quinta-feira (3), às 19h30, com o acendimento das luzes no presépio e apresentações musicais da banda municipal.",
+                    "A programação segue até o dia 23 de dezembro com diversas atrações gratuitas, incluindo teatro, shows musicais de rock, sertanejo e grupos de dança na praça central de Itapetininga."
+                ]
+            },
+            {
+                "intertitulo": "Corrida Tatus Racing",
+                "paragrafos": [
+                    "O programa também destacou os preparativos para a próxima etapa do circuito Tatus Racing, marcada para o dia 13 de dezembro, no Recinto de Exposições Acácio de Moraes Terra, em Itapetininga.",
+                    "Segundo o organizador Joel Soares, a competição reúne provas de corrida com obstáculos como rastejo, subida em corda e salto de muros, divididas por categorias de idade, infantil e aberto. As inscrições seguem abertas até o dia 5 de dezembro."
+                ]
+            }
+        ],
+        "fechamento": "A participação nos eventos é aberta ao público e a programação detalhada pode ser acompanhada nos canais oficiais do município.",
+        "participantes": [
+            {
+                "nome": "Rafael Cobat",
+                "papel": "secretário de Cultura e Turismo de Itapetininga"
+            },
+            {
+                "nome": "Joel Soares",
+                "papel": "organizador do Tatus Racing"
+            }
+        ],
+        "momentos": [
+            {
+                "inicio": "09:40",
+                "segundos": 580,
+                "assunto": "Apresentação da corrida de obstáculos Tatus Racing"
+            },
+            {
+                "inicio": "39:50",
+                "segundos": 2390,
+                "assunto": "Anúncio da programação do Natal Encantado em Itapetininga"
+            }
+        ],
+        "omitidos": [
+            "36:05 - Caso de saúde da bebê Maria Estela, por tratar de assunto sensível envolvendo a saúde de pessoa identificada."
+        ]
+    },
+    "written_by": "gemini:gemini-3.5-flash-lite static",
+    "written_at": "2026-12-03T09:38:39-03:00"
 }
