@@ -1,5 +1,29 @@
 [
     {
+        "id": "403728fd609e83fb",
+        "source": "g1",
+        "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/04/operacao-em-cerquilho-e-boituva.ghtml",
+        "title": "Polícia apreende mais de 20 kg de drogas e prende 11 pessoas em operação em Cerquilho e Boituva",
+        "summary": "Mais de 20 kg de drogas foram apreendidos e 11 pessoas foram presas durante a Operação Colapso, realizada pela Polícia Civil nesta quinta-feira (3), em Cerquilho (SP) e na zona rural de Boituva (SP). A ação foi coordenada pela Delegacia de…",
+        "image": "https://s2-g1.glbimg.com/GnE9vyP1EpA9Ff9up-F6xxzDpiI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/P/v/RD9asPQg6hthtLTQujEA/whatsapp-image-2026-12-04-at-09.55.23.jpeg",
+        "published_at": "2026-12-04T10:31:42-03:00",
+        "collected_at": "2026-12-04T13:58:22-03:00",
+        "cluster": "403728fd609e83fb",
+        "hidden": false
+    },
+    {
+        "id": "8e8cc582a9c83e22",
+        "source": "correio",
+        "url": "https://correiodeitapetininga.com.br/noticia/80925/policia-investiga-desaparecimento-de-jovem-de-26-anos-em-itapetininga",
+        "title": "Polícia investiga desaparecimento de jovem de 26 anos em Itapetininga",
+        "summary": "A Polícia Civil, por meio da Delegacia de Investigações Gerais (DIG) de Itapetininga, investiga o desaparecimento de Otávio Bueno dos Santos Miranda, de 26 anos...",
+        "image": "https://correiodeitapetininga.com.br/api/share-image/report/80925?v=Banner_25560f53-e20b-40d7-b9c3-eed79ec27621_20261204132708.jpg",
+        "published_at": "2026-12-04T10:25:44-03:00",
+        "collected_at": "2026-12-04T13:58:22-03:00",
+        "cluster": "8e8cc582a9c83e22",
+        "hidden": false
+    },
+    {
         "id": "2f3cc532c074bf8d",
         "source": "tvsmais",
         "url": "https://www.tvsmais.com.br/comercio-tera-horario-especial-de-natal-em-sorocaba-jundiai-e-itapetininga/",
