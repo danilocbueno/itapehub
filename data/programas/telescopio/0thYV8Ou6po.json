@@ -6,6 +6,64 @@
     "date": "2026-12-03",
     "seconds": 3014,
     "found_at": "2026-12-03T22:09:57-03:00",
-    "attempts": 0,
-    "error": "gemini-3.5-flash-lite agentic: HTTP 503: gemini-3.5-flash-lite is currently experiencing high demand, spikes in demand are usually temporary. Please try again later. | gemini-3.5-flash-lite static: HTTP 400: The YouTube video cannot be processed: no supported video format is available for it."
+    "attempts": 1,
+    "article": {
+        "titulo": "Clube dos Bancários detalha Torneio Finals de Tênis em Itapetininga",
+        "linha_fina": "Competição esportiva distribui R$ 8 mil em premiação na categoria especial e atrai atletas de alto nível para a cidade.",
+        "lide": "No programa de quinta-feira (3), o presidente do Clube dos Bancários, Lucas Rolim, e o professor de tênis Leonardo Araújo detalharam o Torneio Finals de Tênis em entrevista ao programa Telescópio, da TV Itapê. A competição distribui R$ 8 mil em premiação na categoria especial e reúne atletas na cidade.",
+        "blocos": [
+            {
+                "intertitulo": "Estrutura do Clube",
+                "paragrafos": [
+                    "Segundo o presidente Lucas Rolim, o Clube dos Bancários conta atualmente com 1.250 sócios titulares e cerca de 4 mil frequentadores, além de 45 colaboradores. Rolim afirmou que a entidade precisou investir em infraestrutura e na construção de novas quadras para acompanhar a alta demanda pelo esporte na cidade."
+                ]
+            },
+            {
+                "intertitulo": "Premiação e Nível",
+                "paragrafos": [
+                    "O professor Leonardo Araújo destacou que o evento oferece R$ 8 mil em premiação na categoria especial, atraindo competidores de destaque regional e nacional. De acordo com os convidados, o torneio fortalece a modalidade e consolida o clube como referência na região."
+                ]
+            }
+        ],
+        "fechamento": "Os jogos ocorrem no Clube dos Bancários. Dados adicionais sobre inscrições, premiações e suporte estão disponíveis na arte exibida ao longo da transmissão.",
+        "participantes": [
+            {
+                "nome": "Fábio Miranda",
+                "papel": "apresentador"
+            },
+            {
+                "nome": "Lucas Rolim",
+                "papel": "presidente do Clube dos Bancários"
+            },
+            {
+                "nome": "Leonardo Araújo",
+                "papel": "professor de tênis"
+            }
+        ],
+        "momentos": [
+            {
+                "inicio": "07:07",
+                "segundos": 427,
+                "assunto": "Início da entrevista com o presidente do Clube dos Bancários"
+            },
+            {
+                "inicio": "07:51",
+                "segundos": 471,
+                "assunto": "Apresentação do professor de tênis Leonardo Araújo"
+            },
+            {
+                "inicio": "09:21",
+                "segundos": 561,
+                "assunto": "Lucas Rolim fala sobre a gestão e número de sócios do clube"
+            },
+            {
+                "inicio": "31:51",
+                "segundos": 1911,
+                "assunto": "Divulgação das informações e premiações do Torneio Finals de Tênis"
+            }
+        ],
+        "omitidos": []
+    },
+    "written_by": "gemini:gemini-3.5-flash-lite static",
+    "written_at": "2026-12-04T02:56:20-03:00"
 }
