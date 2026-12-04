@@ -1,0 +1,240 @@
+{
+    "date": "2026-12-03",
+    "attempts": 1,
+    "kind": "ia",
+    "article": {
+        "titulo": "Sabesp anuncia reajuste na conta de água e Natal Encantado começa em Itapetininga",
+        "linha_fina": "Confira os destaques desta quinta-feira (3): reajuste de tarifas, vagas no PAT, abertura de cursos técnicos e início das festividades natalinas na cidade.",
+        "lide": "Nesta quinta-feira (3), a Sabesp anunciou reajuste de 6,2% na conta de água em Itapetininga para o próximo ano. A cidade também iniciou a programação do Natal Encantado e abriu novas oportunidades de emprego e cursos técnicos.",
+        "blocos": [
+            {
+                "intertitulo": "Economia e Serviços",
+                "paragrafos": [
+                    "A Companhia de Saneamento Básico do Estado de São Paulo (Sabesp) informou que a conta de água terá um reajuste de 6,2% em Itapetininga e região a partir de janeiro, índice que supera a inflação.",
+                    "Para quem busca colocação no mercado, o Posto de Atendimento ao Trabalhador (PAT) oferece 381 vagas de emprego nesta sexta-feira (4). Além disso, a Prefeitura prorrogou as inscrições para o programa Mãos à Obra até o dia 10 de dezembro."
+                ],
+                "noticias": [
+                    "n3",
+                    "n9",
+                    "n10",
+                    "n16"
+                ]
+            },
+            {
+                "intertitulo": "Cultura e Lazer",
+                "paragrafos": [
+                    "A programação do Natal Encantado 2026 teve início nesta quinta-feira com atrações gratuitas na Praça Peixoto Gomide, incluindo apresentações culturais, decoração temática, Casa do Papai Noel, roda-gigante e carrossel.",
+                    "Também foram divulgados os detalhes da 6ª edição da Tarde de Histórias, marcada para o dia 12 de dezembro no Espaço Estação Leitura, que trará como tema a obra O Quebra-Nozes."
+                ],
+                "noticias": [
+                    "n4",
+                    "n7",
+                    "n8"
+                ]
+            },
+            {
+                "intertitulo": "Educação e Cidadania",
+                "paragrafos": [
+                    "O Instituto Federal de São Paulo (IFSP) abriu 790 vagas para cursos técnicos gratuitos em campi que atendem a região de Itapetininga, com inscrições que terminam nesta sexta-feira.",
+                    "Nos dias 1 e 2 de dezembro, o Ginásio Ayrton Senna da Silva sediou a solenidade de formatura do Programa Educacional de Resistência às Drogas e à Violência (PROERD), promovido pela Polícia Militar."
+                ],
+                "noticias": [
+                    "n2",
+                    "n6"
+                ]
+            },
+            {
+                "intertitulo": "Infraestrutura e Meio Ambiente",
+                "paragrafos": [
+                    "Moradores registraram caminhões despejando lixo a céu aberto em um antigo terreno da Fepasa na Vila Prado, área cedida à Prefeitura ao lado do ecoponto municipal. Um levantamento também apontou a perda de mais de 11 mil hectares de vegetação nativa no município entre 1985 e 2025.",
+                    "Na Rodovia Raposo Tavares (SP-270), a SPVias realiza trabalhos de recuperação do pavimento com interdições noturnas nesta quinta-feira nas alças de acesso e retorno."
+                ],
+                "noticias": [
+                    "n1",
+                    "n11",
+                    "n13"
+                ]
+            }
+        ]
+    },
+    "news": [
+        {
+            "id": "n1",
+            "title": "Recuperação do pavimento na SP-270 terá interdições noturnas em Itapetininga",
+            "summary": "A SPVias, uma empresa Motiva, avança com os trabalhos de recuperação do pavimento na Rodovia Raposo Tavares (SP-270), em Itapetininga. Nesta quinta-feira (3), as intervenções serão realizadas nas alças de acesso e retorno localizadas na…",
+            "url": "https://www.itapetininga.sp.gov.br/noticia/11096/recuperacao-do-pavimento-na-sp-270-tera-interdicoes-noturnas-em-itapetininga/",
+            "image": "https://www.itapetininga.sp.gov.br/admin/globalarq/noticia/noticia/651_366/409d7e8c00f5164bf1551d44ad161332.webp",
+            "sources": [
+                "Prefeitura"
+            ],
+            "time": "22:09"
+        },
+        {
+            "id": "n2",
+            "title": "Formatura do PROERD é realizada em Itapetininga",
+            "summary": "Nos dias 1 e 2 de dezembro, o Ginásio “Ayrton Senna da Silva” foi o palco de uma celebração da Formatura do PROERD (Programa Educacional de Resistência às Drogas e à Violência), uma iniciativa da Polícia Militar do Estado de São Paulo em…",
+            "url": "https://www.itapetininga.sp.gov.br/noticia/11095/formatura-do-proerd-e-realizada-em-itapetininga/",
+            "image": "https://www.itapetininga.sp.gov.br/admin/globalarq/noticia/noticia/651_366/e6f0d18c2e8005fda5b1aa86232d0fca.webp",
+            "sources": [
+                "Prefeitura"
+            ],
+            "time": "22:09"
+        },
+        {
+            "id": "n3",
+            "title": "PAT de Itapetininga tem 381 vagas de emprego nesta sexta-feira, 4 de dezembro",
+            "summary": "O Posto de Atendimento ao Trabalhador (PAT) de Itapetininga oferece na sexta-feira, dia 04 de dezembro, 381 vagas de emprego.",
+            "url": "https://www.itapetininga.sp.gov.br/noticia/11094/pat-de-itapetininga-tem-381-vagas-de-emprego-nesta-sexta-feira-4-de-dezembro/",
+            "image": "https://www.itapetininga.sp.gov.br/admin/globalarq/noticia/noticia/651_366/7cc84a1da07dda0a6d8731140fd832b3.webp",
+            "sources": [
+                "Prefeitura"
+            ],
+            "time": "22:09"
+        },
+        {
+            "id": "n4",
+            "title": "Vem aí a 6ª Edição da Tarde de Histórias no Espaço Estação Leitura e Biblioteca Comunitária de Itapetininga",
+            "summary": "Você já imaginou uma noite em que brinquedos ganham vida, reinos encantados se revelam e a magia do Natal transforma tudo ao redor?",
+            "url": "https://www.itapetininga.sp.gov.br/noticia/11093/vem-ai-a-6-edicao-da-tarde-de-historias-no-espaco-estacao-leitura-e-biblioteca-comunitaria-de-itapetininga/",
+            "image": "https://www.itapetininga.sp.gov.br/admin/globalarq/noticia/noticia/651_366/834eb0fcf03adf883ebf052408671b4c.webp",
+            "sources": [
+                "Prefeitura"
+            ],
+            "time": "22:09"
+        },
+        {
+            "id": "n5",
+            "title": "Confira as atrações esportivas para este fim de semana em Itapetininga",
+            "summary": "A Prefeitura de Itapetininga, por meio da Secretaria de Esporte, Lazer e Juventude, convida toda a população para prestigiar os eventos esportivos deste fim de semana.",
+            "url": "https://www.itapetininga.sp.gov.br/noticia/11091/confira-as-atracoes-esportivas-para-este-fim-de-semana-em-itapetininga/",
+            "image": "https://www.itapetininga.sp.gov.br/admin/globalarq/noticia/noticia/651_366/1319f3fb9d45a5b5970b5c0d3ddfcbe2.webp",
+            "sources": [
+                "Prefeitura"
+            ],
+            "time": "22:09"
+        },
+        {
+            "id": "n6",
+            "title": "IFSP abre 790 vagas para cursos técnicos gratuitos no interior de SP; inscrições terminam nesta sexta-feira",
+            "summary": "O Instituto Federal de São Paulo (IFSP) abriu 790 vagas para cursos técnicos gratuitos em diferentes campi das regiões de Itapetininga, Sorocaba, Bauru, São José do Rio Preto e Presidente Prudente (SP). Os interessados podem se inscrever…",
+            "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/03/ifsp-abre-790-vagas-para-cursos-tecnicos-gratuitos-no-interior-de-sp-inscricoes-terminam-nesta-sexta-feira.ghtml",
+            "image": "https://s2-g1.glbimg.com/ouGI4g1qoQyra2Bq2agLTgq62_s=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/E/0/eI6jVKQfq0pI08ndBN3g/i.jpg",
+            "sources": [
+                "g1"
+            ],
+            "time": "19:36"
+        },
+        {
+            "id": "n7",
+            "title": "Natal Encantado 2026 começa nesta quinta-feira com atrações gratuitas em Itapetininga",
+            "summary": "Programação na Praça Peixoto Gomide terá apresentações culturais, decoração temática, Casa do Papai Noel, roda-gigante e carrossel",
+            "url": "https://www.tvsmais.com.br/natal-encantado-2026-comeca-nesta-quinta-feira-com-atracoes-gratuitas-em-itapetininga/",
+            "image": "https://www.tvsmais.com.br/wp-content/uploads/2026/12/TVS-SBT-NOTICIAS-5-1.png",
+            "sources": [
+                "TVS+"
+            ],
+            "time": "19:30"
+        },
+        {
+            "id": "n8",
+            "title": "Itapetininga realiza 6ª edição da Tarde de Histórias com apresentação de “O Quebra-Nozes”",
+            "summary": "A Prefeitura de Itapetininga realiza no dia 12 de dezembro, às 15h, a 6ª edição da Tarde de Histórias, no Espaço Estação Leitura e Biblioteca Comunitária “Profº Domingos Portella”. O encontro terá como tema a obra “O Quebra-Nozes”…",
+            "url": "https://jornalpanoramico.com.br/itapetininga-realiza-6a-edicao-da-tarde-de-historias-com-apresentacao-de-o-quebra-nozes/",
+            "image": "https://jornalpanoramico.com.br/wp-content/uploads/2026/12/e78e7b0059f897e5bdc09db5018f710f.webp",
+            "sources": [
+                "Panorâmico"
+            ],
+            "time": "18:06"
+        },
+        {
+            "id": "n9",
+            "title": "Prefeitura de Itapetininga prorroga inscrições para programa Mãos à Obra até 10 de dezembro",
+            "summary": "A Prefeitura de Itapetininga prorrogou até 10 de dezembro o prazo de inscrições para o processo seletivo do programa Mãos à Obra, que oferece 80 vagas para bolsistas. Os selecionados receberão auxílio mensal de R$ 1.050 e irão atuar em…",
+            "url": "https://jornalpanoramico.com.br/prefeitura-de-itapetininga-prorroga-inscricoes-para-programa-maos-a-obra-ate-10-de-dezembro/",
+            "image": "https://jornalpanoramico.com.br/wp-content/uploads/2026/12/4d92f837551d894815de739e2183a35a.jpeg",
+            "sources": [
+                "Panorâmico"
+            ],
+            "time": "17:55"
+        },
+        {
+            "id": "n10",
+            "title": "SABESP anuncia reajuste de 6,2% na conta de água em Itapetininga",
+            "summary": "Medida começa a valer em janeiro em Itapetininga e região. Prazo para declaração de rebanhos termina nesta quinta-feira.",
+            "url": "https://itapehub.com/programas/jornal-do-meio-dia/2026-12-03/",
+            "image": "https://i.ytimg.com/vi/fmCNDDtxpgY/hqdefault.jpg",
+            "sources": [
+                "Rádio Super Difusora · Jornal do Meio-Dia"
+            ],
+            "time": "15:17"
+        },
+        {
+            "id": "n11",
+            "title": "Itapetininga perdeu 11 mil hectares de vegetação nativa; especialista alerta para impactos ambientais",
+            "summary": "Itapetininga perdeu mais de 11,1 mil hectares de vegetação nativa entre 1985 e 2025, uma redução que fez a participação dessas áreas no território municipal cai...",
+            "url": "https://correiodeitapetininga.com.br/noticia/80924/itapetininga-perdeu-11-mil-hectares-de-vegetacao-nativa-especialista-alerta-para-impactos-ambientais",
+            "image": "https://correiodeitapetininga.com.br/api/share-image/report/80924?v=Banner_54ad01d7-e703-44c5-9fea-a128ac121e1e_20261203163032.jpg",
+            "sources": [
+                "Correio"
+            ],
+            "time": "13:28"
+        },
+        {
+            "id": "n12",
+            "title": "Clube dos Bancários detalha Torneio Finals de Tênis em Itapetininga",
+            "summary": "Competição esportiva distribui R$ 8 mil em premiação na categoria especial e atrai atletas de alto nível para a cidade.",
+            "url": "https://itapehub.com/programas/telescopio/2026-12-03-torneio-finals-de-tenis-no-clube-dos-bancarios/",
+            "image": "https://i.ytimg.com/vi/0thYV8Ou6po/hqdefault.jpg",
+            "sources": [
+                "TV Itapê · Telescópio"
+            ],
+            "time": "12:50"
+        },
+        {
+            "id": "n13",
+            "title": "Moradores flagram caminhões despejando lixo a céu aberto em antigo terreno da Fepasa em Itapetininga",
+            "summary": "Um antigo terreno da Fepasa, cedido à Prefeitura de Itapetininga e localizado na região da Vila Prado, ao lado do ecoponto municipal, tem sido utilizado para o...",
+            "url": "https://correiodeitapetininga.com.br/noticia/80923/moradores-flagram-caminhoes-despejando-lixo-a-ceu-aberto-em-antigo-terreno-da-fepasa-em-itapetininga",
+            "image": "https://correiodeitapetininga.com.br/api/share-image/report/80923?v=Banner_a62d8ba9-469a-4e8d-bf9a-d1f28a2911db_20261203150618.jpg",
+            "sources": [
+                "Correio"
+            ],
+            "time": "12:02"
+        },
+        {
+            "id": "n14",
+            "title": "Festival indoor, espetáculo de Natal, Péricles + Turma do Pagode e mais: confira os eventos deste final de semana em Itapetininga e Região",
+            "summary": "O primeiro final de semana de dezembro está recheado de atrações na região de Itapetininga (SP). Em Tatuí, haverá uma Master Class de piano com Daniel Rojas, professor que mistura a cultura latino-americana com música clássica…",
+            "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/03/agenda-cultural-itapetininga.ghtml",
+            "image": "https://s2-g1.glbimg.com/1sYLWyHUATiWd5h2iXXiTma8EZM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/G/t/k72YcvR1K7YtKcUAvl9g/master-class.jpeg",
+            "sources": [
+                "g1"
+            ],
+            "time": "11:36"
+        },
+        {
+            "id": "n15",
+            "title": "Avenida secular serve de fundo às gloriosas escolas da “Peixoto Gomide”",
+            "summary": "No Correio há 20 anos",
+            "url": "https://correiodeitapetininga.com.br/noticia/80922/avenida-secular-serve-de-fundo-as-gloriosas-escolas-da-peixoto-gomide",
+            "image": "https://correiodeitapetininga.com.br/api/share-image/report/80922?v=Banner_42e14de6-5167-4b85-bbcd-238523ae8ba4_20261203140019.jpg",
+            "sources": [
+                "Correio"
+            ],
+            "time": "10:59"
+        },
+        {
+            "id": "n16",
+            "title": "Conta de água da Sabesp aumenta 6,2% em Itapetininga; reajuste supera inflação",
+            "summary": "Os consumidores de Itapetininga e dos demais municípios paulistas atendidos pela Companhia de Saneamento Básico do Estado de São Paulo (Sabesp) começarão 2027 p...",
+            "url": "https://correiodeitapetininga.com.br/noticia/80921/conta-de-agua-da-sabesp-aumenta-62-em-itapetininga-reajuste-supera-inflacao",
+            "image": "https://correiodeitapetininga.com.br/api/share-image/report/80921?v=Banner_8b81ebe5-c19a-4b2e-8196-4e7bc7468be7_20261203135156.jpg",
+            "sources": [
+                "Correio"
+            ],
+            "time": "10:50"
+        }
+    ],
+    "written_by": "gemini:gemini-3.5-flash-lite",
+    "written_at": "2026-12-04T05:19:30-03:00"
+}

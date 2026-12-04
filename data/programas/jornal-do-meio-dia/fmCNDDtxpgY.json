@@ -5,5 +5,90 @@
     "topic": "",
     "date": "2026-12-03",
     "seconds": 11844,
-    "found_at": "2026-12-03T22:09:57-03:00"
+    "found_at": "2026-12-03T22:09:57-03:00",
+    "attempts": 1,
+    "article": {
+        "titulo": "SABESP anuncia reajuste de 6,2% na conta de água em Itapetininga",
+        "linha_fina": "Medida começa a valer em janeiro em Itapetininga e região. Prazo para declaração de rebanhos termina nesta quinta-feira.",
+        "lide": "No programa Jornal do Meio-Dia, da Rádio Super Difusora, de quinta-feira (3), os apresentadores anunciaram o reajuste de 6,2% na tarifa de água da Sabesp em Itapetininga e região a partir de janeiro. A edição também destacou o prazo limite para a declaração de rebanhos e debateu os direitos das pessoas com deficiência.",
+        "blocos": [
+            {
+                "intertitulo": "Tarifa e Rebanhos",
+                "paragrafos": [
+                    "A Sabesp anunciou o reajuste de 6,2% nas tarifas de água e esgoto em Itapetininga e municípios da região, com vigência a partir de janeiro. O aumento foi aprovado pela agência reguladora do estado de São Paulo.",
+                    "Além disso, produtores rurais têm até a meia-noite desta quinta-feira (3) para realizar a declaração obrigatória de rebanhos no sistema Gedave."
+                ]
+            },
+            {
+                "intertitulo": "Inclusão Social",
+                "paragrafos": [
+                    "Durante o programa, a celebração do Dia Internacional das Pessoas com Deficiência motivou debates sobre acessibilidade, transporte, mercado de trabalho e inclusão social na cidade.",
+                    "Convidados com deficiência visual relataram avanços nas últimas décadas, mas apontaram barreiras atitudinais e estruturais que ainda precisam ser superadas com o apoio do poder público e da sociedade."
+                ]
+            },
+            {
+                "intertitulo": "Maioridade Penal",
+                "paragrafos": [
+                    "No quadro de segurança pública, o delegado Luiz Henrique Soubhia Nunes comentou sobre a discussão em torno da redução da maioridade penal no Brasil.",
+                    "Segundo o delegado, o sistema atual avalia o discernimento psicológico da pessoa, ressaltando a complexidade do tema e a necessidade de constante aprimoramento na legislação."
+                ]
+            }
+        ],
+        "fechamento": "Produtores rurais podem realizar a declaração obrigatória de rebanhos pelo site gedave.sp.gov.br ou em unidades de defesa agropecuária até a meia-noite desta quinta-feira (3).",
+        "participantes": [
+            {
+                "nome": "Antonio Luiz",
+                "papel": "apresentador"
+            },
+            {
+                "nome": "Juliana Fernandes",
+                "papel": "apresentadora"
+            },
+            {
+                "nome": "Rafael France",
+                "papel": "convidado"
+            },
+            {
+                "nome": "Wesley Gamaliel",
+                "papel": "convidado"
+            },
+            {
+                "nome": "Luiz Henrique Soubhia Nunes",
+                "papel": "delegado"
+            }
+        ],
+        "momentos": [
+            {
+                "inicio": "03:16",
+                "segundos": 196,
+                "assunto": "Reajuste na conta de água a partir de janeiro"
+            },
+            {
+                "inicio": "03:28",
+                "segundos": 208,
+                "assunto": "Prazo limite para a declaração obrigatória de rebanhos"
+            },
+            {
+                "inicio": "08:41",
+                "segundos": 521,
+                "assunto": "Dia Internacional das Pessoas com Deficiência e inclusão"
+            },
+            {
+                "inicio": "36:55",
+                "segundos": 2215,
+                "assunto": "Detalhes sobre o reajuste tarifário da Sabesp"
+            },
+            {
+                "inicio": "46:54",
+                "segundos": 2814,
+                "assunto": "Debate sobre maioridade penal e segurança com o delegado"
+            }
+        ],
+        "omitidos": [
+            "06:34 - Relato sobre morte de criança em enxurrada em Guapiara (assunto sensível envolvendo morte de pessoa identificada)",
+            "42:15 - Investigação de trabalho análogo à escravidão em fazenda de Ribeirão Branco (assunto sensível com denúncia e crime)"
+        ]
+    },
+    "written_by": "gemini:gemini-3.5-flash-lite static",
+    "written_at": "2026-12-04T05:18:29-03:00"
 }
