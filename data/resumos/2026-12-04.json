@@ -1,0 +1,193 @@
+{
+    "date": "2026-12-04",
+    "attempts": 1,
+    "kind": "ia",
+    "article": {
+        "titulo": "Itapetininga conquista certificações em saúde; cidade tem obras, vagas e Natal Encantado",
+        "linha_fina": "Rodovias registram obras e acidentes, comércio adota horário especial e praça recebe atrações natalinas.",
+        "lide": "Itapetininga recebeu nesta sexta-feira (4) três certificações nacionais do Ministério da Saúde. A cidade também registra alterações no trânsito devido a obras e eventos, além de novidades no emprego e no comércio.",
+        "blocos": [
+            {
+                "intertitulo": "Saúde Pública",
+                "paragrafos": [
+                    "Itapetininga conquistou três certificações nacionais concedidas pelo Ministério da Saúde pela eliminação da transmissão vertical de HIV, sífilis e hepatite B, em cerimônia realizada nesta sexta-feira (4).",
+                    "A Prefeitura também reforça ações da campanha Dezembro Laranja com foco na prevenção ao câncer de pele."
+                ],
+                "noticias": [
+                    "n2",
+                    "n5"
+                ]
+            },
+            {
+                "intertitulo": "Trânsito e Obras",
+                "paragrafos": [
+                    "A Rodovia Raposo Tavares recebe novas etapas de obras noturnas de pavimentação executadas pela SPVias.",
+                    "No próximo domingo (6), oito vias de Itapetininga terão interdições temporárias das 6h às 10h devido à realização de um evento esportivo."
+                ],
+                "noticias": [
+                    "n1",
+                    "n8"
+                ]
+            },
+            {
+                "intertitulo": "Emprego e Lazer",
+                "paragrafos": [
+                    "O Posto de Atendimento ao Trabalhador (PAT) de Itapetininga oferece 377 vagas de emprego para a próxima segunda-feira (7).",
+                    "O comércio local conta com horário especial em dezembro e a Praça Peixoto Gomide recebe as atrações do Natal Encantado."
+                ],
+                "noticias": [
+                    "n3",
+                    "n6",
+                    "n12"
+                ]
+            },
+            {
+                "intertitulo": "Segurança",
+                "paragrafos": [
+                    "Um motociclista de 18 anos morreu após ser atingido por um carro enquanto acessava a Rodovia Raposo Tavares.",
+                    "A Polícia Civil, por meio da Delegacia de Investigações Gerais, investiga o desaparecimento de um jovem de 26 anos na cidade."
+                ],
+                "noticias": [
+                    "n7",
+                    "n11"
+                ]
+            }
+        ]
+    },
+    "news": [
+        {
+            "id": "n1",
+            "title": "SPVias executa nova etapa de obras noturnas de pavimentação na Raposo Tavares, em Itapetininga",
+            "summary": "A SPVias, uma empresa Motiva, prossegue nesta sexta-feira (4) com os trabalhos de recuperação do pavimento da Rodovia Raposo Tavares (SP-270), em Itapetininga. Após as intervenções no km 168, na noite de quinta-feira (3), as equipes da…",
+            "url": "https://www.itapetininga.sp.gov.br/noticia/11102/spvias-executa-nova-etapa-de-obras-noturnas-de-pavimentacao-na-raposo-tavares-em-itapetininga/",
+            "image": "https://www.itapetininga.sp.gov.br/admin/globalarq/noticia/noticia/651_366/7c6981747a9242e188b414a949160206.webp",
+            "sources": [
+                "Prefeitura"
+            ],
+            "time": "22:48"
+        },
+        {
+            "id": "n2",
+            "title": "Itapetininga conquista três certificações nacionais pela eliminação da transmissão vertical de HIV, sífilis e hepatite B",
+            "summary": "Itapetininga está entre os municípios brasileiros reconhecidos pelo Ministério da Saúde com importantes certificações na área da saúde pública. A conquista foi celebrada nesta sexta-feira, 4 de dezembro, durante cerimônia realizada em…",
+            "url": "https://www.itapetininga.sp.gov.br/noticia/11101/itapetininga-conquista-tres-certificacoes-nacionais-pela-eliminacao-da-transmissao-vertical-de-hiv-sifilis-e-hepatite-b/",
+            "image": "https://www.itapetininga.sp.gov.br/admin/globalarq/noticia/noticia/651_366/d98c46a52e17f542df5955b362eefb32.webp",
+            "sources": [
+                "Prefeitura"
+            ],
+            "time": "22:48"
+        },
+        {
+            "id": "n3",
+            "title": "“Natal Encantado” em Itapetininga traz show teatral “Uma Viagem de Natal” e show com a Banda Doctor’s Pop nesta sexta-feira 04)",
+            "summary": "O fim de semana começa animado em Itapetininga com as atrações do tradicional “Natal Encantado”, celebrado na Praça Peixoto Gomide.",
+            "url": "https://www.itapetininga.sp.gov.br/noticia/11100/-natal-encantado-em-itapetininga-traz-show-teatral-uma-viagem-de-natal-e-show-com-a-banda-doctors-pop-nesta-sexta-feira-04/",
+            "image": "https://www.itapetininga.sp.gov.br/admin/globalarq/noticia/noticia/651_366/87734bdae47c1b3208242dc3346a4524.webp",
+            "sources": [
+                "Prefeitura"
+            ],
+            "time": "22:48"
+        },
+        {
+            "id": "n4",
+            "title": "EXAR - EXERCÍCIO DE APRESENTAÇÃO DA RESERVA 2026 / 2027",
+            "summary": "O Exercício de Apresentação da Reserva (EXAR / 2026/2027) será realizado no período de 01 de dezembro de 2026 a 31 de janeiro de 2027, participam do Exercício de Apresentação da Reserva os militares que foram licenciados ou passaram para a…",
+            "url": "https://www.itapetininga.sp.gov.br/noticia/11099/exar-exercicio-de-apresentacao-da-reserva-2026-2027/",
+            "image": "https://www.itapetininga.sp.gov.br/admin/globalarq/noticia/noticia/651_366/86622f2c938b75aa21dc7ef490cfd66a.webp",
+            "sources": [
+                "Prefeitura"
+            ],
+            "time": "22:48"
+        },
+        {
+            "id": "n5",
+            "title": "Dezembro Laranja: Secretaria da Mulher reforça a importância da prevenção ao câncer de pele com doação de protetores solares",
+            "summary": "Em alusão à campanha Dezembro Laranja, mês dedicado à conscientização, prevenção e diagnóstico precoce do câncer de pele, a Prefeitura de Itapetininga, por meio da Secretaria de Políticas Públicas para Mulheres, reforça a importância dos…",
+            "url": "https://www.itapetininga.sp.gov.br/noticia/11098/dezembro-laranja-secretaria-da-mulher-reforca-a-importancia-da-prevencao-ao-cancer-de-pele-com-doacao-de-protetores-solares/",
+            "image": "https://www.itapetininga.sp.gov.br/admin/globalarq/noticia/noticia/651_366/c4525f3a78bb4d3588269103a76ed6a9.webp",
+            "sources": [
+                "Prefeitura"
+            ],
+            "time": "22:48"
+        },
+        {
+            "id": "n6",
+            "title": "PAT de Itapetininga tem 377 vagas de emprego na próxima segunda-feira, 7 de dezembro",
+            "summary": "O Posto de Atendimento ao Trabalhador (PAT) de Itapetininga oferece na próxima segunda-feira, dia 07 de dezembro, 377 vagas de emprego.",
+            "url": "https://www.itapetininga.sp.gov.br/noticia/11097/pat-de-itapetininga-tem-377-vagas-de-emprego-na-proxima-segunda-feira-7-de-dezembro/",
+            "image": "https://www.itapetininga.sp.gov.br/admin/globalarq/noticia/noticia/651_366/85adce7fb0958e08349da3a9e8aaac8a.webp",
+            "sources": [
+                "Prefeitura"
+            ],
+            "time": "22:48"
+        },
+        {
+            "id": "n7",
+            "title": "Motociclista de 18 anos morre após ser atingido por carro em rodovia de Itapetininga",
+            "summary": "Um motociclista morreu após ser atingido por um carro enquanto acessava a Rodovia Raposo Tavares (SP-270), em Itapetininga (SP), no fim da tarde de quinta-feira (3). Conforme apurado pela TV TEM, a vítima é Gabriel Cleto Marcondes, de 18…",
+            "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/04/motociclista-de-18-anos-morre-apos-ser-atingido-por-carro-em-rodovia-de-itapetininga.ghtml",
+            "image": "https://s2-g1.glbimg.com/3n2Zx3LUsdOmCQrkocknCwOjfkI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/n/j/2cmBAHRGef5XhycbDHbQ/whatsapp-image-2026-12-04-at-17.04.52.jpeg",
+            "sources": [
+                "g1"
+            ],
+            "time": "17:09"
+        },
+        {
+            "id": "n8",
+            "title": "Evento esportivo interdita ruas de Itapetininga no próximo domingo",
+            "summary": "Oito vias de Itapetininga terão interdições temporárias no próximo domingo, dia 6, das 6h às 10h, devido à realização da última etapa do Circuito Correr e Camin...",
+            "url": "https://correiodeitapetininga.com.br/noticia/80927/evento-esportivo-interdita-ruas-de-itapetininga-no-proximo-domingo",
+            "image": "https://correiodeitapetininga.com.br/api/share-image/report/80927?v=Banner_dddc4510-0246-4e54-8b0b-6730110d3120_20261204184513.jpg",
+            "sources": [
+                "Correio"
+            ],
+            "time": "15:44"
+        },
+        {
+            "id": "n9",
+            "title": "Debate discute paralisação de escolas e reorganização da rede municipal",
+            "summary": "Programa aborda fechamento de unidades, impactos para famílias e parecer do Conselho Municipal de Educação sobre mudanças na rede de ensino.",
+            "url": "https://itapehub.com/programas/telescopio/2026-12-04-debate-sobre-a-educacao/",
+            "image": "https://i.ytimg.com/vi/uB7fKIDnpNQ/hqdefault.jpg",
+            "sources": [
+                "TV Itapê · Telescópio"
+            ],
+            "time": "13:18"
+        },
+        {
+            "id": "n10",
+            "title": "Polícia apreende mais de 20 kg de drogas e prende 11 pessoas em operação em Cerquilho e Boituva",
+            "summary": "Mais de 20 kg de drogas foram apreendidos e 11 pessoas foram presas durante a Operação Colapso, realizada pela Polícia Civil nesta quinta-feira (3), em Cerquilho (SP) e na zona rural de Boituva (SP). A ação foi coordenada pela Delegacia de…",
+            "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/04/operacao-em-cerquilho-e-boituva.ghtml",
+            "image": "https://s2-g1.glbimg.com/GnE9vyP1EpA9Ff9up-F6xxzDpiI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/P/v/RD9asPQg6hthtLTQujEA/whatsapp-image-2026-12-04-at-09.55.23.jpeg",
+            "sources": [
+                "g1"
+            ],
+            "time": "10:31"
+        },
+        {
+            "id": "n11",
+            "title": "Polícia investiga desaparecimento de jovem de 26 anos em Itapetininga",
+            "summary": "A Polícia Civil, por meio da Delegacia de Investigações Gerais (DIG) de Itapetininga, investiga o desaparecimento de Otávio Bueno dos Santos Miranda, de 26 anos...",
+            "url": "https://correiodeitapetininga.com.br/noticia/80925/policia-investiga-desaparecimento-de-jovem-de-26-anos-em-itapetininga",
+            "image": "https://correiodeitapetininga.com.br/api/share-image/report/80925?v=Banner_25560f53-e20b-40d7-b9c3-eed79ec27621_20261204132708.jpg",
+            "sources": [
+                "Correio"
+            ],
+            "time": "10:25"
+        },
+        {
+            "id": "n12",
+            "title": "Comércio terá horário especial de Natal em Sorocaba, Jundiaí e Itapetininga",
+            "summary": "Lojas terão funcionamento estendido em dezembro para atender consumidores durante as compras de fim de ano",
+            "url": "https://www.tvsmais.com.br/comercio-tera-horario-especial-de-natal-em-sorocaba-jundiai-e-itapetininga/",
+            "image": "https://www.tvsmais.com.br/wp-content/uploads/2025/11/Comercios-de-Sorocaba-registram-expectativa-de-alta-nas-vendas-com-chegada-do-Natal.jpg",
+            "sources": [
+                "TVS+"
+            ],
+            "time": "09:22"
+        }
+    ],
+    "written_by": "gemini:gemini-3.5-flash-lite",
+    "written_at": "2026-12-05T04:57:50-03:00"
+}

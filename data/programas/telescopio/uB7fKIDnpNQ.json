@@ -6,6 +6,85 @@
     "date": "2026-12-04",
     "seconds": 4716,
     "found_at": "2026-12-04T13:58:43-03:00",
-    "attempts": 0,
-    "error": "gemini-3.5-flash-lite agentic: HTTP 503: gemini-3.5-flash-lite is currently experiencing high demand, spikes in demand are usually temporary. Please try again later. | gemini-3.5-flash-lite static: HTTP 400: The YouTube video cannot be processed: no supported video format is available for it."
+    "attempts": 1,
+    "article": {
+        "titulo": "Debate discute paralisação de escolas e reorganização da rede municipal",
+        "linha_fina": "Programa aborda fechamento de unidades, impactos para famílias e parecer do Conselho Municipal de Educação sobre mudanças na rede de ensino.",
+        "lide": "No programa Telescópio, da TV Itapê, de sexta-feira (4), mães de alunos e o presidente do Conselho Municipal de Educação debateram a paralisação e reorganização de escolas municipais em Itapetininga. A discussão envolveu críticas à falta de vagas no sistema e impactos no atendimento, enquanto o conselho destacou a busca por otimização de espaço e economia pública.",
+        "blocos": [
+            {
+                "intertitulo": "Fechamento de unidades",
+                "paragrafos": [
+                    "Mães de alunos apontaram que a Escola Municipal Jacira e outras unidades como Casa da Providência, Iolanda e São José enfrentam processos de paralisação ou vinculação. Segundo uma das participantes, a falta de inclusão da escola no sistema de matrículas nos últimos dois anos inviabilizou a comprovação de demanda por parte da comunidade.",
+                    "Elas também criticaram a falta de diálogo prévio da Secretaria Municipal de Educação, a realocação de funcionários considerados adidos e a distância para outras unidades escolares, destacando o impacto na rotina das famílias e a perda da identidade histórica das instituições."
+                ]
+            },
+            {
+                "intertitulo": "Parecer do conselho",
+                "paragrafos": [
+                    "O presidente do Conselho Municipal de Educação explicou que o colegiado emitiu parecer favorável às propostas de reorganização apresentadas pela Prefeitura, apontando a necessidade de otimização de espaço e redução de despesas na administração pública.",
+                    "No entanto, o conselho fez ressalvas e recomendações, posicionando-se contra a perda dos nomes tradicionais das escolas incorporadas e destacando a importância de planejamento prévio, garantia de transporte adequado e preservação da qualidade do atendimento aos alunos."
+                ]
+            }
+        ],
+        "fechamento": "Unidades escolares e conselhos continuam em discussão com a administração municipal para esclarecer o cronograma de atendimento e a lotação das salas de aula.",
+        "participantes": [
+            {
+                "nome": "",
+                "papel": "apresentador"
+            },
+            {
+                "nome": "",
+                "papel": "mãe de aluno"
+            },
+            {
+                "nome": "",
+                "papel": "mãe de aluno e integrante do conselho escolar"
+            },
+            {
+                "nome": "",
+                "papel": "presidente do Conselho Municipal de Educação"
+            }
+        ],
+        "momentos": [
+            {
+                "inicio": "06:05",
+                "segundos": 365,
+                "assunto": "Abertura do programa e debate sobre educação e fechamento de escolas"
+            },
+            {
+                "inicio": "10:15",
+                "segundos": 615,
+                "assunto": "Discussão sobre o conselho escolar e alegações de falta de demanda na Escola Jacira"
+            },
+            {
+                "inicio": "13:30",
+                "segundos": 810,
+                "assunto": "Participação do presidente do Conselho Municipal de Educação sobre a reorganização da rede"
+            },
+            {
+                "inicio": "25:00",
+                "segundos": 1500,
+                "assunto": "Explicação sobre a paralisação de outras escolas, como Casa da Providência e Iolanda"
+            },
+            {
+                "inicio": "30:30",
+                "segundos": 1830,
+                "assunto": "Parecer do Conselho Municipal de Educação e ressalvas sobre nomenclatura"
+            },
+            {
+                "inicio": "45:00",
+                "segundos": 2700,
+                "assunto": "Relatos sobre funcionários adidos e falta de planejamento na transição"
+            },
+            {
+                "inicio": "54:30",
+                "segundos": 3270,
+                "assunto": "Debate sobre transporte escolar, quilometragem e infraestrutura"
+            }
+        ],
+        "omitidos": []
+    },
+    "written_by": "gemini:gemini-3.5-flash-lite agentic",
+    "written_at": "2026-12-05T04:56:15-03:00"
 }
