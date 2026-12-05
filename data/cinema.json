@@ -1,5 +1,5 @@
 {
-    "fetched_at": "2026-12-05T04:55:57-03:00",
+    "fetched_at": "2026-12-05T11:20:14-03:00",
     "name": "Grupo Cine Itapetininga",
     "url": "https://www.grupocine.com.br/itapetininga/programacao",
     "days": [
@@ -119,10 +119,6 @@
                         {
                             "info": "Sala 1 · Dublado · 2D",
                             "times": [
-                                {
-                                    "time": "10:30",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9lbmZlaXRpY2FkYXMtYmVtLXZpbmRvcy1hLWhleGUtc2Vzc2FvLWF6dWwvZ3J1cG8tY2luZS1pdGFwZXRpbmluZ2EvMjAyNi0wNS0xMi8xMWYxZWRjMDFkYTQ2ZmNlODBlNjlhZTliYmJjNWExMg"
-                                },
                                 {
                                     "time": "14:10",
                                     "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9lbmZlaXRpY2FkYXMtYmVtLXZpbmRvcy1hLWhleGUtZHViL2dydXBvLWNpbmUtaXRhcGV0aW5pbmdhLzIwMjYtMDUtMTIvMTFmMWVkYzAxZGE0NmZlNjgwZTY5YWU5YmJiYzVhMTI"

@@ -5,5 +5,110 @@
     "topic": "",
     "date": "2026-12-04",
     "seconds": 3537,
-    "found_at": "2026-12-04T13:58:43-03:00"
+    "found_at": "2026-12-04T13:58:43-03:00",
+    "attempts": 1,
+    "article": {
+        "titulo": "Prefeitura de Itapetininga prorroga inscrições para o Mãos à Obra",
+        "linha_fina": "Prazo para concorrer a 80 vagas no programa municipal foi estendido até quinta-feira (10). Fim de semana tem oficina literária e interdição no trânsito.",
+        "lide": "No programa Jornal do Meio-Dia, da Rádio Super Difusora, desta sexta-feira (4), a Prefeitura de Itapetininga anunciou a prorrogação das inscrições para o programa Mãos à Obra até o dia 10 de dezembro. A edição também destacou eventos culturais, alterações no trânsito e oportunidades de qualificação na cidade.",
+        "blocos": [
+            {
+                "intertitulo": "Mãos à Obra",
+                "paragrafos": [
+                    "A Prefeitura de Itapetininga prorrogou até a próxima quinta-feira (10) as inscrições para o processo seletivo do programa Mãos à Obra, que oferece 80 vagas para pessoas desempregadas atuarem em serviços de zeladoria e manutenção nos bairros.",
+                    "Os selecionados receberão uma bolsa mensal de R$ 1.050 para uma jornada de 30 horas semanais, de segunda a sábado. As inscrições são presenciais e divididas em categorias voltadas a pessoas de baixa renda, inscritos no PATE e beneficiários de programas sociais."
+                ]
+            },
+            {
+                "intertitulo": "Oficina Literária",
+                "paragrafos": [
+                    "Neste sábado (5), às 15h, o Espaço Viagem com os Livros recebe a oficina literária Mulheres, Corpo e Poesia, ministrada pela doutora em literatura Vivian Leme Haner. O encontro abordará a literatura de autoria feminina e trará atividades práticas de produção artística.",
+                    "Embora as vagas presenciais estejam esgotadas devido ao tamanho do espaço, a organizadora destacou que novas edições serão divulgadas nas redes sociais dos espaços culturais independentes do município."
+                ]
+            },
+            {
+                "intertitulo": "Trânsito e Ensino",
+                "paragrafos": [
+                    "Neste domingo (6), a última etapa do circuito Correr e Caminhar com Saúde provocará a interdição de oito ruas na região do Instituto Federal de São Paulo (IFSP), com bloqueios a partir das 6h e previsão de liberação às 10h.",
+                    "Além disso, o IFSP encerra nesta sexta-feira (4) as inscrições para 200 vagas gratuitas em cursos técnicos, com seleção por sorteio eletrônico agendado para o dia 15 de dezembro."
+                ]
+            }
+        ],
+        "fechamento": "As inscrições presenciais para o Mãos à Obra devem ser feitas de segunda a quinta-feira, das 9h às 16h, no PATE (Rua Monsenhor Soares, 251) ou na Secretaria de Assistência Social, dependendo da categoria da vaga.",
+        "participantes": [
+            {
+                "nome": "Juliana Fernandes",
+                "papel": "apresentadora"
+            },
+            {
+                "nome": "Antônio Luís",
+                "papel": "locutor"
+            },
+            {
+                "nome": "Antônio Rodrigo",
+                "papel": "responsável pela previsão do tempo"
+            },
+            {
+                "nome": "Vivian Leme Haner",
+                "papel": "doutora em literatura e entrevistada"
+            },
+            {
+                "nome": "Renata Carmen de Oliveira",
+                "papel": "coordenadora institucional do CECATE Sudeste"
+            }
+        ],
+        "momentos": [
+            {
+                "inicio": "04:30",
+                "segundos": 270,
+                "assunto": "Previsão do tempo e nível do Rio Itapetininga"
+            },
+            {
+                "inicio": "07:49",
+                "segundos": 469,
+                "assunto": "Entrevista sobre a oficina literária Mulheres, Corpo e Poesia"
+            },
+            {
+                "inicio": "19:20",
+                "segundos": 1160,
+                "assunto": "Agenda cultural do fim de semana na região"
+            },
+            {
+                "inicio": "26:09",
+                "segundos": 1569,
+                "assunto": "Interdição de trânsito para corrida de rua no domingo"
+            },
+            {
+                "inicio": "29:58",
+                "segundos": 1798,
+                "assunto": "Prorrogação de inscrições para o programa municipal Mãos à Obra"
+            },
+            {
+                "inicio": "33:15",
+                "segundos": 1995,
+                "assunto": "Prazo para cursos técnicos gratuitos do IFSP"
+            },
+            {
+                "inicio": "36:10",
+                "segundos": 2170,
+                "assunto": "Formação regional sobre transporte escolar"
+            },
+            {
+                "inicio": "41:10",
+                "segundos": 2470,
+                "assunto": "Suspensão de aulas em creche em Guareí por Covid-19"
+            },
+            {
+                "inicio": "52:40",
+                "segundos": 3160,
+                "assunto": "Início do Feirão Casa Paulista"
+            }
+        ],
+        "omitidos": [
+            "04:59 - Operação policial com prisões e apreensão de drogas em Cerquilho e Boituva, omitida por envolver acusações e prisões",
+            "48:10 - Notas de falecimento de moradores, omitidas por envolver morte de pessoas identificadas"
+        ]
+    },
+    "written_by": "gemini:gemini-3.5-flash-lite agentic",
+    "written_at": "2026-12-05T11:20:26-03:00"
 }
