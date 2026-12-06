@@ -1,0 +1,56 @@
+{
+    "date": "2026-12-05",
+    "attempts": 1,
+    "kind": "ia",
+    "article": {
+        "titulo": "Festival de Xadrez abre inscrições e comércio anuncia novidade",
+        "linha_fina": "Competição municipal ocorre em dezembro e loja local passa a revender marca importada.",
+        "lide": "Neste sábado (5), Itapetininga destaca a abertura de inscrições para o Festival de Xadrez 2026, previsto para o dia 12 no Ginásio Municipal. No comércio, uma loja local conquistou autorização para revender perfumes importados.",
+        "blocos": [
+            {
+                "intertitulo": "Esporte",
+                "paragrafos": [
+                    "Estão abertas as inscrições para o Festival de Xadrez 2026 em Itapetininga. A competição acontece no dia 12 de dezembro, no Ginásio Municipal Ayrton Senna da Silva, com categorias para diferentes idades."
+                ],
+                "noticias": [
+                    "n2"
+                ]
+            },
+            {
+                "intertitulo": "Comércio",
+                "paragrafos": [
+                    "A Outlet das Marias tornou-se revendedora autorizada da Lattafa. A autorização foi concedida pela Rebaji Distribuidora para a comercialização de produtos da marca de perfumes importados."
+                ],
+                "noticias": [
+                    "n1"
+                ]
+            }
+        ]
+    },
+    "news": [
+        {
+            "id": "n1",
+            "title": "Outlet das Marias é revendedora autorizada da Lattafa",
+            "summary": "A Outlet das Marias foi oficialmente autorizada pela Rebaji Distribuidora a comercializar produtos da marca Lattafa, conhecida por sua linha de perfumes importados. Com a autorização, a loja passa a oferecer os produtos da marca em seu…",
+            "url": "https://www.jornaldeitapetininga.com.br/noticias/outlet-das-marias-e-revendedora-autorizada-da-lattafa",
+            "image": "https://www.jornaldeitapetininga.com.br/arquivos_personalizados/uploads/noticias/fotos/outlet-das-marias-e-autorizada-a-vender-perfumes-lattafa-74026de0b3.jpg",
+            "sources": [
+                "Jornal"
+            ],
+            "time": "21:21"
+        },
+        {
+            "id": "n2",
+            "title": "Estão abertas as inscrições para o Festival de Xadrez 2026 em Itapetininga",
+            "summary": "Competição acontece no dia 12 de dezembro, no Ginásio Municipal Ayrton Senna da Silva, com categorias para diferentes idades",
+            "url": "https://www.tvsmais.com.br/estao-abertas-as-inscricoes-para-o-festival-de-xadrez-2026-em-itapetininga/",
+            "image": "https://www.tvsmais.com.br/wp-content/uploads/2026/12/imagem-capa-Site-1-3.png",
+            "sources": [
+                "TVS+"
+            ],
+            "time": "13:10"
+        }
+    ],
+    "written_by": "gemini:gemini-3.5-flash-lite",
+    "written_at": "2026-12-06T04:42:19-03:00"
+}
