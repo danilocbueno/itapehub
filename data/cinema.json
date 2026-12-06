@@ -1,5 +1,5 @@
 {
-    "fetched_at": "2026-12-06T11:23:05-03:00",
+    "fetched_at": "2026-12-06T15:44:20-03:00",
     "name": "Grupo Cine Itapetininga",
     "url": "https://www.grupocine.com.br/itapetininga/programacao",
     "days": [
@@ -18,10 +18,6 @@
                         {
                             "info": "Sala 5 · Dublado · 2D · PREMIUM",
                             "times": [
-                                {
-                                    "time": "14:30",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9vLW5hc2NpbWVudG8tZGUtY3Jpc3RvLXplcm8tZC1jLS1kdWIvZ3J1cG8tY2luZS1pdGFwZXRpbmluZ2EvMjAyNi0wNi0xMi8xMWYxZWRjMDIzYTE2N2JjODBlNjlhZTliYmJjNWExMg"
-                                },
                                 {
                                     "time": "19:10",
                                     "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9vLW5hc2NpbWVudG8tZGUtY3Jpc3RvLXplcm8tZC1jLS1kdWIvZ3J1cG8tY2luZS1pdGFwZXRpbmluZ2EvMjAyNi0wNi0xMi8xMWYxZTkxM2YyMjRkOWZmODBlNjlhZTliYmJjNWExMg"
@@ -120,10 +116,6 @@
                             "info": "Sala 2 · Dublado · 2D",
                             "times": [
                                 {
-                                    "time": "14:00",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9qb2dvcy12b3JhemVzLWFtYW5oZWNlci1uYS1jb2xoZWl0YS1kdWIvZ3J1cG8tY2luZS1pdGFwZXRpbmluZ2EvMjAyNi0wNi0xMi8xMWYxZWRjMDIzYTE2Nzk4ODBlNjlhZTliYmJjNWExMg"
-                                },
-                                {
                                     "time": "17:10",
                                     "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9qb2dvcy12b3JhemVzLWFtYW5oZWNlci1uYS1jb2xoZWl0YS1kdWIvZ3J1cG8tY2luZS1pdGFwZXRpbmluZ2EvMjAyNi0wNi0xMi8xMWYxZWRjMDIzYTE2ODAwODBlNjlhZTliYmJjNWExMg"
                                 },
@@ -147,10 +139,6 @@
                         {
                             "info": "Sala 1 · Dublado · 2D",
                             "times": [
-                                {
-                                    "time": "14:10",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9lbmZlaXRpY2FkYXMtYmVtLXZpbmRvcy1hLWhleGUtZHViL2dydXBvLWNpbmUtaXRhcGV0aW5pbmdhLzIwMjYtMDYtMTIvMTFmMWVkYzAyM2ExNjdhYTgwZTY5YWU5YmJiYzVhMTI"
-                                },
                                 {
                                     "time": "16:30",
                                     "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9lbmZlaXRpY2FkYXMtYmVtLXZpbmRvcy1hLWhleGUtZHViL2dydXBvLWNpbmUtaXRhcGV0aW5pbmdhLzIwMjYtMDYtMTIvMTFmMWVkYzAyM2ExNjdkYTgwZTY5YWU5YmJiYzVhMTI"
@@ -176,10 +164,6 @@
                             "info": "Sala 3 · Dublado · 2D",
                             "times": [
                                 {
-                                    "time": "14:50",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9lbnRyYW5kby1udW1hLWdyYW5kZS1mcmlhLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTA2LTEyLzExZjFlZGMwMjNhMTY3YzY4MGU2OWFlOWJiYmM1YTEy"
-                                },
-                                {
                                     "time": "18:55",
                                     "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9lbnRyYW5kby1udW1hLWdyYW5kZS1mcmlhLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTA2LTEyLzExZjFlZGMwMjNhMTY4MjQ4MGU2OWFlOWJiYmM1YTEy"
                                 }
@@ -198,12 +182,7 @@
                     "sessions": [
                         {
                             "info": "Sala 4 · Nacional · 2D",
-                            "times": [
-                                {
-                                    "time": "15:20",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9vcy1mYXJvZmVpcm9zLTMtbmFjL2dydXBvLWNpbmUtaXRhcGV0aW5pbmdhLzIwMjYtMDYtMTIvMTFmMWVkYzAyM2ExNjdkMDgwZTY5YWU5YmJiYzVhMTI"
-                                }
-                            ]
+                            "times": []
                         }
                     ]
                 },
