@@ -1,5 +1,53 @@
 [
     {
+        "id": "f6daaa423478ad74",
+        "source": "panoramico",
+        "url": "https://jornalpanoramico.com.br/comercio-de-itapetininga-tera-horario-estendido-durante-as-festas-de-fim-de-ano/",
+        "title": "Comércio de Itapetininga terá horário estendido durante as festas de fim de ano",
+        "summary": "O comércio de Itapetininga terá horário especial de funcionamento entre os dias 07 de dezembro de 2026 e 1º de janeiro de 2027. A programação, sugerida pelo Sindicato do Comércio Varejista (Sincomércio), prevê atendimento até as 22h de…",
+        "image": "https://jornalpanoramico.com.br/wp-content/uploads/2026/12/comercio-itapetininga.jpg",
+        "published_at": "2026-12-06T11:05:13-03:00",
+        "collected_at": "2026-12-06T11:23:05-03:00",
+        "cluster": "6039af341ad189f4",
+        "hidden": false
+    },
+    {
+        "id": "97665a71e89b937b",
+        "source": "panoramico",
+        "url": "https://jornalpanoramico.com.br/pat-de-itapetininga-oferece-377-vagas-de-emprego-nesta-segunda-feira/",
+        "title": "PAT de Itapetininga oferece 377 vagas de emprego nesta segunda-feira",
+        "summary": "O Posto de Atendimento ao Trabalhador (PAT) de Itapetininga oferece 377 vagas de emprego nesta segunda-feira, 07 de dezembro. Há oportunidades para candidatos com e sem experiência, jovens aprendizes, estagiários, pessoas com deficiência…",
+        "image": "https://assets.mktnaweb.com/accounts/2021/11/12/171464/pictures/7265/original_PAT%2007-12.png?1796406714",
+        "published_at": "2026-12-06T10:47:08-03:00",
+        "collected_at": "2026-12-06T11:23:05-03:00",
+        "cluster": "9cdbe308ea5eac4b",
+        "hidden": false
+    },
+    {
+        "id": "6039af341ad189f4",
+        "source": "g1",
+        "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/06/comercio-de-itapetininga-tem-horario-estendido-durante-as-festas-de-fim-de-ano-veja-programacao.ghtml",
+        "title": "Comércio de Itapetininga tem horário estendido durante as festas de fim de ano; veja programação",
+        "summary": "Os estabelecimentos comerciais de Itapetininga (SP) passarão a funcionar em horário especial a partir desta segunda-feira (7), para facilitar as compras para as festas de fim de ano. Segundo o Sindicato do Comércio Varejista (Sincomércio)…",
+        "image": "https://s2-g1.glbimg.com/mLVprj0upET6IsDk0EYL8bnCppM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/H/P/2brL6xTmWnrWfV66d2vg/whatsapp-image-2026-02-13-at-15.10.31-1-.jpeg",
+        "published_at": "2026-12-06T09:55:11-03:00",
+        "collected_at": "2026-12-06T11:23:05-03:00",
+        "cluster": "6039af341ad189f4",
+        "hidden": false
+    },
+    {
+        "id": "59500e9f128b212b",
+        "source": "g1",
+        "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/06/presente-do-pai-na-infancia-que-virou-paixao-moradora-de-itapetininga-monta-natal-tematico-do-snoopy.ghtml",
+        "title": "Presente do pai na infância que virou paixão: moradora de Itapetininga monta Natal temático do Snoopy",
+        "summary": "O personagem se tornou um dos mais populares da turma, conquistou fãs no mundo todo e passou a estampar os mais diversos produtos. Uma dessas admiradoras é Luciana Maria de Moraes Monteiro Ferrari, de 58 anos, servidora pública e moradora…",
+        "image": "https://s2-g1.glbimg.com/YygcDUPxGuj_PINjGem_TrPzX1Q=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/F/T/2a2dA1QwAKrXdTL2XwTw/whatsapp-image-2026-12-04-at-16.48.00-1-.jpeg",
+        "published_at": "2026-12-06T08:00:00-03:00",
+        "collected_at": "2026-12-06T11:23:05-03:00",
+        "cluster": "59500e9f128b212b",
+        "hidden": false
+    },
+    {
         "id": "cf03094ebc558bdb",
         "source": "jornal",
         "url": "https://www.jornaldeitapetininga.com.br/noticias/outlet-das-marias-e-revendedora-autorizada-da-lattafa",
