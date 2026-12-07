@@ -6,6 +6,78 @@
     "date": "2026-12-07",
     "seconds": 4843,
     "found_at": "2026-12-07T13:57:37-03:00",
-    "attempts": 0,
-    "error": "gemini-3.5-flash-lite agentic: HTTP 503: gemini-3.5-flash-lite is currently experiencing high demand, spikes in demand are usually temporary. Please try again later. | gemini-3.5-flash-lite static: HTTP 503: gemini-3.5-flash-lite is currently experiencing high demand, spikes in demand are usually temporary. Please try again later."
+    "attempts": 1,
+    "article": {
+        "titulo": "Vereador Eduardo Codorna destaca atuação na Câmara e projetos em Itapetininga",
+        "linha_fina": "Em entrevista ao programa Telescópio, da TV Itapê, parlamentar aborda sua trajetória política, fiscalização municipal e investimentos na cultura.",
+        "lide": "No programa Telescópio, da TV Itapê, de segunda-feira (7), o vereador Eduardo Codorna destacou sua trajetória na política local e sua atuação no Legislativo municipal. Na entrevista, o parlamentar abordou o trabalho de fiscalização, a destinação de emendas e os desafios no desenvolvimento urbano de Itapetininga.",
+        "blocos": [
+            {
+                "intertitulo": "Atuação parlamentar",
+                "paragrafos": [
+                    "O vereador Eduardo Codorna comentou sua trajetória na política de Itapetininga, relembrando sua participação em rádios locais antes de ingressar no Legislativo municipal.",
+                    "Ele destacou a importância da fiscalização exercida pelos vereadores e a necessidade de diálogo e parceria com o Poder Executivo para a aprovação de projetos de interesse da cidade."
+                ]
+            },
+            {
+                "intertitulo": "Emendas e cultura",
+                "paragrafos": [
+                    "Codorna detalhou a destinação de emendas impositivas para áreas como saúde e cultura, direcionando recursos para atividades artísticas, musicais e teatrais no município.",
+                    "O parlamentar ressaltou o apoio a grupos culturais locais e a importância de fomentar iniciativas voltadas à comunidade."
+                ]
+            },
+            {
+                "intertitulo": "Infraestrutura urbana",
+                "paragrafos": [
+                    "Durante a entrevista, o vereador apontou problemas relacionados à infraestrutura, acessibilidade e planejamento urbano em Itapetininga.",
+                    "Ele também comentou sobre questões relativas ao transporte público e ao crescimento imobiliário na cidade, cobrando maior atenção do poder público às demandas estruturais."
+                ]
+            }
+        ],
+        "fechamento": "O programa Telescópio é exibido de segunda a sexta-feira na TV Itapê.",
+        "participantes": [
+            {
+                "nome": "Eduardo Codorna",
+                "papel": "vereador"
+            },
+            {
+                "nome": "Fábio",
+                "papel": "apresentador"
+            }
+        ],
+        "momentos": [
+            {
+                "inicio": "00:21",
+                "segundos": 21,
+                "assunto": "Abertura da entrevista com o vereador Eduardo Codorna"
+            },
+            {
+                "inicio": "01:45",
+                "segundos": 105,
+                "assunto": "Trajetória na política e nos meios de comunicação"
+            },
+            {
+                "inicio": "42:00",
+                "segundos": 2520,
+                "assunto": "Função fiscalizadora do vereador na Câmara"
+            },
+            {
+                "inicio": "1:09:30",
+                "segundos": 4170,
+                "assunto": "Destinação de emendas impositivas para cultura e saúde"
+            },
+            {
+                "inicio": "1:12:00",
+                "segundos": 4320,
+                "assunto": "Infraestrutura e planejamento urbano em Itapetininga"
+            }
+        ],
+        "omitidos": [
+            "02:30 - Relato pessoal sobre infecção por HIV e histórico médico",
+            "29:10 - Denúncias e acusações sobre irregularidades em contratos de asfalto e gestões anteriores",
+            "53:00 - Discussão detalhada sobre diagnóstico de câncer, tratamentos hospitalares e questões de saúde"
+        ]
+    },
+    "written_by": "gemini:gemini-3.5-flash-lite agentic",
+    "written_at": "2026-12-07T20:50:17-03:00"
 }
