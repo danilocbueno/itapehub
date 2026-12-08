@@ -1,5 +1,41 @@
 [
     {
+        "id": "a0cbcdd9b56ee2be",
+        "source": "prefeitura",
+        "url": "https://www.itapetininga.sp.gov.br/noticia/11112/spvias-avanca-com-obras-de-pavimentacao-e-mantem-servicos-de-manutencao-nas-rodovias-do-sudoeste-paulista/",
+        "title": "SPVias avança com obras de pavimentação e mantém serviços de manutenção nas rodovias do sudoeste paulista",
+        "summary": "A SPVias, uma empresa Motiva, avança com um dos maiores programas de pavimentação de sua história, que prevê a modernização de 100% da malha viária sob concessão. Com investimento previsto de R$ 1 bilhão ao longo de 24 meses, a iniciativa…",
+        "image": "https://www.itapetininga.sp.gov.br/admin/globalarq/noticia/noticia/651_366/c339e03ed5f0258f835e3b2f27e33767.webp",
+        "published_at": "2026-12-08T13:40:46-03:00",
+        "collected_at": "2026-12-08T13:40:46-03:00",
+        "cluster": "a0cbcdd9b56ee2be",
+        "hidden": false
+    },
+    {
+        "id": "f4645ca73e5dae2c",
+        "source": "correio",
+        "url": "https://correiodeitapetininga.com.br/noticia/80934/mariangela-hungria-e-eleita-a-15-mulher-mais-influente-do-brasil",
+        "title": "Mariangela Hungria é eleita a 15ª mulher mais influente do Brasil",
+        "summary": "A engenheira agrônoma e pesquisadora itapetiningana Mariangela Hungria da Cunha, da Empresa Brasileira de Pesquisa Agropecuária (Embrapa), foi eleita a 15ª mulh...",
+        "image": "https://correiodeitapetininga.com.br/api/share-image/report/80934?v=Banner_ad1400b0-bbd0-465a-ae72-bf46332ec185_20261208134624.jpg",
+        "published_at": "2026-12-08T10:45:00-03:00",
+        "collected_at": "2026-12-08T13:40:46-03:00",
+        "cluster": "f4645ca73e5dae2c",
+        "hidden": false
+    },
+    {
+        "id": "38866fc9b158ae35",
+        "source": "correio",
+        "url": "https://correiodeitapetininga.com.br/noticia/80935/itapetininga-passa-a-contar-com-espaco-lilas-para-acolhimento-de-mulheres-vitimas-de-violencia",
+        "title": "Itapetininga passa a contar com Espaço Lilás para acolhimento de mulheres vítimas de violência",
+        "summary": "Itapetininga agora conta com um Espaço Lilás destinado ao acolhimento de mulheres em situação de violência doméstica e familiar. O ambiente foi apresentado na s...",
+        "image": "https://correiodeitapetininga.com.br/api/share-image/report/80935?v=Banner_a9f7908c-4254-443d-910b-031a29772251_20261208141552.jpg",
+        "published_at": "2026-12-08T09:00:00-03:00",
+        "collected_at": "2026-12-08T13:40:46-03:00",
+        "cluster": "38866fc9b158ae35",
+        "hidden": false
+    },
+    {
         "id": "52654e898d9088b4",
         "source": "jornal",
         "url": "https://www.jornaldeitapetininga.com.br/noticias/nota-de-falecimento-tiago-ferreira",
