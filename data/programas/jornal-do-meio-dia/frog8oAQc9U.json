@@ -5,5 +5,81 @@
     "topic": "",
     "date": "2026-12-07",
     "seconds": 3107,
-    "found_at": "2026-12-07T20:50:17-03:00"
+    "found_at": "2026-12-07T20:50:17-03:00",
+    "attempts": 1,
+    "article": {
+        "titulo": "Catedral de Itapetininga sediará Pós-Encontro Diocesano de Jovens",
+        "linha_fina": "Evento no dia 19 contará com missa presidida pelo bispo diocesano e show da banda Colo de Deus.",
+        "lide": "No Jornal do Meio-Dia, da Rádio Super Difusora, desta segunda-feira (7), foi anunciado que a Catedral Nossa Senhora dos Prazeres, em Itapetininga, receberá o Pós-Encontro Diocesano de Jovens no dia 19 de dezembro. A programação contará com momentos de espiritualidade, missa e atrações musicais abertas à comunidade.",
+        "blocos": [
+            {
+                "intertitulo": "Encontro de Jovens",
+                "paragrafos": [
+                    "O evento terá início às 17h com missa presidida pelo bispo diocesano Dom Luiz, seguida por um show da banda Colo de Deus. A expectativa dos organizadores é reunir cerca de 1.000 pessoas, entre jovens e familiares de toda a diocese.",
+                    "A entrada é gratuita, mas a troca por pulseira exige a doação de 1 quilo de alimento não perecível e 1 litro de leite, que serão destinados a famílias em situação de vulnerabilidade em cada paróquia."
+                ]
+            },
+            {
+                "intertitulo": "Horário do Comércio",
+                "paragrafos": [
+                    "O Sincomércio divulgou o horário especial de atendimento do comércio de Itapetininga para as festas de fim de ano, válido a partir de hoje. As lojas funcionarão de segunda a sexta-feira até as 22h, aos sábados das 9h às 20h, e aos domingos das 9h às 18h.",
+                    "Nos dias 24 e 31 de dezembro, o atendimento será das 9h às 18h, com fechamento nos feriados de Natal e Ano Novo, retomando o funcionamento normal nas datas seguintes."
+                ]
+            },
+            {
+                "intertitulo": "Cultura e Solidariedade",
+                "paragrafos": [
+                    "No próximo sábado (12), às 15h, a Biblioteca Comunitária Professor Domingos Portela sediará a apresentação do espetáculo O Quebra-Nozes, promovido pela Prefeitura por meio da Secretaria de Cultura e Turismo.",
+                    "Além disso, no dia 20 de dezembro, será realizado um almoço beneficente em prol do Hospital do Câncer Coração de Deus, na Rua Prudente de Morais, ao lado do Corpo de Bombeiros, com adesões no valor de R$ 35 por pessoa."
+                ]
+            }
+        ],
+        "fechamento": "As pulseiras para o encontro de jovens podem ser retiradas nas paróquias locais mediante a entrega dos alimentos estipulados.",
+        "participantes": [
+            {
+                "nome": "",
+                "papel": "apresentador"
+            },
+            {
+                "nome": "",
+                "papel": "representante do JCC"
+            },
+            {
+                "nome": "Diógenes Paiva",
+                "papel": "professor"
+            }
+        ],
+        "momentos": [
+            {
+                "inicio": "00:00",
+                "segundos": 0,
+                "assunto": "Anúncio do Pós-Encontro Diocesano de Jovens"
+            },
+            {
+                "inicio": "22:15",
+                "segundos": 1335,
+                "assunto": "Horário especial do comércio para o fim de ano"
+            },
+            {
+                "inicio": "24:08",
+                "segundos": 1448,
+                "assunto": "Apresentação do espetáculo O Quebra-Nozes"
+            },
+            {
+                "inicio": "25:01",
+                "segundos": 1501,
+                "assunto": "Almoço beneficente em prol do Hospital do Câncer"
+            },
+            {
+                "inicio": "36:38",
+                "segundos": 2198,
+                "assunto": "Discussão sobre o encerramento do ano letivo na educação"
+            }
+        ],
+        "omitidos": [
+            "31:58 - Notícia policial sobre apreensão de substância ilícita com mulher em unidade prisional."
+        ]
+    },
+    "written_by": "gemini:gemini-3.5-flash-lite static",
+    "written_at": "2026-12-08T07:59:04-03:00"
 }

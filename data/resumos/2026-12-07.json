@@ -1,0 +1,266 @@
+{
+    "date": "2026-12-07",
+    "attempts": 1,
+    "kind": "ia",
+    "article": {
+        "titulo": "Comércio inicia horário especial de Natal e Educação Infantil abre inscrições",
+        "linha_fina": "Confira os destaques do dia em Itapetininga, que incluem vagas de emprego no PAT, obras em rodovias e a programação cultural.",
+        "lide": "O comércio de Itapetininga iniciou o atendimento em horário estendido nesta segunda-feira (7). A Secretaria Municipal de Educação também abriu o período de inscrições e transferências para a Educação Infantil. A agenda do dia traz ainda oportunidades de emprego, eventos culturais e avisos sobre rodovias.",
+        "blocos": [
+            {
+                "intertitulo": "Economia e Serviços",
+                "paragrafos": [
+                    "O comércio de Itapetininga começou a funcionar em horário estendido nesta segunda-feira (7), com atendimento até as 22h durante os dias de semana.",
+                    "A Secretaria Municipal de Educação deu início ao período de inscrições para novos alunos e solicitações de transferência na Educação Infantil. O Posto de Atendimento ao Trabalhador (PAT) oferece 394 vagas de emprego, e a Prefeitura prorrogou o processo seletivo para bolsistas do programa Mãos à Obra."
+                ],
+                "noticias": [
+                    "n10",
+                    "n3",
+                    "n5",
+                    "n17"
+                ]
+            },
+            {
+                "intertitulo": "Cultura e Lazer",
+                "paragrafos": [
+                    "A programação do “Natal Encantado 2026” movimenta a Praça Peixoto Gomide nesta semana com atrações de música, teatro e dança.",
+                    "O encerramento do Circuito “Correr e Caminhar com Saúde” reuniu 900 atletas, enquanto a equipe de natação de Itapetininga conquistou o vice-campeonato por equipes na Final do Pró-Natação 2026."
+                ],
+                "noticias": [
+                    "n1",
+                    "n13",
+                    "n4"
+                ]
+            },
+            {
+                "intertitulo": "Estradas e Região",
+                "paragrafos": [
+                    "Motoristas que circulam pela região de Itapetininga devem redobrar a atenção devido a obras programadas em rodovias até o próximo domingo (13).",
+                    "Cidades vizinhas registraram ocorrências de chuva e fortes ventos no último domingo (6), incluindo a elevação do nível de um córrego em Itaberá."
+                ],
+                "noticias": [
+                    "n7",
+                    "n11",
+                    "n19"
+                ]
+            }
+        ]
+    },
+    "news": [
+        {
+            "id": "n1",
+            "title": "“Natal Encantado” em Itapetininga traz música, teatro e dança na Praça Peixoto Gomide nesta semana",
+            "summary": "A semana começa com uma programação recheada de música, dança e muito encantamento no “Natal Encantado 2026”, na Praça Peixoto Gomide.",
+            "url": "https://www.itapetininga.sp.gov.br/noticia/11104/-natal-encantado-em-itapetininga-traz-musica-teatro-e-danca-na-praca-peixoto-gomide-nesta-semana/",
+            "image": "https://www.itapetininga.sp.gov.br/admin/globalarq/noticia/noticia/651_366/5009a3de98cd76bd73435943c4be470d.webp",
+            "sources": [
+                "Prefeitura",
+                "Correio",
+                "Panorâmico"
+            ],
+            "time": "13:57"
+        },
+        {
+            "id": "n2",
+            "title": "CDHU realiza plantão da campanha Casa em Dia em Itapetininga nos dias 15 e 16 de dezembro",
+            "summary": "Com o apoio da Prefeitura de Itapetininga, a Companhia de Desenvolvimento Habitacional e Urbano (CDHU) promoverá, nos dias 15 e 16 de dezembro, um plantão de atendimento da campanha Casa em Dia, que oferece aos mutuários a oportunidade de…",
+            "url": "https://www.itapetininga.sp.gov.br/noticia/11105/cdhu-realiza-plantao-da-campanha-casa-em-dia-em-itapetininga-nos-dias-15-e-16-de-dezembro/",
+            "image": "https://www.itapetininga.sp.gov.br/admin/globalarq/noticia/noticia/651_366/673745401145d25cc772e3cfb6fd7865.webp",
+            "sources": [
+                "Prefeitura",
+                "Panorâmico"
+            ],
+            "time": "13:57"
+        },
+        {
+            "id": "n3",
+            "title": "Educação Infantil abre inscrições para novos alunos e transferências em Itapetininga",
+            "summary": "A Secretaria Municipal de Educação inicia nesta segunda-feira, dia 07, o período de inscrições para novos alunos e solicitações de transferência na Educação Inf...",
+            "url": "https://correiodeitapetininga.com.br/noticia/80930/educacao-infantil-abre-inscricoes-para-novos-alunos-e-transferencias-em-itapetininga",
+            "image": "https://correiodeitapetininga.com.br/api/share-image/report/80930?v=Banner_a22a34b9-d4d5-49ca-8657-36dacd0fa8ad_20261207152849.jpg",
+            "sources": [
+                "Correio",
+                "Prefeitura"
+            ],
+            "time": "12:28"
+        },
+        {
+            "id": "n4",
+            "title": "Itapetininga é vice-campeã por equipes na Final do Pró-Natação 2026",
+            "summary": "Itapetininga foi representada na modalidade de Natação na Final do Pró-Natação 2026. A equipe de Natação da S.E.A. Itapetiningana e da Prefeitura de Itapetininga, por meio da Secretaria de Esporte, Lazer e Juventude, sob a coordenação do…",
+            "url": "https://www.itapetininga.sp.gov.br/noticia/11111/itapetininga-e-vice-campea-por-equipes-na-final-do-pro-natacao-2026/",
+            "image": "https://www.itapetininga.sp.gov.br/admin/globalarq/noticia/noticia/651_366/8efe3f53d088366dccc7ed66d0173720.webp",
+            "sources": [
+                "Prefeitura"
+            ],
+            "time": "20:50"
+        },
+        {
+            "id": "n5",
+            "title": "PAT de Itapetininga tem 394 vagas de emprego nesta terça-feira, 8 de dezembro",
+            "summary": "O Posto de Atendimento ao Trabalhador (PAT) de Itapetininga oferece nesta terça-feira, dia 08 de dezembro, 394 vagas de emprego.",
+            "url": "https://www.itapetininga.sp.gov.br/noticia/11110/pat-de-itapetininga-tem-394-vagas-de-emprego-nesta-terca-feira-8-de-dezembro/",
+            "image": "https://www.itapetininga.sp.gov.br/admin/globalarq/noticia/noticia/651_366/1edf5493599daa139b64d185d6c7c770.webp",
+            "sources": [
+                "Prefeitura"
+            ],
+            "time": "20:50"
+        },
+        {
+            "id": "n6",
+            "title": "EMEI “Prof.ª Lucila Piedade Weiss” realiza formatura da 2ª etapa",
+            "summary": "Na noite de 30 de novembro, a EMEI “Prof.ª Lucila Piedade Weiss” realizou, nas dependências do Tiro de Guerra, a cerimônia de formatura das crianças da Segunda Etapa da Educação Infantil.",
+            "url": "https://www.itapetininga.sp.gov.br/noticia/11109/emei-prof-lucila-piedade-weiss-realiza-formatura-da-2-etapa/",
+            "image": "https://www.itapetininga.sp.gov.br/admin/globalarq/noticia/noticia/651_366/0b528073572ef6a79cc7274e20ec942d.webp",
+            "sources": [
+                "Prefeitura"
+            ],
+            "time": "20:50"
+        },
+        {
+            "id": "n7",
+            "title": "Rodovias da região de Itapetininga terão obras até domingo; veja os trechos",
+            "summary": "Motoristas que circulam pelas rodovias da região de Itapetininga devem ficar atentos às obras programadas até domingo, 13 de dezembro. Os serviços incluem recuperação do pavimento, drenagem, sinalização e intervenções em pontes e viadutos…",
+            "url": "https://jornalpanoramico.com.br/rodovias-da-regiao-de-itapetininga-terao-obras-ate-domingo-veja-os-trechos/",
+            "image": "https://jornalpanoramico.com.br/wp-content/uploads/2026/12/original_Obrasdgs-1024x683.jpg",
+            "sources": [
+                "Panorâmico"
+            ],
+            "time": "18:41"
+        },
+        {
+            "id": "n8",
+            "title": "Natal Solidário da Polícia Rodoviária arrecadará fraldas geriátricas para o Lar São Vicente de Paulo em Itapetininga",
+            "summary": "A Base da Polícia Rodoviária de Itapetininga realiza, no dia 18 de dezembro, a segunda edição do Natal Iluminado, com uma campanha de arrecadação de fraldas geriátricas destinadas ao Lar São Vicente de Paulo. A iniciativa busca mobilizar a…",
+            "url": "https://jornalpanoramico.com.br/natal-solidario-da-policia-rodoviaria-arrecadara-fraldas-geriatricas-para-o-lar-sao-vicente-de-paulo-em-itapetininga/",
+            "image": "https://jornalpanoramico.com.br/wp-content/uploads/2026/12/Sem-nome-Site.png",
+            "sources": [
+                "Panorâmico"
+            ],
+            "time": "18:12"
+        },
+        {
+            "id": "n9",
+            "title": "Cybelar reinaugura loja em Itapetininga nesta sexta-feira (11)",
+            "summary": "A Cybelar de Itapetininga prepara a reinauguração de sua loja nesta sexta-feira, 11 de dezembro, a partir das 9h. O estabelecimento está de cara nova e terá uma programação especial para receber os clientes. Durante o evento, o público…",
+            "url": "https://www.jornaldeitapetininga.com.br/noticias/cybelar-reinaugura-loja-em-itapetininga-nesta-sexta-feira-11",
+            "image": "https://www.jornaldeitapetininga.com.br/arquivos_personalizados/uploads/noticias/fotos/cybelar-anuncia-reinauguracao-em-itapetininga-05c0434d20.jpg",
+            "sources": [
+                "Jornal"
+            ],
+            "time": "16:37"
+        },
+        {
+            "id": "n10",
+            "title": "Comércio de Itapetininga inicia horário especial de Natal nesta segunda-feira",
+            "summary": "O comércio de Itapetininga começa a funcionar em horário estendido nesta segunda-feira, dia 07, com atendimento até as 22h durante os dias de semana. A medida f...",
+            "url": "https://correiodeitapetininga.com.br/noticia/80931/comercio-de-itapetininga-inicia-horario-especial-de-natal-nesta-segunda-feira",
+            "image": "https://correiodeitapetininga.com.br/api/share-image/report/80931?v=Banner_c1ebf9a6-988e-4a7e-8c28-87bca75a1f5a_20261207162004.jpg",
+            "sources": [
+                "Correio"
+            ],
+            "time": "15:00"
+        },
+        {
+            "id": "n11",
+            "title": "SPVias divulga cronograma de obras nas rodovias na região de Itapetininga",
+            "summary": "A SPVias, uma empresa Motiva, informa seu cronograma semanal de obras até o próximo domingo (13). Entre as atividades programadas estão serviços de recuperação do pavimento, drenagem, terraplenagem, sinalização, implantação de defensas…",
+            "url": "https://www.itapetininga.sp.gov.br/noticia/11108/spvias-divulga-cronograma-de-obras-nas-rodovias-na-regiao-de-itapetininga/",
+            "image": "https://www.itapetininga.sp.gov.br/admin/globalarq/noticia/noticia/651_366/bd6bd3e8f5d3fec8b8fdbe9415e747ba.webp",
+            "sources": [
+                "Prefeitura"
+            ],
+            "time": "13:57"
+        },
+        {
+            "id": "n12",
+            "title": "RELAÇÃO DE PREMIADOS CIRCUITO 2026",
+            "summary": "Notícia da Prefeitura Municipal de ITAPETININGA - RELAÇÃO DE PREMIADOS CIRCUITO 2026",
+            "url": "https://www.itapetininga.sp.gov.br/noticia/11107/relacao-de-premiados-circuito-2026/",
+            "image": "https://www.itapetininga.sp.gov.br/admin/globalarq/noticia/noticia/651_366/29dfd4c1eceae9662f0cd06e5026deb8.webp",
+            "sources": [
+                "Prefeitura"
+            ],
+            "time": "13:57"
+        },
+        {
+            "id": "n13",
+            "title": "Encerramento do Circuito “Correr e Caminhar com Saúde” reuniu 900 atletas de Itapetininga e região",
+            "summary": "Foi realizado o Encerramento do Circuito “Correr e Caminhar com Saúde”, organizado pela Prefeitura de Itapetininga, por meio da Secretaria de Esporte, Lazer e Juventude, em parceria com o IFSP (Instituto Federal do Estado de São Paulo…",
+            "url": "https://www.itapetininga.sp.gov.br/noticia/11106/encerramento-do-circuito-correr-e-caminhar-com-saude-reuniu-900-atletas-de-itapetininga-e-regiao/",
+            "image": "https://www.itapetininga.sp.gov.br/admin/globalarq/noticia/noticia/651_366/800b650af57a318a76c740ac6307cc87.webp",
+            "sources": [
+                "Prefeitura"
+            ],
+            "time": "13:57"
+        },
+        {
+            "id": "n14",
+            "title": "Vereador Eduardo Codorna destaca atuação na Câmara e projetos em Itapetininga",
+            "summary": "Em entrevista ao programa Telescópio, da TV Itapê, parlamentar aborda sua trajetória política, fiscalização municipal e investimentos na cultura.",
+            "url": "https://itapehub.com/programas/telescopio/2026-12-07-eduardo-codorna-a-voz-do-vereador/",
+            "image": "https://i.ytimg.com/vi/2iqk4wwQyHk/hqdefault.jpg",
+            "sources": [
+                "TV Itapê · Telescópio"
+            ],
+            "time": "13:20"
+        },
+        {
+            "id": "n15",
+            "title": "Grupo realiza campanha de doação de sangue em Itapetininga para Hospital de Jaú",
+            "summary": "O Grupo Amigos do Sangue Itapê realiza, no dia 19 de dezembro, sábado, uma campanha de doação de sangue em Itapetininga, em parceria com o Hospital Amaral Carva...",
+            "url": "https://correiodeitapetininga.com.br/noticia/80932/grupo-realiza-campanha-de-doacao-de-sangue-em-itapetininga-para-hospital-de-jau",
+            "image": "https://correiodeitapetininga.com.br/api/share-image/report/80932?v=Banner_7bfdd10b-d03c-4d6a-a44d-e81409f4d243_20261207162904.jpg",
+            "sources": [
+                "Correio"
+            ],
+            "time": "13:20"
+        },
+        {
+            "id": "n16",
+            "title": "Catedral de Itapetininga sediará Pós-Encontro Diocesano de Jovens",
+            "summary": "Evento no dia 19 contará com missa presidida pelo bispo diocesano e show da banda Colo de Deus.",
+            "url": "https://itapehub.com/programas/jornal-do-meio-dia/2026-12-07/",
+            "image": "https://i.ytimg.com/vi/frog8oAQc9U/hqdefault.jpg",
+            "sources": [
+                "Rádio Super Difusora · Jornal do Meio-Dia"
+            ],
+            "time": "12:51"
+        },
+        {
+            "id": "n17",
+            "title": "Prefeitura prorroga inscrições para seleção de 80 bolsistas do programa Mãos à Obra",
+            "summary": "A Prefeitura de Itapetininga, por meio da Secretaria de Secretaria de Serviços Públicos, prorrogou o Processo Seletivo para a contratação de 80 bolsistas do pro...",
+            "url": "https://correiodeitapetininga.com.br/noticia/80929/prefeitura-prorroga-inscricoes-para-selecao-de-80-bolsistas-do-programa-maos-a-obra",
+            "image": "https://correiodeitapetininga.com.br/api/share-image/report/80929?v=Banner_2e8856cf-ab5a-43c4-8ede-72b9beeb06ca_20261207142914.jpg",
+            "sources": [
+                "Correio"
+            ],
+            "time": "11:28"
+        },
+        {
+            "id": "n18",
+            "title": "Polícia Militar anuncia concurso com salário de R$ 5 mil",
+            "summary": "A Polícia Militar do Estado de São Paulo (PM-SP) anunciou o edital DP – 4/321/26 de concurso público com o objetivo de preencher duas mil vagas de caráter imedi...",
+            "url": "https://correiodeitapetininga.com.br/noticia/80928/policia-militar-anuncia-concurso-com-salario-de-r-5-mil",
+            "image": "https://correiodeitapetininga.com.br/api/share-image/report/80928?v=Banner_aa6f33bf-8f70-457a-ada6-edbb083b08ee_20261207133558.jpg",
+            "sources": [
+                "Correio"
+            ],
+            "time": "10:33"
+        },
+        {
+            "id": "n19",
+            "title": "Temporal provoca elevação de córrego e queda de árvores em cidades da região de Itapetininga",
+            "summary": "Cidades da região de Itapetininga registraram ocorrências relacionadas à chuva e aos fortes ventos neste domingo (6). Em Itaberá (SP), o nível do Córrego Água Limpa subiu e chegou a apresentar início de transbordamento em um ponto…",
+            "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/07/vendaval-causa-quedas-de-arvores-e-elevacao-de-corrego-na-regiao-de-itapetininga.ghtml",
+            "image": "https://s2-g1.glbimg.com/qHib05U-xPr28Bfhj69267uQTY0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/D/C/9oOExHRo28mudJ9o633w/whatsapp-image-2026-12-07-at-08.56.02.jpeg",
+            "sources": [
+                "g1"
+            ],
+            "time": "09:45"
+        }
+    ],
+    "written_by": "gemini:gemini-3.5-flash-lite",
+    "written_at": "2026-12-08T08:00:14-03:00"
+}
