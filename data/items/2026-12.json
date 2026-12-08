@@ -1,5 +1,77 @@
 [
     {
+        "id": "c235cf623c41ac8d",
+        "source": "prefeitura",
+        "url": "https://www.itapetininga.sp.gov.br/noticia/11115/pat-de-itapetininga-tem-444-vagas-de-emprego-nesta-quarta-feira-9-de-dezembro/",
+        "title": "PAT de Itapetininga tem 444 vagas de emprego nesta quarta-feira, 9 de dezembro",
+        "summary": "O Posto de Atendimento ao Trabalhador (PAT) de Itapetininga oferece nesta quarta-feira, dia 09 de dezembro, 444 vagas de emprego.",
+        "image": "https://www.itapetininga.sp.gov.br/admin/globalarq/noticia/noticia/651_366/7bf8899e18d64bffff1a2a89f50b54e1.webp",
+        "published_at": "2026-12-08T18:57:06-03:00",
+        "collected_at": "2026-12-08T18:57:06-03:00",
+        "cluster": "c235cf623c41ac8d",
+        "hidden": false
+    },
+    {
+        "id": "c0c27c8dea44ff33",
+        "source": "prefeitura",
+        "url": "https://www.itapetininga.sp.gov.br/noticia/11114/cdhu-realiza-plantao-da-campanha-casa-em-dia-em-itapetininga-nos-dias-15-e-16-de-dezembro/",
+        "title": "CDHU realiza plantão da campanha Casa em Dia em Itapetininga nos dias 15 e 16 de dezembro",
+        "summary": "Com o apoio da Prefeitura de Itapetininga, a Companhia de Desenvolvimento Habitacional e Urbano (CDHU) promoverá, nos dias 15 e 16 de dezembro, um plantão de atendimento da campanha Casa em Dia, que oferece aos mutuários a oportunidade de…",
+        "image": "https://www.itapetininga.sp.gov.br/admin/globalarq/noticia/noticia/651_366/db51167d18448a9b1528859f0cb1d24d.webp",
+        "published_at": "2026-12-08T18:57:06-03:00",
+        "collected_at": "2026-12-08T18:57:06-03:00",
+        "cluster": "c7dc08bb75468b68",
+        "hidden": false
+    },
+    {
+        "id": "ebf6418ce370e776",
+        "source": "panoramico",
+        "url": "https://jornalpanoramico.com.br/pat-de-itapetininga-oferece-444-vagas-de-emprego-nesta-quarta-feira/",
+        "title": "PAT de Itapetininga oferece 444 vagas de emprego nesta quarta-feira",
+        "summary": "O Posto de Atendimento ao Trabalhador (PAT) de Itapetininga oferece 444 vagas de emprego nesta quarta-feira, 09 de dezembro. As oportunidades são destinadas a candidatos com e sem experiência, jovens aprendizes, estagiários, pessoas com…",
+        "image": "https://assets.mktnaweb.com/accounts/2021/11/12/171464/pictures/7289/original_PAT%209-12.png?1796756238",
+        "published_at": "2026-12-08T17:37:32-03:00",
+        "collected_at": "2026-12-08T18:57:06-03:00",
+        "cluster": "c235cf623c41ac8d",
+        "hidden": false
+    },
+    {
+        "id": "fe13ee84c4ea2009",
+        "source": "correio",
+        "url": "https://correiodeitapetininga.com.br/noticia/80939/moradores-reclamam-de-suspensao-de-exames-em-postos-de-saude-de-itapetininga",
+        "title": "Moradores reclamam de suspensão de exames em postos de saúde de Itapetininga",
+        "summary": "Moradores de Itapetininga foram surpreendidos nesta semana com a suspensão da realização de exames de sangue e urina nos postos de saúde da cidade. Pacientes qu...",
+        "image": "https://correiodeitapetininga.com.br/api/share-image/report/80939?v=Banner_fe4abfc6-61f8-4dc3-a85b-7a50b3ca1c11_20261208191251.jpg",
+        "published_at": "2026-12-08T16:02:51-03:00",
+        "collected_at": "2026-12-08T18:57:06-03:00",
+        "cluster": "fe13ee84c4ea2009",
+        "hidden": false
+    },
+    {
+        "id": "16b33c9dcb57fea8",
+        "source": "correio",
+        "url": "https://correiodeitapetininga.com.br/noticia/80938/lucas-amorim-representa-itapetininga-em-festival-de-cinema-nos-eua",
+        "title": "Lucas Amorim representa Itapetininga em festival de cinema nos EUA",
+        "summary": "O ator, diretor e cineasta Lucas Amorim, representou Itapetininga com duas exibições do seu curta-metragem “True Self”, durante o Orlando Film Festival 2026, re...",
+        "image": "https://correiodeitapetininga.com.br/api/share-image/report/80938?v=Banner_9da731e4-f5d9-4976-afb9-7bdec3629256_20261208175341.jpg",
+        "published_at": "2026-12-08T14:52:15-03:00",
+        "collected_at": "2026-12-08T18:57:06-03:00",
+        "cluster": "16b33c9dcb57fea8",
+        "hidden": false
+    },
+    {
+        "id": "8f37292e337d3871",
+        "source": "correio",
+        "url": "https://correiodeitapetininga.com.br/noticia/80937/equipe-de-natacao-de-itapetininga-encerra-temporada-com-12-medalhas-e-vice-campeonato",
+        "title": "Equipe de natação de Itapetininga encerra temporada com 12 medalhas e vice-campeonato",
+        "summary": "Os atletas de natação da S.E.A. Itapetiningana conquistaram 12 medalhas na Final do Pró-Natação 2026, realizada nos dias 5 e 6 de dezembro, em Santana de Parnaí...",
+        "image": "https://correiodeitapetininga.com.br/api/share-image/report/80937?v=Banner_53347506-0e38-4e24-892f-b4e0798f9d1a_20261208171441.jpg",
+        "published_at": "2026-12-08T14:13:00-03:00",
+        "collected_at": "2026-12-08T18:57:06-03:00",
+        "cluster": "8f37292e337d3871",
+        "hidden": false
+    },
+    {
         "id": "a0cbcdd9b56ee2be",
         "source": "prefeitura",
         "url": "https://www.itapetininga.sp.gov.br/noticia/11112/spvias-avanca-com-obras-de-pavimentacao-e-mantem-servicos-de-manutencao-nas-rodovias-do-sudoeste-paulista/",

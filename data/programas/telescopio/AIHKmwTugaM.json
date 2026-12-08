@@ -6,6 +6,41 @@
     "date": "2026-12-08",
     "seconds": 5186,
     "found_at": "2026-12-08T13:40:58-03:00",
-    "attempts": 0,
-    "error": "gemini-3.5-flash-lite agentic: HTTP 503: gemini-3.5-flash-lite is currently experiencing high demand, spikes in demand are usually temporary. Please try again later. | gemini-3.5-flash-lite static: HTTP 400: The YouTube video cannot be processed: no supported video format is available for it."
+    "attempts": 1,
+    "article": {
+        "titulo": "TV Itapê destaca Show Beneficente Ceprevi e Cantata de Natal",
+        "linha_fina": "Programa Telescópio aborda os eventos de fim de ano e ações solidárias na cidade.",
+        "lide": "No programa Telescópio, da TV Itapê, exibido no programa de terça-feira (8), foram destacados o Show Beneficente Ceprevi e a Cantata de Natal. A atração apresentou informações sobre as iniciativas voltadas à comunidade de Itapetininga.",
+        "blocos": [
+            {
+                "intertitulo": "Show Beneficente",
+                "paragrafos": [
+                    "O programa destacou a realização do Show Beneficente Ceprevi, voltado para apoiar as atividades da instituição em Itapetininga."
+                ]
+            },
+            {
+                "intertitulo": "Cantata de Natal",
+                "paragrafos": [
+                    "A edição também apresentou detalhes sobre a Cantata de Natal, evento que integra a programação especial de fim de ano na cidade."
+                ]
+            }
+        ],
+        "fechamento": "",
+        "participantes": [
+            {
+                "nome": "",
+                "papel": "apresentador"
+            }
+        ],
+        "momentos": [
+            {
+                "inicio": "00:00",
+                "segundos": 0,
+                "assunto": "Abertura sobre Show Beneficente Ceprevi e Cantata de Natal"
+            }
+        ],
+        "omitidos": []
+    },
+    "written_by": "gemini:gemini-3.5-flash-lite agentic",
+    "written_at": "2026-12-08T18:57:25-03:00"
 }
