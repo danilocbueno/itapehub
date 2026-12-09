@@ -6,6 +6,101 @@
     "date": "2026-12-08",
     "seconds": 6186,
     "found_at": "2026-12-08T18:57:25-03:00",
-    "attempts": 1,
-    "error": "Dado de contato no texto (telefone ou chave): (15) 3472-1280"
+    "attempts": 2,
+    "article": {
+        "titulo": "Itapetininga abre inscrições e transferências para a educação infantil municipal",
+        "linha_fina": "Prazo para cadastrar crianças de 4 meses a 5 anos na rede municipal termina nesta sexta-feira; programa também detalhou concursos e cuidados contra o VAP.",
+        "lide": "No Jornal do Meio-Dia, da Rádio Super Difusora, de terça-feira (8), a Prefeitura de Itapetininga informou que estão abertas até esta sexta-feira (11) as inscrições e solicitações de transferência para a educação infantil da rede municipal. O programa também destacou orientações sobre concursos públicos, a previsão do tempo e um alerta médico sobre os riscos do cigarro eletrônico.",
+        "blocos": [
+            {
+                "intertitulo": "Educação Infantil",
+                "paragrafos": [
+                    "A Prefeitura de Itapetininga abriu o período de cadastramento de novos alunos e pedidos de transferência na educação infantil da rede municipal para o ano letivo de 2027. O prazo segue aberto até esta sexta-feira (11).",
+                    "O processo contempla vagas para berçário, maternal e pré-escola, com opções de atendimento parcial e integral. Os interessados devem procurar a unidade de educação infantil mais próxima com documentos como certidão de nascimento ou CPF da criança, RG do responsável e comprovante de endereço."
+                ]
+            },
+            {
+                "intertitulo": "Concursos Públicos",
+                "paragrafos": [
+                    "O programa abordou as oportunidades em aberto em concursos públicos, com destaque para as seleções do Tribunal de Justiça de São Paulo para escrevente técnico judiciário e oficial de justiça, além dos exames da Ordem dos Advogados do Brasil (OAB).",
+                    "Segundo a advogada convidada, a preparação direcionada por banca examinadora, cronogramas de estudo e resolução de questões são fundamentais para otimizar o tempo de preparação dos candidatos diante de editais amplos."
+                ]
+            },
+            {
+                "intertitulo": "Previsão e Chuvas",
+                "paragrafos": [
+                    "A terça-feira em Itapetininga começou com temperaturas agradáveis e nebulosidade, com previsão de calor e pancadas rápidas de chuva típicas de verão no período da tarde e noite.",
+                    "A reportagem destacou que moradores de áreas próximas ao rio Itapetininga continuam enfrentando reflexos das cheias acumuladas desde setembro, além de interrupções no fornecimento de energia elétrica em algumas residências."
+                ]
+            },
+            {
+                "intertitulo": "Alerta de Saúde",
+                "paragrafos": [
+                    "Um cardiologista convidado fez um alerta severo durante o programa sobre o uso de cigarros eletrônicos, os chamados VAPs, destacando que o dispositivo não libera vapor de água, mas sim um aerossol químico com nicotina e substâncias cancerígenas.",
+                    "O especialista apontou que o uso do VAP pode causar dependência rápida em jovens, lesões pulmonares graves como o chamado pulmão de pipoca, além de riscos cardiovasculares e problemas respiratórios."
+                ]
+            }
+        ],
+        "fechamento": "Mais informações e orientações detalhadas sobre os prazos, documentações e serviços divulgados estão disponíveis no vídeo do programa.",
+        "participantes": [
+            {
+                "nome": "",
+                "papel": "apresentadora e produtora"
+            },
+            {
+                "nome": "",
+                "papel": "apresentador"
+            },
+            {
+                "nome": "",
+                "papel": "repórter de tempo e temperatura"
+            },
+            {
+                "nome": "",
+                "papel": "advogada convidada"
+            },
+            {
+                "nome": "",
+                "papel": "repórter de esportes"
+            },
+            {
+                "nome": "",
+                "papel": "cardiologista convidado"
+            },
+            {
+                "nome": "",
+                "papel": "repórter"
+            }
+        ],
+        "momentos": [
+            {
+                "inicio": "02:22",
+                "segundos": 142,
+                "assunto": "Inscrições abertas para a educação infantil na rede municipal"
+            },
+            {
+                "inicio": "03:41",
+                "segundos": 221,
+                "assunto": "Previsão do tempo e situação das chuvas e do rio em Itapetininga"
+            },
+            {
+                "inicio": "07:34",
+                "segundos": 454,
+                "assunto": "Orientações sobre concursos públicos do Tribunal de Justiça e OAB"
+            },
+            {
+                "inicio": "33:31",
+                "segundos": 2011,
+                "assunto": "Detalhes sobre prazos e documentos para matrícula na educação infantil"
+            },
+            {
+                "inicio": "38:02",
+                "segundos": 2282,
+                "assunto": "Alerta médico sobre os riscos do uso de cigarros eletrônicos (VAP)"
+            }
+        ],
+        "omitidos": []
+    },
+    "written_by": "gemini:gemini-3.5-flash-lite agentic",
+    "written_at": "2026-12-09T08:34:38-03:00"
 }
