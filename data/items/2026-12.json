@@ -1,5 +1,17 @@
 [
     {
+        "id": "1cd5466da3cc78ad",
+        "source": "g1",
+        "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/08/gerente-de-banco-desconfia-de-grupo-e-ajuda-a-resgatar-idoso-mantido-refem-por-4-dias-quadrilha-foi-presa.ghtml",
+        "title": "Gerente de banco desconfia de grupo e ajuda a resgatar idoso mantido refém por 4 dias; quadrilha foi presa",
+        "summary": "A PM foi acionada pela gerente da agência, que desconfiou do comportamento das pessoas que acompanhavam o idoso. Caso foi registrado no Plantão de Polícia Civil de Itapetininga (SP) Jaime Rafael/TV TEM Ao entrar em contato com o banco de…",
+        "image": "https://s2-g1.glbimg.com/t05E1hdHBWoCmEto8fjBZt2aNEo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/k/S/uo2VtQTj2oggC3jQk7cA/whatsapp-image-2026-12-08-at-18.19.07.jpeg",
+        "published_at": "2026-12-08T19:41:26-03:00",
+        "collected_at": "2026-12-09T03:46:32-03:00",
+        "cluster": "1cd5466da3cc78ad",
+        "hidden": false
+    },
+    {
         "id": "c235cf623c41ac8d",
         "source": "prefeitura",
         "url": "https://www.itapetininga.sp.gov.br/noticia/11115/pat-de-itapetininga-tem-444-vagas-de-emprego-nesta-quarta-feira-9-de-dezembro/",
@@ -33,6 +45,18 @@
         "published_at": "2026-12-08T17:37:32-03:00",
         "collected_at": "2026-12-08T18:57:06-03:00",
         "cluster": "c235cf623c41ac8d",
+        "hidden": false
+    },
+    {
+        "id": "1bf48e0e794d1970",
+        "source": "jornal",
+        "url": "https://www.jornaldeitapetininga.com.br/noticias/cdhu-realiza-plantao-para-renegociacao-de-dividas-nos-dias-15-e-16-de-dezembro",
+        "title": "CDHU realiza plantão para renegociação de dívidas nos dias 15 e 16 de dezembro",
+        "summary": "Moradores de Itapetininga que possuem financiamento habitacional pela Companhia de Desenvolvimento Habitacional e Urbano (CDHU) poderão renegociar pendências e regularizar seus contratos durante um plantão de atendimento da campanha Casa…",
+        "image": "https://www.jornaldeitapetininga.com.br/arquivos_personalizados/uploads/noticias/fotos/cdhu-realiza-plantao-para-renegociacao-de-dividas-em-itapetininga-8b092a1b73.jpg",
+        "published_at": "2026-12-08T16:21:06-03:00",
+        "collected_at": "2026-12-09T03:46:32-03:00",
+        "cluster": "c7dc08bb75468b68",
         "hidden": false
     },
     {

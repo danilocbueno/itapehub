@@ -1,0 +1,161 @@
+{
+    "date": "2026-12-08",
+    "attempts": 1,
+    "kind": "ia",
+    "article": {
+        "titulo": "PAT oferece vagas e polícia resgata idoso mantido refém",
+        "linha_fina": "Cidade ganha Espaço Lilás para acolhimento de mulheres, moradores reclamam de exames suspensos e cineasta representa o município no exterior.",
+        "lide": "O Posto de Atendimento ao Trabalhador (PAT) oferece 444 vagas de emprego. A Polícia Militar resgatou um idoso mantido refém por quatro dias após desconfiança de gerente de banco, resultando na prisão da quadrilha. A cidade também passou a contar com o Espaço Lilás para acolhimento de mulheres.",
+        "blocos": [
+            {
+                "intertitulo": "Segurança e Vagas",
+                "paragrafos": [
+                    "A Polícia Militar resgatou um idoso que era mantido refém há quatro dias em Itapetininga. A ação ocorreu após a gerente de uma agência bancária desconfiar do grupo que acompanhava a vítima, o que levou à prisão da quadrilha.",
+                    "O Posto de Atendimento ao Trabalhador (PAT) oferece 444 vagas de emprego para esta quarta-feira (9), contemplando candidatos com e sem experiência, jovens aprendizes, estagiários e pessoas com deficiência."
+                ],
+                "noticias": [
+                    "n2",
+                    "n1"
+                ]
+            },
+            {
+                "intertitulo": "Saúde e Acolhimento",
+                "paragrafos": [
+                    "Moradores de Itapetininga reclamaram da suspensão da realização de exames de sangue e urina nos postos de saúde da cidade nesta semana.",
+                    "O município passou a contar com o Espaço Lilás, um novo ambiente destinado ao acolhimento de mulheres em situação de violência doméstica e familiar."
+                ],
+                "noticias": [
+                    "n3",
+                    "n9"
+                ]
+            },
+            {
+                "intertitulo": "Cultura e Esporte",
+                "paragrafos": [
+                    "O ator e cineasta Lucas Amorim representou Itapetininga com a exibição de seu curta-metragem \"True Self\" no Orlando Film Festival 2026, nos Estados Unidos.",
+                    "A equipe de natação da S.E.A. Itapetiningana conquistou 12 medalhas e o vice-campeonato na Final do Pró-Natação 2026. A pesquisadora itapetiningana Mariangela Hungria da Cunha, da Embrapa, foi eleita a 15ª mulher mais influente do Brasil."
+                ],
+                "noticias": [
+                    "n4",
+                    "n5",
+                    "n8"
+                ]
+            }
+        ]
+    },
+    "news": [
+        {
+            "id": "n1",
+            "title": "PAT de Itapetininga oferece 444 vagas de emprego nesta quarta-feira",
+            "summary": "O Posto de Atendimento ao Trabalhador (PAT) de Itapetininga oferece 444 vagas de emprego nesta quarta-feira, 09 de dezembro. As oportunidades são destinadas a candidatos com e sem experiência, jovens aprendizes, estagiários, pessoas com…",
+            "url": "https://jornalpanoramico.com.br/pat-de-itapetininga-oferece-444-vagas-de-emprego-nesta-quarta-feira/",
+            "image": "https://assets.mktnaweb.com/accounts/2021/11/12/171464/pictures/7289/original_PAT%209-12.png?1796756238",
+            "sources": [
+                "Panorâmico",
+                "Prefeitura"
+            ],
+            "time": "17:37"
+        },
+        {
+            "id": "n2",
+            "title": "Gerente de banco desconfia de grupo e ajuda a resgatar idoso mantido refém por 4 dias; quadrilha foi presa",
+            "summary": "A PM foi acionada pela gerente da agência, que desconfiou do comportamento das pessoas que acompanhavam o idoso. Caso foi registrado no Plantão de Polícia Civil de Itapetininga (SP) Jaime Rafael/TV TEM Ao entrar em contato com o banco de…",
+            "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/08/gerente-de-banco-desconfia-de-grupo-e-ajuda-a-resgatar-idoso-mantido-refem-por-4-dias-quadrilha-foi-presa.ghtml",
+            "image": "https://s2-g1.glbimg.com/t05E1hdHBWoCmEto8fjBZt2aNEo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/k/S/uo2VtQTj2oggC3jQk7cA/whatsapp-image-2026-12-08-at-18.19.07.jpeg",
+            "sources": [
+                "g1"
+            ],
+            "time": "19:41"
+        },
+        {
+            "id": "n3",
+            "title": "Moradores reclamam de suspensão de exames em postos de saúde de Itapetininga",
+            "summary": "Moradores de Itapetininga foram surpreendidos nesta semana com a suspensão da realização de exames de sangue e urina nos postos de saúde da cidade. Pacientes qu...",
+            "url": "https://correiodeitapetininga.com.br/noticia/80939/moradores-reclamam-de-suspensao-de-exames-em-postos-de-saude-de-itapetininga",
+            "image": "https://correiodeitapetininga.com.br/api/share-image/report/80939?v=Banner_fe4abfc6-61f8-4dc3-a85b-7a50b3ca1c11_20261208191251.jpg",
+            "sources": [
+                "Correio"
+            ],
+            "time": "16:02"
+        },
+        {
+            "id": "n4",
+            "title": "Lucas Amorim representa Itapetininga em festival de cinema nos EUA",
+            "summary": "O ator, diretor e cineasta Lucas Amorim, representou Itapetininga com duas exibições do seu curta-metragem “True Self”, durante o Orlando Film Festival 2026, re...",
+            "url": "https://correiodeitapetininga.com.br/noticia/80938/lucas-amorim-representa-itapetininga-em-festival-de-cinema-nos-eua",
+            "image": "https://correiodeitapetininga.com.br/api/share-image/report/80938?v=Banner_9da731e4-f5d9-4976-afb9-7bdec3629256_20261208175341.jpg",
+            "sources": [
+                "Correio"
+            ],
+            "time": "14:52"
+        },
+        {
+            "id": "n5",
+            "title": "Equipe de natação de Itapetininga encerra temporada com 12 medalhas e vice-campeonato",
+            "summary": "Os atletas de natação da S.E.A. Itapetiningana conquistaram 12 medalhas na Final do Pró-Natação 2026, realizada nos dias 5 e 6 de dezembro, em Santana de Parnaí...",
+            "url": "https://correiodeitapetininga.com.br/noticia/80937/equipe-de-natacao-de-itapetininga-encerra-temporada-com-12-medalhas-e-vice-campeonato",
+            "image": "https://correiodeitapetininga.com.br/api/share-image/report/80937?v=Banner_53347506-0e38-4e24-892f-b4e0798f9d1a_20261208171441.jpg",
+            "sources": [
+                "Correio"
+            ],
+            "time": "14:13"
+        },
+        {
+            "id": "n6",
+            "title": "SPVias avança com obras de pavimentação e mantém serviços de manutenção nas rodovias do sudoeste paulista",
+            "summary": "A SPVias, uma empresa Motiva, avança com um dos maiores programas de pavimentação de sua história, que prevê a modernização de 100% da malha viária sob concessão. Com investimento previsto de R$ 1 bilhão ao longo de 24 meses, a iniciativa…",
+            "url": "https://www.itapetininga.sp.gov.br/noticia/11112/spvias-avanca-com-obras-de-pavimentacao-e-mantem-servicos-de-manutencao-nas-rodovias-do-sudoeste-paulista/",
+            "image": "https://www.itapetininga.sp.gov.br/admin/globalarq/noticia/noticia/651_366/c339e03ed5f0258f835e3b2f27e33767.webp",
+            "sources": [
+                "Prefeitura"
+            ],
+            "time": "13:40"
+        },
+        {
+            "id": "n7",
+            "title": "TV Itapê destaca Show Beneficente Ceprevi e Cantata de Natal",
+            "summary": "Programa Telescópio aborda os eventos de fim de ano e ações solidárias na cidade.",
+            "url": "https://itapehub.com/programas/telescopio/2026-12-08-show-beneficente-ceprevi-cantata-de-natal/",
+            "image": "https://i.ytimg.com/vi/AIHKmwTugaM/hqdefault.jpg",
+            "sources": [
+                "TV Itapê · Telescópio"
+            ],
+            "time": "13:26"
+        },
+        {
+            "id": "n8",
+            "title": "Mariangela Hungria é eleita a 15ª mulher mais influente do Brasil",
+            "summary": "A engenheira agrônoma e pesquisadora itapetiningana Mariangela Hungria da Cunha, da Empresa Brasileira de Pesquisa Agropecuária (Embrapa), foi eleita a 15ª mulh...",
+            "url": "https://correiodeitapetininga.com.br/noticia/80934/mariangela-hungria-e-eleita-a-15-mulher-mais-influente-do-brasil",
+            "image": "https://correiodeitapetininga.com.br/api/share-image/report/80934?v=Banner_ad1400b0-bbd0-465a-ae72-bf46332ec185_20261208134624.jpg",
+            "sources": [
+                "Correio"
+            ],
+            "time": "10:45"
+        },
+        {
+            "id": "n9",
+            "title": "Itapetininga passa a contar com Espaço Lilás para acolhimento de mulheres vítimas de violência",
+            "summary": "Itapetininga agora conta com um Espaço Lilás destinado ao acolhimento de mulheres em situação de violência doméstica e familiar. O ambiente foi apresentado na s...",
+            "url": "https://correiodeitapetininga.com.br/noticia/80935/itapetininga-passa-a-contar-com-espaco-lilas-para-acolhimento-de-mulheres-vitimas-de-violencia",
+            "image": "https://correiodeitapetininga.com.br/api/share-image/report/80935?v=Banner_a9f7908c-4254-443d-910b-031a29772251_20261208141552.jpg",
+            "sources": [
+                "Correio"
+            ],
+            "time": "09:00"
+        },
+        {
+            "id": "n10",
+            "title": "Nota de falecimento: Tiago Ferreira",
+            "summary": "Tiago Ferreira, de 42 anos, faleceu no domingo (7), às 18h53, em Campinas (SP). Solteiro, era filho de Darci Ferreira e Maria Izilda Guimarães Aires Afonso. Ele não deixa filhos. O velório será realizado a partir das 8h desta terça-feira…",
+            "url": "https://www.jornaldeitapetininga.com.br/noticias/nota-de-falecimento-tiago-ferreira",
+            "image": "https://www.jornaldeitapetininga.com.br/arquivos_personalizados/uploads/noticias/fotos/nota-de-falecimento-tiago-ferreira-bb74da78cc.png",
+            "sources": [
+                "Jornal"
+            ],
+            "time": "06:12"
+        }
+    ],
+    "written_by": "gemini:gemini-3.5-flash-lite",
+    "written_at": "2026-12-09T03:49:07-03:00"
+}

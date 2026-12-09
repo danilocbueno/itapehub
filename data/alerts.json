@@ -1,14 +1,14 @@
 {
-    "fetched_at": "2026-12-08T18:57:06-03:00",
+    "fetched_at": "2026-12-09T03:46:32-03:00",
     "alerts": [
         {
             "event": "Tempestade",
             "severity": "Perigo Potencial",
             "level": 1,
-            "start": "2026-12-09T00:00:00-03:00",
-            "end": "2026-12-09T23:59:00-03:00",
-            "description": "INMET publica aviso iniciando em: 09/12/2026 00:00. Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo. Baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e de alagamentos.",
-            "link": "https://avisos.inmet.gov.br/56637"
+            "start": "2026-12-10T00:00:00-03:00",
+            "end": "2026-12-10T23:59:00-03:00",
+            "description": "INMET publica aviso iniciando em: 10/12/2026 00:00. Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo. Baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e de alagamentos.",
+            "link": "https://avisos.inmet.gov.br/56640"
         }
     ]
 }

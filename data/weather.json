@@ -1,33 +1,33 @@
 {
-    "fetched_at": "2026-12-08T18:57:06-03:00",
+    "fetched_at": "2026-12-09T03:46:32-03:00",
     "current": {
-        "temperature": 21.1,
+        "temperature": 18.5,
         "code": 3,
-        "time": "2026-12-08T18:45"
+        "time": "2026-12-09T03:45"
     },
     "daily": [
         {
-            "date": "2026-12-08",
-            "max": 27.6,
-            "min": 18.7,
-            "rain": 12.4,
-            "rain_probability": 96,
-            "code": 95
-        },
-        {
             "date": "2026-12-09",
-            "max": 27.8,
-            "min": 17.8,
-            "rain": 11.9,
-            "rain_probability": 99,
+            "max": 29,
+            "min": 18.5,
+            "rain": 6.8,
+            "rain_probability": 98,
             "code": 95
         },
         {
             "date": "2026-12-10",
-            "max": 26.9,
-            "min": 19.9,
-            "rain": 13.5,
-            "rain_probability": 97,
+            "max": 28.2,
+            "min": 20.1,
+            "rain": 11.5,
+            "rain_probability": 96,
+            "code": 95
+        },
+        {
+            "date": "2026-12-11",
+            "max": 26.8,
+            "min": 20.1,
+            "rain": 2.3,
+            "rain_probability": 99,
             "code": 95
         }
     ]

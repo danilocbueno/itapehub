@@ -5,5 +5,7 @@
     "topic": "",
     "date": "2026-12-08",
     "seconds": 6186,
-    "found_at": "2026-12-08T18:57:25-03:00"
+    "found_at": "2026-12-08T18:57:25-03:00",
+    "attempts": 1,
+    "error": "Dado de contato no texto (telefone ou chave): (15) 3472-1280"
 }
