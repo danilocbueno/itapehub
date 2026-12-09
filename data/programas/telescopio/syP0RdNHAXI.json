@@ -1,0 +1,51 @@
+{
+    "program": "telescopio",
+    "video": "syP0RdNHAXI",
+    "title": "Telescópio - 09/12/2026 - Finais da Copa TVI 2026",
+    "topic": "Finais da Copa TVI 2026",
+    "date": "2026-12-09",
+    "seconds": 4143,
+    "found_at": "2026-12-09T15:56:28-03:00",
+    "attempts": 1,
+    "article": {
+        "titulo": "Programa debate as finais da Copa TVI 2026",
+        "linha_fina": "Edição do programa abordou os preparativos e expectativas para as decisões da competição.",
+        "lide": "No programa Telescópio, da TV Itapê, no programa de quarta-feira (9), a edição foi dedicada às finais da Copa TVI 2026. O apresentador destacou os principais aspectos e expectativas para as partidas decisivas do campeonato.",
+        "blocos": [
+            {
+                "intertitulo": "Expectativa",
+                "paragrafos": [
+                    "O programa apresentou uma discussão sobre as finais da Copa TVI 2026, destacando o clima de expectativa para as partidas decisivas."
+                ]
+            },
+            {
+                "intertitulo": "Competição",
+                "paragrafos": [
+                    "Foram abordados os preparativos e a importância do campeonato esportivo para a região."
+                ]
+            }
+        ],
+        "fechamento": "",
+        "participantes": [
+            {
+                "nome": "",
+                "papel": "apresentador"
+            }
+        ],
+        "momentos": [
+            {
+                "inicio": "00:00",
+                "segundos": 0,
+                "assunto": "Abertura e discussão sobre as finais da Copa TVI 2026"
+            },
+            {
+                "inicio": "10:00",
+                "segundos": 600,
+                "assunto": "Detalhes e preparativos da competição esportiva"
+            }
+        ],
+        "omitidos": []
+    },
+    "written_by": "gemini:gemini-3.5-flash-lite agentic",
+    "written_at": "2026-12-09T15:56:28-03:00"
+}
