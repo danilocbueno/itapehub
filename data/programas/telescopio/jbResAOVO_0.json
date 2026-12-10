@@ -1,0 +1,50 @@
+{
+    "program": "telescopio",
+    "video": "jbResAOVO_0",
+    "title": "Telescópio - 10/12/2026 - Médico otorrinolaringologista (Dr. José Otavio Vasques Ayres)",
+    "topic": "Médico otorrinolaringologista (Dr. José Otavio Vasques Ayres)",
+    "date": "2026-12-10",
+    "seconds": 4210,
+    "found_at": "2026-12-10T17:51:33-03:00",
+    "attempts": 1,
+    "article": {
+        "titulo": "Programa Telescópio aborda saúde otorrinolaringológica",
+        "linha_fina": "Médico otorrinolaringologista participa de edição do programa da TV Itapê para discutir cuidados com a saúde.",
+        "lide": "No programa Telescópio, da TV Itapê, de quinta-feira (10), o médico otorrinolaringologista Dr. José Otavio Vasques Ayres foi o convidado da edição. A entrevista destacou orientações e informações sobre a especialidade médica.",
+        "blocos": [
+            {
+                "intertitulo": "Especialidade médica",
+                "paragrafos": [
+                    "O programa Telescópio recebeu o médico otorrinolaringologista Dr. José Otavio Vasques Ayres para uma entrevista sobre a área de atuação da especialidade."
+                ]
+            },
+            {
+                "intertitulo": "Cuidados e orientações",
+                "paragrafos": [
+                    "Durante a participação, o especialista apresentou informações e orientações relevantes voltadas ao atendimento dos pacientes."
+                ]
+            }
+        ],
+        "fechamento": "",
+        "participantes": [
+            {
+                "nome": "Dr. José Otavio Vasques Ayres",
+                "papel": "Médico otorrinolaringologista"
+            },
+            {
+                "nome": "",
+                "papel": "Apresentador"
+            }
+        ],
+        "momentos": [
+            {
+                "inicio": "00:00",
+                "segundos": 0,
+                "assunto": "Entrevista com médico otorrinolaringologista"
+            }
+        ],
+        "omitidos": []
+    },
+    "written_by": "gemini:gemini-3.5-flash-lite agentic",
+    "written_at": "2026-12-10T17:51:33-03:00"
+}

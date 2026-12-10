@@ -1,5 +1,247 @@
 {
     "date": "2026-12-09",
-    "attempts": 0,
-    "error": "gemini-3.5-flash-lite: HTTP 503: gemini-3.5-flash-lite is currently experiencing high demand, spikes in demand are usually temporary. Please try again later. | gemini-3.8-flash: HTTP 503: gemini-3.8-flash is currently experiencing high demand, spikes in demand are usually temporary. Please try again later."
+    "attempts": 1,
+    "kind": "ia",
+    "article": {
+        "titulo": "Idoso é resgatado após sequestro e rodovias registram acidentes e incêndio em Itapetininga",
+        "linha_fina": "Cidade também ganha nova linha de transporte coletivo a partir do dia 15, vagas no PAT e edição especial da Feira da Lua.",
+        "lide": "Um idoso foi resgatado após quatro dias em cativeiro e quatro pessoas acabaram presas em Itapetininga. Nas rodovias, uma carreta pegou fogo, um alagamento interditou trecho da SP-127 e um adolescente morreu em um acidente de moto nesta quarta-feira (9).",
+        "blocos": [
+            {
+                "intertitulo": "Segurança e Trânsito",
+                "paragrafos": [
+                    "Um morador de Itapeva foi resgatado pela Polícia Militar após passar quatro dias mantido refém por um grupo de suspeitos. A localização ocorreu em uma agência bancária e quatro pessoas foram presas por extorsão mediante sequestro.",
+                    "Nas rodovias da região, uma carreta carregada com 30 toneladas de calcário pegou fogo na Rodovia SP-127 nesta quarta-feira (9). O trecho também registrou interdição e congestionamento devido a um alagamento no quilômetro 132. Além disso, um adolescente morreu após bater a motocicleta que pilotava contra um carro na Rodovia Gladys Bernardes Minhoto (SP-129)."
+                ],
+                "noticias": [
+                    "n3",
+                    "n5",
+                    "n6",
+                    "n12",
+                    "n16",
+                    "n17",
+                    "n18"
+                ]
+            },
+            {
+                "intertitulo": "Cidade e Serviços",
+                "paragrafos": [
+                    "A partir do dia 15 de dezembro, Itapetininga passará a contar com uma nova linha de transporte coletivo para ligar o Mercado Municipal, a Uskes e a Associação Nossa Senhora Rainha da Paz.",
+                    "O Posto de Atendimento ao Trabalhador disponibiliza 447 vagas de emprego. Na Praça Duque de Caxias, a tradicional Feira da Lua realiza uma edição especial de Natal com gastronomia, artesanato e apresentações culturais."
+                ],
+                "noticias": [
+                    "n1",
+                    "n9",
+                    "n11"
+                ]
+            }
+        ]
+    },
+    "news": [
+        {
+            "id": "n1",
+            "title": "Feira da Lua realiza edição especial de Natal com apresentações culturais, gastronomia e artesanato em Itapetininga",
+            "summary": "A tradicional Feira da Lua de Itapetininga traz, neste mês de dezembro, uma edição especial de Natal na Praça Duque de Caxias, conhecida popularmente como “Praç...",
+            "url": "https://correiodeitapetininga.com.br/noticia/80943/feira-da-lua-realiza-edicao-especial-de-natal-com-apresentacoes-culturais-gastronomia-e-artesanato-em-itapetininga",
+            "image": "https://correiodeitapetininga.com.br/api/share-image/report/80943?v=Banner_37e9c8f6-789d-4f98-913f-b18234310c00_20261209172353.jpg",
+            "sources": [
+                "Correio",
+                "Prefeitura",
+                "Panorâmico"
+            ],
+            "time": "14:23"
+        },
+        {
+            "id": "n2",
+            "title": "Passageiro de carro por aplicativo é preso com drogas em Itapetininga",
+            "summary": "Droga estava em duas bolsas no porta-malas de um carro",
+            "url": "https://www.tvsmais.com.br/passageiro-de-carro-por-aplicativo-e-preso-com-drogas-em-itapetininga/",
+            "image": "https://www.tvsmais.com.br/wp-content/uploads/2026/12/TVS-SBT-NOTICIAS-20.png",
+            "sources": [
+                "TVS+",
+                "Correio",
+                "Panorâmico"
+            ],
+            "time": "09:17"
+        },
+        {
+            "id": "n3",
+            "title": "Carreta com 30 toneladas de calcário pega fogo em rodovia de Itapetininga",
+            "summary": "Uma carreta carregada com 30 toneladas de calcário pegou fogo na manhã desta quarta-feira (9), na Rodovia SP-127, em Itapetininga (SP). O incêndio foi registrado por volta das 5h, na altura do km 187, no sentido norte. Não houve vítimas…",
+            "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/09/carreta-com-calcario-pega-fogo-em-rodovia-de-itapetininga.ghtml",
+            "image": "https://s2-g1.glbimg.com/A9HdUPIxNVDhOl8IkDNicWzxd_c=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/W/q/NBp9APTweTDAWUfYvkTw/whatsapp-image-2026-12-09-at-08.57.39.jpeg",
+            "sources": [
+                "g1",
+                "Correio"
+            ],
+            "time": "09:24"
+        },
+        {
+            "id": "n4",
+            "title": "XXII MOSTRA DE TRABALHOS DOS ALUNOS – EMEI “Prof.ª ANGELINA TURELLI VIEIRA”",
+            "summary": "A EMEI “Prof.ª Angelina Turelli Vieira” convida os familiares e toda a comunidade para prestigiarem a XXII Mostra de Trabalhos dos Alunos, que permanecerá exposta do dia 05 ao dia 11 de dezembro, proporcionando a todos a oportunidade de…",
+            "url": "https://www.itapetininga.sp.gov.br/noticia/11118/xxii-mostra-de-trabalhos-dos-alunos-emei-prof-angelina-turelli-vieira/",
+            "image": "https://www.itapetininga.sp.gov.br/admin/globalarq/noticia/noticia/651_366/d258e5aeead5dcf43abc8b8e83cb2a6f.webp",
+            "sources": [
+                "Prefeitura"
+            ],
+            "time": "21:55"
+        },
+        {
+            "id": "n5",
+            "title": "Alagamento interdita trecho da SP-127 e provoca congestionamento em Itapetininga",
+            "summary": "De acordo com a concessionária SPVias, responsável pela administração da rodovia, a ocorrência foi registrada na altura do quilômetro 132, inicialmente na pista sentido Itapetininga (SP). Por volta das 18h20, todas as faixas e o…",
+            "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/09/alagamento-interdita-trecho-da-rodovia-sp-127-em-tatui-e-provoca-congestionamento.ghtml",
+            "image": "https://s2-g1.glbimg.com/8ZsJhI9QggJn_XThIfZ5Cc8R6ww=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/p/U/iyNWRuRoecAufjWHgL0A/whatsapp-image-2026-12-09-at-20.09.55.jpeg",
+            "sources": [
+                "g1"
+            ],
+            "time": "20:16"
+        },
+        {
+            "id": "n6",
+            "title": "Adolescente morre após bater motocicleta contra carro em rodovia de Itapetininga",
+            "summary": "Um adolescente morreu após bater a motocicleta que pilotava contra um carro na Rodovia Gladys Bernardes Minhoto (SP-129), em Itapetininga (SP), na manhã desta quarta-feira (9). Segundo a Polícia Rodoviária, o acidente aconteceu no…",
+            "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/09/adolescente-morre-apos-bater-motocicleta-contra-carro-em-rodovia-de-itapetininga.ghtml",
+            "image": "https://s2-g1.glbimg.com/J3J-43OWR3fvLccpQHcyp0RzS6s=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/F/H/C6h83BT4KZW0jaUvFKEg/whatsapp-image-2026-06-16-at-14.42.45.jpeg",
+            "sources": [
+                "g1"
+            ],
+            "time": "18:50"
+        },
+        {
+            "id": "n7",
+            "title": "Tenista retoma competições após problemas de saúde e conquista vice-campeonato em torneio em Itapetininga",
+            "summary": "A tenista Mariana Victoria Calbo voltou a disputar competições em outubro, após uma pausa por problemas de saúde, e conquistou o vice-campeonato de duplas femininas no Torneio Maestro, no Clube Venâncio Ayres. A atleta formou dupla com…",
+            "url": "https://jornalpanoramico.com.br/tenista-retoma-competicoes-apos-problemas-de-saude-e-conquista-vice-campeonato-em-torneio-em-itapetininga/",
+            "image": "https://jornalpanoramico.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-14.36.44_1-768x1024-1.jpeg",
+            "sources": [
+                "Panorâmico"
+            ],
+            "time": "18:12"
+        },
+        {
+            "id": "n8",
+            "title": "Tenista retoma competições após problemas de saúde e conquista vice-campeonato em torneio em Itapetininga",
+            "summary": "A tenista Mariana Victoria Calbo voltou a disputar competições em outubro, após uma pausa por problemas de saúde, e conquistou o vice-campeonato de duplas femininas no Torneio Maestro, no Clube Venâncio Ayres. A atleta formou dupla com…",
+            "url": "https://jornalpanoramico.com.br/noticias/tenista-retoma-competicoes-apos-problemas-de-saude-e-conquista-vice-campeonato-em-torneio-em-itapetininga/",
+            "image": "https://jornalpanoramico.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-14.36.44_1-768x1024-1.jpeg",
+            "sources": [
+                "Panorâmico"
+            ],
+            "time": "18:12"
+        },
+        {
+            "id": "n9",
+            "title": "PAT de Itapetininga tem 447 vagas de emprego nesta quinta-feira, 10 de dezembro",
+            "summary": "O Posto de Atendimento ao Trabalhador (PAT) de Itapetininga oferece nesta quinta-feira, dia 10 de dezembro, 447 vagas de emprego.",
+            "url": "https://www.itapetininga.sp.gov.br/noticia/11117/pat-de-itapetininga-tem-447-vagas-de-emprego-nesta-quinta-feira-10-de-dezembro/",
+            "image": "https://www.itapetininga.sp.gov.br/admin/globalarq/noticia/noticia/651_366/27ac0c52377167fdc6f58d35bcd1aafc.webp",
+            "sources": [
+                "Prefeitura"
+            ],
+            "time": "15:56"
+        },
+        {
+            "id": "n10",
+            "title": "Programa debate as finais da Copa TVI 2026",
+            "summary": "Edição do programa abordou os preparativos e expectativas para as decisões da competição.",
+            "url": "https://itapehub.com/programas/telescopio/2026-12-09-finais-da-copa-tvi-2026/",
+            "image": "https://i.ytimg.com/vi/syP0RdNHAXI/hqdefault.jpg",
+            "sources": [
+                "TV Itapê · Telescópio"
+            ],
+            "time": "13:09"
+        },
+        {
+            "id": "n11",
+            "title": "Itapetininga terá nova linha de transporte coletivo a partir do dia 15",
+            "summary": "Novo itinerário vai ligar o Mercado Municipal, a Uskes e a Associação Nossa Senhora Rainha da Paz.",
+            "url": "https://itapehub.com/programas/jornal-do-meio-dia/2026-12-09/",
+            "image": "https://i.ytimg.com/vi/wFjipaZOD80/hqdefault.jpg",
+            "sources": [
+                "Rádio Super Difusora · Jornal do Meio-Dia"
+            ],
+            "time": "12:59"
+        },
+        {
+            "id": "n12",
+            "title": "Idoso é mantido refém por quatro dias e resgatado em agência bancária de Itapetininga",
+            "summary": "Um homem de 65 anos, morador de Itapeva (SP), foi resgatado pela Polícia Militar após passar quatro dias mantido refém por um grupo de suspeitos. A vítima foi localizada na terça-feira, 08 de dezembro, em uma agência bancária de…",
+            "url": "https://jornalpanoramico.com.br/idoso-e-mantido-refem-por-quatro-dias-e-resgatado-em-agencia-bancaria-de-itapetininga/",
+            "image": "https://jornalpanoramico.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-11.57.12-620x1024.jpeg",
+            "sources": [
+                "Panorâmico"
+            ],
+            "time": "11:44"
+        },
+        {
+            "id": "n13",
+            "title": "Idoso é mantido refém por quatro dias e resgatado em agência bancária de Itapetininga",
+            "summary": "Um homem de 65 anos, morador de Itapeva (SP), foi resgatado pela Polícia Militar após passar quatro dias mantido refém por um grupo de suspeitos. A vítima foi localizada na terça-feira, 08 de dezembro, em uma agência bancária de…",
+            "url": "https://jornalpanoramico.com.br/noticias/idoso-e-mantido-refem-por-quatro-dias-e-resgatado-em-agencia-bancaria-de-itapetininga/",
+            "image": "https://jornalpanoramico.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-11.57.12-620x1024.jpeg",
+            "sources": [
+                "Panorâmico"
+            ],
+            "time": "11:44"
+        },
+        {
+            "id": "n14",
+            "title": "Idoso sequestrado contou à polícia que ficou quatro dias dentro de carro; 'Estava muito debilitado', diz policial",
+            "summary": "De acordo com a PM, a equipe foi acionada após a gerente da agência bancária suspeitar da situação do idoso. Ela entrou em contato com o banco de origem da vítima e foi informada de que ele estava desaparecido. Polícia Militar prende…",
+            "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/09/sequestro-idoso-itapeva.ghtml",
+            "image": "https://s2-g1.glbimg.com/dCQh2pwHLc5PLuykrdHrFJZs8CQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/a/Y/grlrt2RPGXtLVhs1B6sw/whatsapp-image-2026-12-09-at-10.42.47.jpeg",
+            "sources": [
+                "g1"
+            ],
+            "time": "11:40"
+        },
+        {
+            "id": "n15",
+            "title": "Natal Iluminado da Polícia Rodoviária será dia 18 em Itapetininga",
+            "summary": "A Base da Polícia Militar Rodoviária de Itapetininga realizará, no dia 18 de dezembro, a partir das 18h, a segunda edição consecutiva do evento \"Natal Iluminado\", com programação especial de Natal. A programação contará com apresentações…",
+            "url": "https://www.jornaldeitapetininga.com.br/noticias/natal-iluminado-da-policia-rodoviaria-sera-dia-18-em-itapetininga",
+            "image": "https://www.jornaldeitapetininga.com.br/arquivos_personalizados/uploads/noticias/fotos/natal-iluminado-da-policia-rodoviaria-sera-dia-18-em-itapetininga-99b0de0c96.jpg",
+            "sources": [
+                "Jornal"
+            ],
+            "time": "10:51"
+        },
+        {
+            "id": "n16",
+            "title": "Polícia prende quatro pessoas por extorsão mediante sequestro em Itapetininga",
+            "summary": "Quatro pessoas foram presas pela Polícia Militar na tarde desta segunda-feira, dia 08, suspeitas de envolvimento em um caso de extorsão mediante sequestro em It...",
+            "url": "https://correiodeitapetininga.com.br/noticia/80940/policia-prende-quatro-pessoas-por-extorsao-mediante-sequestro-em-itapetininga",
+            "image": "https://correiodeitapetininga.com.br/api/share-image/report/80940?v=Banner_ba9138af-77bb-4e94-8e31-f4d907c42ba7_20261209132717.jpg",
+            "sources": [
+                "Correio"
+            ],
+            "time": "10:24"
+        },
+        {
+            "id": "n17",
+            "title": "Idoso passa quatro dias sequestrado e quatro pessoas acabam presas em Itapetininga",
+            "summary": "Vítima mora em Itapeva e foi localizada em uma agência bancária",
+            "url": "https://www.tvsmais.com.br/idoso-passa-quatro-dias-sequestrado-e-quatro-pessoas-acabam-presas-em-itapetininga/",
+            "image": "https://www.tvsmais.com.br/wp-content/uploads/2026/12/TVS-SBT-NOTICIAS-1-5.png",
+            "sources": [
+                "TVS+"
+            ],
+            "time": "08:40"
+        },
+        {
+            "id": "n18",
+            "title": "Incêndio em carreta provoca interdição em rodovia de Itapetininga",
+            "summary": "Bombeiros foram acionados durante a madrugada",
+            "url": "https://www.tvsmais.com.br/incendio-em-carreta-provoca-interdicao-em-rodovia-de-itapetininga/",
+            "image": "https://www.tvsmais.com.br/wp-content/uploads/2026/12/TVS-SBT-NOTICIAS-19.png",
+            "sources": [
+                "TVS+"
+            ],
+            "time": "08:19"
+        }
+    ],
+    "written_by": "gemini:gemini-3.5-flash-lite",
+    "written_at": "2026-12-10T17:52:05-03:00"
 }

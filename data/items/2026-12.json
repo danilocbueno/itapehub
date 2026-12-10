@@ -1,5 +1,149 @@
 [
     {
+        "id": "d52f21744ba738c5",
+        "source": "prefeitura",
+        "url": "https://www.itapetininga.sp.gov.br/noticia/11122/professor-de-matematica-de-itapetininga-esta-entre-os-20-melhores-do-brasil/",
+        "title": "Professor de Matemática de Itapetininga está entre os 20 melhores do Brasil",
+        "summary": "O professor de Matemática de Itapetininga, Raphael Felipe dos Santos, da Escola Estadual Peixoto Gomide, está entre os 20 melhores professores de Matemática do Brasil. Ele conquistou a medalha de ouro na terceira edição da Olimpíada de…",
+        "image": "https://www.itapetininga.sp.gov.br/admin/globalarq/noticia/noticia/651_366/982fe8acbea9035ee4a71c5151a5bbd5.webp",
+        "published_at": "2026-12-10T17:51:18-03:00",
+        "collected_at": "2026-12-10T17:51:18-03:00",
+        "cluster": "d52f21744ba738c5",
+        "hidden": false
+    },
+    {
+        "id": "c7f696b6530ab7e0",
+        "source": "prefeitura",
+        "url": "https://www.itapetininga.sp.gov.br/noticia/11121/sarau-de-natal-celebrando-aprendizagens-e-fortalecendo-vinculos/",
+        "title": "Sarau de Natal: celebrando aprendizagens e fortalecendo vínculos",
+        "summary": "A EMEI “Prof.ª Lucila Piedade Weiss”, na Vila São José, realizou o Sarau de Natal, proporcionando às crianças e famílias um momento especial de integração, alegria e celebração, no último do 7 de dezembro.",
+        "image": "https://www.itapetininga.sp.gov.br/admin/globalarq/noticia/noticia/651_366/2cd4eca681e4e6c04412fc63a0c6df07.webp",
+        "published_at": "2026-12-10T17:51:18-03:00",
+        "collected_at": "2026-12-10T17:51:18-03:00",
+        "cluster": "c7f696b6530ab7e0",
+        "hidden": false
+    },
+    {
+        "id": "66ace0dffd046453",
+        "source": "prefeitura",
+        "url": "https://www.itapetininga.sp.gov.br/noticia/11120/pat-de-itapetininga-tem-405-vagas-de-emprego-nesta-sexta-feira-11-de-dezembro/",
+        "title": "PAT de Itapetininga tem 405 vagas de emprego nesta sexta-feira, 11 de dezembro",
+        "summary": "O Posto de Atendimento ao Trabalhador (PAT) de Itapetininga oferece nesta sexta-feira, dia 11 de dezembro, 405 vagas de emprego.",
+        "image": "https://www.itapetininga.sp.gov.br/admin/globalarq/noticia/noticia/651_366/af98f94fdf3fe8e8bd4ef280f4e153c6.webp",
+        "published_at": "2026-12-10T17:51:18-03:00",
+        "collected_at": "2026-12-10T17:51:18-03:00",
+        "cluster": "66ace0dffd046453",
+        "hidden": false
+    },
+    {
+        "id": "bb527925341d3536",
+        "source": "prefeitura",
+        "url": "https://www.itapetininga.sp.gov.br/noticia/11119/atividades-esportivas-serao-realizadas-neste-sabado-dia-12-em-itapetininga/",
+        "title": "Atividades esportivas serão realizadas neste sábado, dia 12, em Itapetininga",
+        "summary": "A Prefeitura de Itapetininga, por meio da Secretaria de Esporte, Lazer e Juventude, divulga as atividades esportivas que serão realizadas neste sábado, dia 12.",
+        "image": "https://www.itapetininga.sp.gov.br/admin/globalarq/noticia/noticia/651_366/2e96968100e28d594b20d38ecc2fa34d.webp",
+        "published_at": "2026-12-10T17:51:18-03:00",
+        "collected_at": "2026-12-10T17:51:18-03:00",
+        "cluster": "bb527925341d3536",
+        "hidden": false
+    },
+    {
+        "id": "00aa2a30898f36e4",
+        "source": "panoramico",
+        "url": "https://jornalpanoramico.com.br/noticias/pat-de-itapetininga-oferece-405-vagas-de-emprego-nesta-sexta-feira/",
+        "title": "PAT de Itapetininga oferece 405 vagas de emprego nesta sexta-feira",
+        "summary": "O Posto de Atendimento ao Trabalhador (PAT) de Itapetininga disponibiliza 405 vagas de emprego nesta sexta-feira, dia 11 de dezembro. As oportunidades são destinadas a candidatos com e sem experiência, jovens aprendizes, estagiários e…",
+        "image": "https://assets.mktnaweb.com/accounts/2021/11/12/171464/pictures/7295/original_PAT%2011-12.png?1796923214",
+        "published_at": "2026-12-10T17:46:24-03:00",
+        "collected_at": "2026-12-10T17:51:18-03:00",
+        "cluster": "66ace0dffd046453",
+        "hidden": false
+    },
+    {
+        "id": "8517ccbb22684a4c",
+        "source": "g1",
+        "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/10/coletor-de-reciclaveis-perde-moveis-e-eletrodomesticos-apos-ribeirao-transbordar-e-alagar-casas-em-itapetininga-desesperador.ghtml",
+        "title": "Coletor de recicláveis perde móveis e eletrodomésticos após ribeirão transbordar e alagar casas em Itapetininga: 'Desesperador'",
+        "summary": "Entre os moradores afetados, está Luzimário Pereira, que trabalha como coletor de recicláveis. À TV TEM, ele descreve o momento como desesperador. \"A água chegou a meio metro dentro de casa. Eu moro aqui há três anos e nunca chegou a esse…",
+        "image": "https://s2-g1.glbimg.com/TpBoez9qv2wlRApWkF55hPWnByU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/l/N/V2xsJ3RjmucFIEBbYeKg/vlcsnap-2026-12-10-15h35m51s254.png",
+        "published_at": "2026-12-10T15:43:39-03:00",
+        "collected_at": "2026-12-10T17:51:18-03:00",
+        "cluster": "8517ccbb22684a4c",
+        "hidden": false
+    },
+    {
+        "id": "0ad208318562078d",
+        "source": "correio",
+        "url": "https://correiodeitapetininga.com.br/noticia/80948/prefeitura-de-itapetininga-quer-privatizar-servicos-de-limpeza-urbana-e-gestao-do-lixo",
+        "title": "Prefeitura de Itapetininga quer privatizar serviços de limpeza urbana e gestão do lixo",
+        "summary": "A Prefeitura de Itapetininga quer privatizar serviços de limpeza urbana e manejo de resíduos sólidos (lixo) na cidade. Para avaliar a possibilidade do modelo, a...",
+        "image": "https://correiodeitapetininga.com.br/api/share-image/report/80948?v=Banner_8e3eaa51-bf64-4d48-ae87-89a3adb9c90a_20261210180256.jpg",
+        "published_at": "2026-12-10T14:58:00-03:00",
+        "collected_at": "2026-12-10T17:51:18-03:00",
+        "cluster": "0ad208318562078d",
+        "hidden": false
+    },
+    {
+        "id": "a61dec78d8379e20",
+        "source": "correio",
+        "url": "https://correiodeitapetininga.com.br/noticia/80947/sus-de-itapetininga-recebeu-384-reclamacoes-em-2025",
+        "title": "SUS de Itapetininga recebeu 384 reclamações em 2025",
+        "summary": "A Ouvidoria Municipal do Sistema Único de Saúde (SUS) de Itapetininga recebeu quase 400 reclamações em 2025. Ao longo do ano, foram 384 queixas registradas, o e...",
+        "image": "https://correiodeitapetininga.com.br/api/share-image/report/80947?v=Banner_b13dc0b2-4d57-4b3f-b4c8-8801913e76c2_20261210175509.jpg",
+        "published_at": "2026-12-10T14:50:00-03:00",
+        "collected_at": "2026-12-10T17:51:18-03:00",
+        "cluster": "a61dec78d8379e20",
+        "hidden": false
+    },
+    {
+        "id": "d56df917e6adcee6",
+        "source": "correio",
+        "url": "https://correiodeitapetininga.com.br/noticia/80946/lombadas-continuam-fora-do-padrao",
+        "title": "Lombadas continuam fora do padrão",
+        "summary": "No Correio há 20 anos",
+        "image": "https://correiodeitapetininga.com.br/api/share-image/report/80946?v=Banner_b9a884f2-8b19-4ec5-aea8-42e99b9289a6_20261210174921.jpg",
+        "published_at": "2026-12-10T14:48:14-03:00",
+        "collected_at": "2026-12-10T17:51:18-03:00",
+        "cluster": "d56df917e6adcee6",
+        "hidden": false
+    },
+    {
+        "id": "2e4724c5e2b507bd",
+        "source": "correio",
+        "url": "https://correiodeitapetininga.com.br/noticia/80945/itapetininga-abre-inscricoes-para-festival-de-xadrez-com-categorias-para-diversas-idades",
+        "title": "Itapetininga abre inscrições para Festival de Xadrez com categorias para diversas idades",
+        "summary": "Itapetininga recebe no próximo sábado, dia 12, o Festival de Xadrez 2026, e as inscrições para a competição já estão abertas. O evento é gratuito e será realiza...",
+        "image": "https://correiodeitapetininga.com.br/api/share-image/report/80945?v=Banner_2edb73d3-dd55-471a-a4e9-98675b820268_20261210164235.jpg",
+        "published_at": "2026-12-10T13:34:52-03:00",
+        "collected_at": "2026-12-10T17:51:18-03:00",
+        "cluster": "2e4724c5e2b507bd",
+        "hidden": false
+    },
+    {
+        "id": "c73f710f509fd52d",
+        "source": "g1",
+        "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/10/tempestade-causa-transbordamento-de-ribeirao-e-deixa-seis-familias-desalojadas-em-itapetininga.ghtml",
+        "title": "Tempestade causa transbordamento de ribeirão e deixa seis famílias desalojadas em Itapetininga",
+        "summary": "Segundo a SP Águas, foram registrados 48 milímetros de chuva na cidade nas últimas 24 horas. O Ribeirão Ponte Alta transbordou e alagou pontos da Rua Pilar do Sul, fazendo com que 13 pessoas fossem obrigadas a deixar as casas onde vivem…",
+        "image": "https://s2-g1.glbimg.com/XjRaTMD-9bYEJ9AP-sp6DEUrmuo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/y/S/t21nqtRDmSIARGII1Teg/bdc-rede-101226-frame-41516.jpeg",
+        "published_at": "2026-12-10T13:16:25-03:00",
+        "collected_at": "2026-12-10T17:51:18-03:00",
+        "cluster": "c73f710f509fd52d",
+        "hidden": false
+    },
+    {
+        "id": "7cd1f8e8a5a116ea",
+        "source": "tvsmais",
+        "url": "https://www.tvsmais.com.br/alerta-laranja-para-chuvas-fortes-segue-ate-esta-quinta-feira-em-sorocaba-jundiai-e-itapeva/",
+        "title": "Alerta laranja para chuvas fortes segue até esta quinta-feira em Sorocaba, Jundiaí e Itapeva",
+        "summary": "Defesa Civil prevê novas pancadas fortes após uma semana de chuva. Em Itapetininga, cinco imóveis foram alagados e seis pessoas precisaram deixar as casas",
+        "image": "https://www.tvsmais.com.br/wp-content/uploads/2026/12/TVS-SBT-NOTICIAS-2026-12-10T121512.279.jpg",
+        "published_at": "2026-12-10T12:53:09-03:00",
+        "collected_at": "2026-12-10T17:51:18-03:00",
+        "cluster": "7cd1f8e8a5a116ea",
+        "hidden": false
+    },
+    {
         "id": "970405c7cde0157c",
         "source": "panoramico",
         "url": "https://jornalpanoramico.com.br/chuva-provoca-alagamentos-em-rodovia-e-cinco-imoveis-em-itapetininga/",
@@ -9,6 +153,18 @@
         "published_at": "2026-12-10T11:28:48-03:00",
         "collected_at": "2026-12-10T11:32:37-03:00",
         "cluster": "970405c7cde0157c",
+        "hidden": false
+    },
+    {
+        "id": "601c944dced1c427",
+        "source": "panoramico",
+        "url": "https://jornalpanoramico.com.br/noticias/chuva-provoca-alagamentos-em-rodovia-e-cinco-imoveis-em-itapetininga/",
+        "title": "Chuva provoca alagamentos em rodovia e cinco imóveis em Itapetininga",
+        "summary": "Seis pessoas precisaram deixar suas casas e foram encaminhadas para residências de familiares; não houve registro de feridos. A chuva registrada na quarta-feira, 09 de dezembro, provocou alagamentos na Rodovia Antônio Romano Schincariol…",
+        "image": "https://jornalpanoramico.com.br/wp-content/uploads/2026/12/Sem-nome-Site-3.png",
+        "published_at": "2026-12-10T11:28:48-03:00",
+        "collected_at": "2026-12-10T17:51:18-03:00",
+        "cluster": "601c944dced1c427",
         "hidden": false
     },
     {
@@ -96,6 +252,18 @@
         "hidden": false
     },
     {
+        "id": "41f7b6a7ad4dc2ee",
+        "source": "panoramico",
+        "url": "https://jornalpanoramico.com.br/noticias/tenista-retoma-competicoes-apos-problemas-de-saude-e-conquista-vice-campeonato-em-torneio-em-itapetininga/",
+        "title": "Tenista retoma competições após problemas de saúde e conquista vice-campeonato em torneio em Itapetininga",
+        "summary": "A tenista Mariana Victoria Calbo voltou a disputar competições em outubro, após uma pausa por problemas de saúde, e conquistou o vice-campeonato de duplas femininas no Torneio Maestro, no Clube Venâncio Ayres. A atleta formou dupla com…",
+        "image": "https://jornalpanoramico.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-14.36.44_1-768x1024-1.jpeg",
+        "published_at": "2026-12-09T18:12:57-03:00",
+        "collected_at": "2026-12-10T17:51:18-03:00",
+        "cluster": "41f7b6a7ad4dc2ee",
+        "hidden": false
+    },
+    {
         "id": "f05bfd5443b79aae",
         "source": "panoramico",
         "url": "https://jornalpanoramico.com.br/passageiro-de-carro-por-aplicativo-e-preso-com-32-kg-de-maconha-em-itapetininga/",
@@ -108,6 +276,18 @@
         "hidden": false
     },
     {
+        "id": "eaae13a4b3b7cf7d",
+        "source": "panoramico",
+        "url": "https://jornalpanoramico.com.br/noticias/passageiro-de-carro-por-aplicativo-e-preso-com-32-kg-de-maconha-em-itapetininga/",
+        "title": "Passageiro de carro por aplicativo é preso com 32 kg de maconha em Itapetininga",
+        "summary": "Droga estava dividida em 30 tijolos e escondida em duas bagagens no porta-malas do veículo, segundo a Polícia Militar Rodoviária. Um homem de 42 anos foi preso em flagrante por tráfico de drogas após ser encontrado com 32,2 quilos de…",
+        "image": "https://jornalpanoramico.com.br/wp-content/uploads/2026/12/Sem-nome-Site-1.png",
+        "published_at": "2026-12-09T17:52:20-03:00",
+        "collected_at": "2026-12-10T17:51:18-03:00",
+        "cluster": "0bac5da8de19ac62",
+        "hidden": false
+    },
+    {
         "id": "b3c55281e1c0f969",
         "source": "panoramico",
         "url": "https://jornalpanoramico.com.br/feira-da-lua-tera-edicao-especial-de-natal-com-apresentacoes-artisticas-em-itapetininga/",
@@ -116,6 +296,18 @@
         "image": "https://jornalpanoramico.com.br/wp-content/uploads/2026/12/original_WhatsApp-Image-2026-12-09-at-14.00.05.jpeg",
         "published_at": "2026-12-09T17:39:52-03:00",
         "collected_at": "2026-12-09T21:55:18-03:00",
+        "cluster": "e1fea0b84258af6a",
+        "hidden": false
+    },
+    {
+        "id": "ac37f5db620995c1",
+        "source": "panoramico",
+        "url": "https://jornalpanoramico.com.br/noticias/feira-da-lua-tera-edicao-especial-de-natal-com-apresentacoes-artisticas-em-itapetininga/",
+        "title": "Feira da Lua terá edição especial de Natal com apresentações artísticas em Itapetininga",
+        "summary": "A Feira da Lua de Itapetininga terá uma edição especial de Natal na Praça Duque de Caxias, conhecida como Praça da Matriz, entre quarta-feira, 09 de dezembro, e quarta-feira, 23 de dezembro. A programação contará com cerca de 25…",
+        "image": "https://jornalpanoramico.com.br/wp-content/uploads/2026/12/original_WhatsApp-Image-2026-12-09-at-14.00.05.jpeg",
+        "published_at": "2026-12-09T17:39:52-03:00",
+        "collected_at": "2026-12-10T17:51:18-03:00",
         "cluster": "e1fea0b84258af6a",
         "hidden": false
     },
@@ -189,6 +381,18 @@
         "published_at": "2026-12-09T11:44:06-03:00",
         "collected_at": "2026-12-09T15:56:13-03:00",
         "cluster": "3d5e60cea55af9e5",
+        "hidden": false
+    },
+    {
+        "id": "f9e72a6fc4b7f395",
+        "source": "panoramico",
+        "url": "https://jornalpanoramico.com.br/noticias/idoso-e-mantido-refem-por-quatro-dias-e-resgatado-em-agencia-bancaria-de-itapetininga/",
+        "title": "Idoso é mantido refém por quatro dias e resgatado em agência bancária de Itapetininga",
+        "summary": "Um homem de 65 anos, morador de Itapeva (SP), foi resgatado pela Polícia Militar após passar quatro dias mantido refém por um grupo de suspeitos. A vítima foi localizada na terça-feira, 08 de dezembro, em uma agência bancária de…",
+        "image": "https://jornalpanoramico.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-11.57.12-620x1024.jpeg",
+        "published_at": "2026-12-09T11:44:06-03:00",
+        "collected_at": "2026-12-10T17:51:18-03:00",
+        "cluster": "f9e72a6fc4b7f395",
         "hidden": false
     },
     {
@@ -332,6 +536,18 @@
         "image": "https://assets.mktnaweb.com/accounts/2021/11/12/171464/pictures/7289/original_PAT%209-12.png?1796756238",
         "published_at": "2026-12-08T17:37:32-03:00",
         "collected_at": "2026-12-08T18:57:06-03:00",
+        "cluster": "c235cf623c41ac8d",
+        "hidden": false
+    },
+    {
+        "id": "d69b7d5a80877918",
+        "source": "panoramico",
+        "url": "https://jornalpanoramico.com.br/noticias/pat-de-itapetininga-oferece-444-vagas-de-emprego-nesta-quarta-feira/",
+        "title": "PAT de Itapetininga oferece 444 vagas de emprego nesta quarta-feira",
+        "summary": "O Posto de Atendimento ao Trabalhador (PAT) de Itapetininga oferece 444 vagas de emprego nesta quarta-feira, 09 de dezembro. As oportunidades são destinadas a candidatos com e sem experiência, jovens aprendizes, estagiários, pessoas com…",
+        "image": "https://assets.mktnaweb.com/accounts/2021/11/12/171464/pictures/7289/original_PAT%209-12.png?1796756238",
+        "published_at": "2026-12-08T17:37:32-03:00",
+        "collected_at": "2026-12-10T17:51:18-03:00",
         "cluster": "c235cf623c41ac8d",
         "hidden": false
     },
@@ -480,6 +696,18 @@
         "hidden": false
     },
     {
+        "id": "28604101c55023b7",
+        "source": "panoramico",
+        "url": "https://jornalpanoramico.com.br/noticias/natal-encantado-tem-programacao-de-musica-danca-e-teatro-nesta-semana-em-itapetininga/",
+        "title": "Natal Encantado tem programação de música, dança e teatro nesta semana em Itapetininga",
+        "summary": "O Natal Encantado 2026 terá apresentações de música, dança e teatro entre terça-feira, 08 de dezembro, e domingo, 13 de dezembro, na Praça Peixoto Gomide, em Itapetininga (SP). A programação é gratuita e conta com a participação de…",
+        "image": "https://jornalpanoramico.com.br/wp-content/uploads/2026/12/original_Natal-Encantado-em-Itapetininga-traz-musica-teatro-e-danca-na-Praca-Peixoto-Gomide-nesta-semana.jpeg",
+        "published_at": "2026-12-07T18:51:27-03:00",
+        "collected_at": "2026-12-10T17:51:18-03:00",
+        "cluster": "d1a09e68fba1c9a9",
+        "hidden": false
+    },
+    {
         "id": "c9320d5fe06c9421",
         "source": "panoramico",
         "url": "https://jornalpanoramico.com.br/rodovias-da-regiao-de-itapetininga-terao-obras-ate-domingo-veja-os-trechos/",
@@ -489,6 +717,18 @@
         "published_at": "2026-12-07T18:41:45-03:00",
         "collected_at": "2026-12-07T20:50:04-03:00",
         "cluster": "c9320d5fe06c9421",
+        "hidden": false
+    },
+    {
+        "id": "920295b24e04750f",
+        "source": "panoramico",
+        "url": "https://jornalpanoramico.com.br/noticias/rodovias-da-regiao-de-itapetininga-terao-obras-ate-domingo-veja-os-trechos/",
+        "title": "Rodovias da região de Itapetininga terão obras até domingo; veja os trechos",
+        "summary": "Motoristas que circulam pelas rodovias da região de Itapetininga devem ficar atentos às obras programadas até domingo, 13 de dezembro. Os serviços incluem recuperação do pavimento, drenagem, sinalização e intervenções em pontes e viadutos…",
+        "image": "https://jornalpanoramico.com.br/wp-content/uploads/2026/12/original_Obrasdgs-1024x683.jpg",
+        "published_at": "2026-12-07T18:41:45-03:00",
+        "collected_at": "2026-12-10T17:51:18-03:00",
+        "cluster": "920295b24e04750f",
         "hidden": false
     },
     {
