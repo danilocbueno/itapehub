@@ -1,257 +1,16 @@
 {
-    "fetched_at": "2026-12-09T21:55:18-03:00",
+    "fetched_at": "2026-12-10T11:32:37-03:00",
     "name": "Grupo Cine Itapetininga",
     "url": "https://www.grupocine.com.br/itapetininga/programacao",
     "days": [
         {
-            "date": "2026-12-09",
-            "films": [
-                {
-                    "title": "Verão da Lata",
-                    "url": "https://www.grupocine.com.br/filme/17270/verao-da-lata",
-                    "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/17270_medio.jpg",
-                    "tag": "Estreia",
-                    "rating": "18",
-                    "genre": "Policial",
-                    "minutes": 85,
-                    "sessions": [
-                        {
-                            "info": "Sala 2 · Nacional · 2D",
-                            "times": []
-                        },
-                        {
-                            "info": "Sala 3 · Nacional · 2D",
-                            "times": []
-                        },
-                        {
-                            "info": "Sala 1 · Nacional · 2D",
-                            "times": []
-                        }
-                    ]
-                },
-                {
-                    "title": "O Nascimento de Cristo: ZERO D.C.",
-                    "url": "https://www.grupocine.com.br/filme/17239/o-nascimento-de-cristo-zero-d-c",
-                    "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/17239_medio.jpg",
-                    "tag": "Estreia",
-                    "rating": "12",
-                    "genre": "Suspense, Drama",
-                    "minutes": 105,
-                    "sessions": [
-                        {
-                            "info": "Sala 5 · Dublado · 2D · PREMIUM",
-                            "times": []
-                        }
-                    ]
-                },
-                {
-                    "title": "Noite Ainda Mais Infeliz",
-                    "url": "https://www.grupocine.com.br/filme/16903/noite-ainda-mais-infeliz",
-                    "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16903_medio.jpg",
-                    "tag": "Estreia",
-                    "rating": "16",
-                    "genre": "Comédia, Ação",
-                    "minutes": 101,
-                    "sessions": [
-                        {
-                            "info": "Sala 5 · Dublado · 2D · PREMIUM",
-                            "times": []
-                        }
-                    ]
-                },
-                {
-                    "title": "Homem-Aranha: Um (Novo) Novo Dia (Versão Estendida)",
-                    "url": "https://www.grupocine.com.br/filme/16312/homem-aranha-um-novo-novo-dia-versao-estendida",
-                    "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16312_medio.jpg",
-                    "tag": "Estreia",
-                    "rating": "12",
-                    "genre": "Ficção-científica, Aventura, Ação",
-                    "minutes": 145,
-                    "sessions": [
-                        {
-                            "info": "Sala 4 · Dublado · 2D",
-                            "times": []
-                        }
-                    ]
-                },
-                {
-                    "title": "Enfeitiçadas: Bem-vindos a Hexe",
-                    "url": "https://www.grupocine.com.br/filme/16921/enfeiticadas-bem-vindos-a-hexe",
-                    "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16921_medio.jpg",
-                    "tag": "",
-                    "rating": "10",
-                    "genre": "Animação",
-                    "minutes": 103,
-                    "sessions": [
-                        {
-                            "info": "Sala 1 · Dublado · 2D",
-                            "times": []
-                        }
-                    ]
-                },
-                {
-                    "title": "Entrando Numa Grande Fria",
-                    "url": "https://www.grupocine.com.br/filme/16872/entrando-numa-grande-fria",
-                    "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16872_medio.jpg",
-                    "tag": "",
-                    "rating": "12",
-                    "genre": "Comédia",
-                    "minutes": 105,
-                    "sessions": [
-                        {
-                            "info": "Sala 3 · Dublado · 2D",
-                            "times": []
-                        }
-                    ]
-                },
-                {
-                    "title": "Jogos Vorazes - Amanhecer na Colheita",
-                    "url": "https://www.grupocine.com.br/filme/16097/jogos-vorazes-amanhecer-na-colheita",
-                    "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16097_medio.jpg",
-                    "tag": "",
-                    "rating": "16",
-                    "genre": "Aventura",
-                    "minutes": 158,
-                    "sessions": [
-                        {
-                            "info": "Sala 2 · Dublado · 2D",
-                            "times": []
-                        }
-                    ]
-                },
-                {
-                    "title": "Os Farofeiros 3",
-                    "url": "https://www.grupocine.com.br/filme/16672/os-farofeiros-3",
-                    "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16672_medio.jpg",
-                    "tag": "",
-                    "rating": "12",
-                    "genre": "Comédia",
-                    "minutes": 103,
-                    "sessions": [
-                        {
-                            "info": "Sala 4 · Nacional · 2D",
-                            "times": []
-                        }
-                    ]
-                },
-                {
-                    "title": "Eu Sou o Rocky",
-                    "url": "https://www.grupocine.com.br/filme/17326/eu-sou-o-rocky",
-                    "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/17326_medio.jpg",
-                    "tag": "",
-                    "rating": "12",
-                    "genre": "Biografia",
-                    "minutes": 128,
-                    "sessions": [
-                        {
-                            "info": "Sala 3 · Dublado · 2D",
-                            "times": []
-                        }
-                    ]
-                }
-            ]
-        },
-        {
             "date": "2026-12-10",
             "films": [
-                {
-                    "title": "Verão da Lata",
-                    "url": "https://www.grupocine.com.br/filme/17270/verao-da-lata",
-                    "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/17270_medio.jpg",
-                    "tag": "Estreia",
-                    "rating": "18",
-                    "genre": "Policial",
-                    "minutes": 85,
-                    "sessions": [
-                        {
-                            "info": "Sala 5 · Nacional · 2D · PREMIUM",
-                            "times": [
-                                {
-                                    "time": "15:00",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS92ZXJhby1kYS1sYXRhLW5hYy9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTEwLTEyLzExZjFmMzQxNTQ5YWFiNzY4MGU2OWFlOWJiYmM1YTEy"
-                                }
-                            ]
-                        },
-                        {
-                            "info": "Sala 1 · Nacional · 2D",
-                            "times": [
-                                {
-                                    "time": "21:40",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS92ZXJhby1kYS1sYXRhLW5hYy9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTEwLTEyLzExZjFmMzQxNTQ5YWFjNzY4MGU2OWFlOWJiYmM1YTEy"
-                                }
-                            ]
-                        }
-                    ]
-                },
-                {
-                    "title": "Homem-Aranha: Um (Novo) Novo Dia (Versão Estendida)",
-                    "url": "https://www.grupocine.com.br/filme/16312/homem-aranha-um-novo-novo-dia-versao-estendida",
-                    "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16312_medio.jpg",
-                    "tag": "Estreia",
-                    "rating": "12",
-                    "genre": "Ficção-científica, Aventura, Ação",
-                    "minutes": 145,
-                    "sessions": [
-                        {
-                            "info": "Sala 4 · Dublado · 2D",
-                            "times": [
-                                {
-                                    "time": "15:30",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9ob21lbS1hcmFuaGEtdW0tbm92by1ub3ZvLWRpYS12ZXJzYW8tZXN0ZW5kaWRhLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTEwLTEyLzExZjFmMzQxNTQ5YWFiODQ4MGU2OWFlOWJiYmM1YTEy"
-                                },
-                                {
-                                    "time": "20:45",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9ob21lbS1hcmFuaGEtdW0tbm92by1ub3ZvLWRpYS12ZXJzYW8tZXN0ZW5kaWRhLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTEwLTEyLzExZjFmMzQxNTQ5YWFjNWE4MGU2OWFlOWJiYmM1YTEy"
-                                }
-                            ]
-                        }
-                    ]
-                },
-                {
-                    "title": "O Nascimento de Cristo: ZERO D.C.",
-                    "url": "https://www.grupocine.com.br/filme/17239/o-nascimento-de-cristo-zero-d-c",
-                    "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/17239_medio.jpg",
-                    "tag": "Estreia",
-                    "rating": "12",
-                    "genre": "Suspense, Drama",
-                    "minutes": 105,
-                    "sessions": [
-                        {
-                            "info": "Sala 5 · Dublado · 2D · PREMIUM",
-                            "times": [
-                                {
-                                    "time": "19:10",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9vLW5hc2NpbWVudG8tZGUtY3Jpc3RvLXplcm8tZC1jLS1kdWIvZ3J1cG8tY2luZS1pdGFwZXRpbmluZ2EvMjAyNi0xMC0xMi8xMWYxZjM0MTU0OWFhYzBhODBlNjlhZTliYmJjNWExMg"
-                                }
-                            ]
-                        }
-                    ]
-                },
-                {
-                    "title": "Noite Ainda Mais Infeliz",
-                    "url": "https://www.grupocine.com.br/filme/16903/noite-ainda-mais-infeliz",
-                    "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16903_medio.jpg",
-                    "tag": "Estreia",
-                    "rating": "16",
-                    "genre": "Comédia, Ação",
-                    "minutes": 101,
-                    "sessions": [
-                        {
-                            "info": "Sala 5 · Dublado · 2D · PREMIUM",
-                            "times": [
-                                {
-                                    "time": "21:30",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9ub2l0ZS1haW5kYS1tYWlzLWluZmVsaXotZHViL2dydXBvLWNpbmUtaXRhcGV0aW5pbmdhLzIwMjYtMTAtMTIvMTFmMWYzNDE1NDlhYWM2ODgwZTY5YWU5YmJiYzVhMTI"
-                                }
-                            ]
-                        }
-                    ]
-                },
                 {
                     "title": "Shrek (25º Aniversário)",
                     "url": "https://www.grupocine.com.br/filme/247/shrek-25o-aniversario",
                     "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/247_medio.jpg",
-                    "tag": "Pré-Venda",
+                    "tag": "Estreia",
                     "rating": "L",
                     "genre": "Fantasia, Ação",
                     "minutes": 89,
@@ -275,6 +34,30 @@
                                 {
                                     "time": "18:40",
                                     "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9zaHJlay0yNS1hbml2ZXJzYXJpby1kdWIvZ3J1cG8tY2luZS1pdGFwZXRpbmluZ2EvMjAyNi0xMC0xMi8xMWYxZjM0MTU0OWFhYmZjODBlNjlhZTliYmJjNWExMg"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "title": "A Paixão de Cristo (Relançamento)",
+                    "url": "https://www.grupocine.com.br/filme/17626/a-paixao-de-cristo-relancamento",
+                    "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/17626_medio.jpg",
+                    "tag": "Estreia",
+                    "rating": "14",
+                    "genre": "Drama",
+                    "minutes": 127,
+                    "sessions": [
+                        {
+                            "info": "Sala 3 · Dublado · 2D",
+                            "times": [
+                                {
+                                    "time": "17:45",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9hLXBhaXhhby1kZS1jcmlzdG8tcmVsYW5jYW1lbnRvLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTEwLTEyLzExZjFmMzQxNTQ5YWFiZWU4MGU2OWFlOWJiYmM1YTEy"
+                                },
+                                {
+                                    "time": "20:30",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9hLXBhaXhhby1kZS1jcmlzdG8tcmVsYW5jYW1lbnRvLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTEwLTEyLzExZjFmMzQxNTQ5YWFjMzI4MGU2OWFlOWJiYmM1YTEy"
                                 }
                             ]
                         }
@@ -342,24 +125,53 @@
                     ]
                 },
                 {
-                    "title": "A Paixão de Cristo (Relançamento)",
-                    "url": "https://www.grupocine.com.br/filme/17626/a-paixao-de-cristo-relancamento",
-                    "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/17626_medio.jpg",
-                    "tag": "Pré-Venda",
-                    "rating": "14",
-                    "genre": "Drama",
-                    "minutes": 127,
+                    "title": "Verão da Lata",
+                    "url": "https://www.grupocine.com.br/filme/17270/verao-da-lata",
+                    "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/17270_medio.jpg",
+                    "tag": "",
+                    "rating": "18",
+                    "genre": "Policial",
+                    "minutes": 85,
                     "sessions": [
                         {
-                            "info": "Sala 3 · Dublado · 2D",
+                            "info": "Sala 5 · Nacional · 2D · PREMIUM",
                             "times": [
                                 {
-                                    "time": "17:45",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9hLXBhaXhhby1kZS1jcmlzdG8tcmVsYW5jYW1lbnRvLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTEwLTEyLzExZjFmMzQxNTQ5YWFiZWU4MGU2OWFlOWJiYmM1YTEy"
+                                    "time": "15:00",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS92ZXJhby1kYS1sYXRhLW5hYy9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTEwLTEyLzExZjFmMzQxNTQ5YWFiNzY4MGU2OWFlOWJiYmM1YTEy"
+                                }
+                            ]
+                        },
+                        {
+                            "info": "Sala 1 · Nacional · 2D",
+                            "times": [
+                                {
+                                    "time": "21:40",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS92ZXJhby1kYS1sYXRhLW5hYy9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTEwLTEyLzExZjFmMzQxNTQ5YWFjNzY4MGU2OWFlOWJiYmM1YTEy"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "title": "Homem-Aranha: Um (Novo) Novo Dia (Versão Estendida)",
+                    "url": "https://www.grupocine.com.br/filme/16312/homem-aranha-um-novo-novo-dia-versao-estendida",
+                    "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16312_medio.jpg",
+                    "tag": "",
+                    "rating": "12",
+                    "genre": "Ficção-científica, Aventura, Ação",
+                    "minutes": 145,
+                    "sessions": [
+                        {
+                            "info": "Sala 4 · Dublado · 2D",
+                            "times": [
+                                {
+                                    "time": "15:30",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9ob21lbS1hcmFuaGEtdW0tbm92by1ub3ZvLWRpYS12ZXJzYW8tZXN0ZW5kaWRhLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTEwLTEyLzExZjFmMzQxNTQ5YWFiODQ4MGU2OWFlOWJiYmM1YTEy"
                                 },
                                 {
-                                    "time": "20:30",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9hLXBhaXhhby1kZS1jcmlzdG8tcmVsYW5jYW1lbnRvLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTEwLTEyLzExZjFmMzQxNTQ5YWFjMzI4MGU2OWFlOWJiYmM1YTEy"
+                                    "time": "20:45",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9ob21lbS1hcmFuaGEtdW0tbm92by1ub3ZvLWRpYS12ZXJzYW8tZXN0ZW5kaWRhLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTEwLTEyLzExZjFmMzQxNTQ5YWFjNWE4MGU2OWFlOWJiYmM1YTEy"
                                 }
                             ]
                         }
@@ -384,70 +196,12 @@
                             ]
                         }
                     ]
-                }
-            ]
-        },
-        {
-            "date": "2026-12-11",
-            "films": [
-                {
-                    "title": "Verão da Lata",
-                    "url": "https://www.grupocine.com.br/filme/17270/verao-da-lata",
-                    "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/17270_medio.jpg",
-                    "tag": "Estreia",
-                    "rating": "18",
-                    "genre": "Policial",
-                    "minutes": 85,
-                    "sessions": [
-                        {
-                            "info": "Sala 5 · Nacional · 2D · PREMIUM",
-                            "times": [
-                                {
-                                    "time": "15:00",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS92ZXJhby1kYS1sYXRhLW5hYy9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTExLTEyLzExZjFmMzQxNTQ5YWFjYzg4MGU2OWFlOWJiYmM1YTEy"
-                                }
-                            ]
-                        },
-                        {
-                            "info": "Sala 1 · Nacional · 2D",
-                            "times": [
-                                {
-                                    "time": "21:40",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS92ZXJhby1kYS1sYXRhLW5hYy9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTExLTEyLzExZjFmMzQxNTQ5YWFkYTI4MGU2OWFlOWJiYmM1YTEy"
-                                }
-                            ]
-                        }
-                    ]
-                },
-                {
-                    "title": "Homem-Aranha: Um (Novo) Novo Dia (Versão Estendida)",
-                    "url": "https://www.grupocine.com.br/filme/16312/homem-aranha-um-novo-novo-dia-versao-estendida",
-                    "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16312_medio.jpg",
-                    "tag": "Estreia",
-                    "rating": "12",
-                    "genre": "Ficção-científica, Aventura, Ação",
-                    "minutes": 145,
-                    "sessions": [
-                        {
-                            "info": "Sala 4 · Dublado · 2D",
-                            "times": [
-                                {
-                                    "time": "15:30",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9ob21lbS1hcmFuaGEtdW0tbm92by1ub3ZvLWRpYS12ZXJzYW8tZXN0ZW5kaWRhLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTExLTEyLzExZjFmMzQxNTQ5YWFjZDQ4MGU2OWFlOWJiYmM1YTEy"
-                                },
-                                {
-                                    "time": "20:45",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9ob21lbS1hcmFuaGEtdW0tbm92by1ub3ZvLWRpYS12ZXJzYW8tZXN0ZW5kaWRhLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTExLTEyLzExZjFmMzQxNTQ5YWFkOGE4MGU2OWFlOWJiYmM1YTEy"
-                                }
-                            ]
-                        }
-                    ]
                 },
                 {
                     "title": "O Nascimento de Cristo: ZERO D.C.",
                     "url": "https://www.grupocine.com.br/filme/17239/o-nascimento-de-cristo-zero-d-c",
                     "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/17239_medio.jpg",
-                    "tag": "Estreia",
+                    "tag": "",
                     "rating": "12",
                     "genre": "Suspense, Drama",
                     "minutes": 105,
@@ -457,7 +211,7 @@
                             "times": [
                                 {
                                     "time": "19:10",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9vLW5hc2NpbWVudG8tZGUtY3Jpc3RvLXplcm8tZC1jLS1kdWIvZ3J1cG8tY2luZS1pdGFwZXRpbmluZ2EvMjAyNi0xMS0xMi8xMWYxZjM0MTU0OWFhZDQ2ODBlNjlhZTliYmJjNWExMg"
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9vLW5hc2NpbWVudG8tZGUtY3Jpc3RvLXplcm8tZC1jLS1kdWIvZ3J1cG8tY2luZS1pdGFwZXRpbmluZ2EvMjAyNi0xMC0xMi8xMWYxZjM0MTU0OWFhYzBhODBlNjlhZTliYmJjNWExMg"
                                 }
                             ]
                         }
@@ -467,7 +221,7 @@
                     "title": "Noite Ainda Mais Infeliz",
                     "url": "https://www.grupocine.com.br/filme/16903/noite-ainda-mais-infeliz",
                     "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16903_medio.jpg",
-                    "tag": "Estreia",
+                    "tag": "",
                     "rating": "16",
                     "genre": "Comédia, Ação",
                     "minutes": 101,
@@ -477,17 +231,22 @@
                             "times": [
                                 {
                                     "time": "21:30",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9ub2l0ZS1haW5kYS1tYWlzLWluZmVsaXotZHViL2dydXBvLWNpbmUtaXRhcGV0aW5pbmdhLzIwMjYtMTEtMTIvMTFmMWYzNDE1NDlhYWQ5NjgwZTY5YWU5YmJiYzVhMTI"
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9ub2l0ZS1haW5kYS1tYWlzLWluZmVsaXotZHViL2dydXBvLWNpbmUtaXRhcGV0aW5pbmdhLzIwMjYtMTAtMTIvMTFmMWYzNDE1NDlhYWM2ODgwZTY5YWU5YmJiYzVhMTI"
                                 }
                             ]
                         }
                     ]
-                },
+                }
+            ]
+        },
+        {
+            "date": "2026-12-11",
+            "films": [
                 {
                     "title": "Shrek (25º Aniversário)",
                     "url": "https://www.grupocine.com.br/filme/247/shrek-25o-aniversario",
                     "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/247_medio.jpg",
-                    "tag": "Pré-Venda",
+                    "tag": "Estreia",
                     "rating": "L",
                     "genre": "Fantasia, Ação",
                     "minutes": 89,
@@ -511,6 +270,35 @@
                                 {
                                     "time": "18:40",
                                     "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9zaHJlay0yNS1hbml2ZXJzYXJpby1kdWIvZ3J1cG8tY2luZS1pdGFwZXRpbmluZ2EvMjAyNi0xMS0xMi8xMWYxZjM0MTU0OWFhZDNhODBlNjlhZTliYmJjNWExMg"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "title": "A Paixão de Cristo (Relançamento)",
+                    "url": "https://www.grupocine.com.br/filme/17626/a-paixao-de-cristo-relancamento",
+                    "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/17626_medio.jpg",
+                    "tag": "Estreia",
+                    "rating": "14",
+                    "genre": "Drama",
+                    "minutes": 127,
+                    "sessions": [
+                        {
+                            "info": "Sala 3 · Dublado · 2D",
+                            "times": [
+                                {
+                                    "time": "17:45",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9hLXBhaXhhby1kZS1jcmlzdG8tcmVsYW5jYW1lbnRvLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTExLTEyLzExZjFmMzQxNTQ5YWFkMmU4MGU2OWFlOWJiYmM1YTEy"
+                                }
+                            ]
+                        },
+                        {
+                            "info": "Sala 3 · Legendado · 2D",
+                            "times": [
+                                {
+                                    "time": "20:30",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9hLXBhaXhhby1kZS1jcmlzdG8tcmVsYW5jYW1lbnRvLWxlZy9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTExLTEyLzExZjFmMzQxNTQ5YWFkNjg4MGU2OWFlOWJiYmM1YTEy"
                                 }
                             ]
                         }
@@ -578,29 +366,53 @@
                     ]
                 },
                 {
-                    "title": "A Paixão de Cristo (Relançamento)",
-                    "url": "https://www.grupocine.com.br/filme/17626/a-paixao-de-cristo-relancamento",
-                    "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/17626_medio.jpg",
-                    "tag": "Pré-Venda",
-                    "rating": "14",
-                    "genre": "Drama",
-                    "minutes": 127,
+                    "title": "Verão da Lata",
+                    "url": "https://www.grupocine.com.br/filme/17270/verao-da-lata",
+                    "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/17270_medio.jpg",
+                    "tag": "",
+                    "rating": "18",
+                    "genre": "Policial",
+                    "minutes": 85,
                     "sessions": [
                         {
-                            "info": "Sala 3 · Dublado · 2D",
+                            "info": "Sala 5 · Nacional · 2D · PREMIUM",
                             "times": [
                                 {
-                                    "time": "17:45",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9hLXBhaXhhby1kZS1jcmlzdG8tcmVsYW5jYW1lbnRvLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTExLTEyLzExZjFmMzQxNTQ5YWFkMmU4MGU2OWFlOWJiYmM1YTEy"
+                                    "time": "15:00",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS92ZXJhby1kYS1sYXRhLW5hYy9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTExLTEyLzExZjFmMzQxNTQ5YWFjYzg4MGU2OWFlOWJiYmM1YTEy"
                                 }
                             ]
                         },
                         {
-                            "info": "Sala 3 · Legendado · 2D",
+                            "info": "Sala 1 · Nacional · 2D",
                             "times": [
                                 {
-                                    "time": "20:30",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9hLXBhaXhhby1kZS1jcmlzdG8tcmVsYW5jYW1lbnRvLWxlZy9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTExLTEyLzExZjFmMzQxNTQ5YWFkNjg4MGU2OWFlOWJiYmM1YTEy"
+                                    "time": "21:40",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS92ZXJhby1kYS1sYXRhLW5hYy9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTExLTEyLzExZjFmMzQxNTQ5YWFkYTI4MGU2OWFlOWJiYmM1YTEy"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "title": "Homem-Aranha: Um (Novo) Novo Dia (Versão Estendida)",
+                    "url": "https://www.grupocine.com.br/filme/16312/homem-aranha-um-novo-novo-dia-versao-estendida",
+                    "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16312_medio.jpg",
+                    "tag": "",
+                    "rating": "12",
+                    "genre": "Ficção-científica, Aventura, Ação",
+                    "minutes": 145,
+                    "sessions": [
+                        {
+                            "info": "Sala 4 · Dublado · 2D",
+                            "times": [
+                                {
+                                    "time": "15:30",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9ob21lbS1hcmFuaGEtdW0tbm92by1ub3ZvLWRpYS12ZXJzYW8tZXN0ZW5kaWRhLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTExLTEyLzExZjFmMzQxNTQ5YWFjZDQ4MGU2OWFlOWJiYmM1YTEy"
+                                },
+                                {
+                                    "time": "20:45",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9ob21lbS1hcmFuaGEtdW0tbm92by1ub3ZvLWRpYS12ZXJzYW8tZXN0ZW5kaWRhLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTExLTEyLzExZjFmMzQxNTQ5YWFkOGE4MGU2OWFlOWJiYmM1YTEy"
                                 }
                             ]
                         }
@@ -625,41 +437,12 @@
                             ]
                         }
                     ]
-                }
-            ]
-        },
-        {
-            "date": "2026-12-12",
-            "films": [
-                {
-                    "title": "Homem-Aranha: Um (Novo) Novo Dia (Versão Estendida)",
-                    "url": "https://www.grupocine.com.br/filme/16312/homem-aranha-um-novo-novo-dia-versao-estendida",
-                    "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16312_medio.jpg",
-                    "tag": "Estreia",
-                    "rating": "12",
-                    "genre": "Ficção-científica, Aventura, Ação",
-                    "minutes": 145,
-                    "sessions": [
-                        {
-                            "info": "Sala 4 · Dublado · 2D",
-                            "times": [
-                                {
-                                    "time": "15:30",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9ob21lbS1hcmFuaGEtdW0tbm92by1ub3ZvLWRpYS12ZXJzYW8tZXN0ZW5kaWRhLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTEyLTEyLzExZjFmMzQxNTQ5YWFkZjA4MGU2OWFlOWJiYmM1YTEy"
-                                },
-                                {
-                                    "time": "20:45",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9ob21lbS1hcmFuaGEtdW0tbm92by1ub3ZvLWRpYS12ZXJzYW8tZXN0ZW5kaWRhLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTEyLTEyLzExZjFmMzQxNTQ5YWFlNzQ4MGU2OWFlOWJiYmM1YTEy"
-                                }
-                            ]
-                        }
-                    ]
                 },
                 {
                     "title": "O Nascimento de Cristo: ZERO D.C.",
                     "url": "https://www.grupocine.com.br/filme/17239/o-nascimento-de-cristo-zero-d-c",
                     "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/17239_medio.jpg",
-                    "tag": "Estreia",
+                    "tag": "",
                     "rating": "12",
                     "genre": "Suspense, Drama",
                     "minutes": 105,
@@ -669,27 +452,7 @@
                             "times": [
                                 {
                                     "time": "19:10",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9vLW5hc2NpbWVudG8tZGUtY3Jpc3RvLXplcm8tZC1jLS1kdWIvZ3J1cG8tY2luZS1pdGFwZXRpbmluZ2EvMjAyNi0xMi0xMi8xMWYxZjM0MTU0OWFhZTYwODBlNjlhZTliYmJjNWExMg"
-                                }
-                            ]
-                        }
-                    ]
-                },
-                {
-                    "title": "Verão da Lata",
-                    "url": "https://www.grupocine.com.br/filme/17270/verao-da-lata",
-                    "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/17270_medio.jpg",
-                    "tag": "Estreia",
-                    "rating": "18",
-                    "genre": "Policial",
-                    "minutes": 85,
-                    "sessions": [
-                        {
-                            "info": "Sala 1 · Nacional · 2D",
-                            "times": [
-                                {
-                                    "time": "21:20",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS92ZXJhby1kYS1sYXRhLW5hYy9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTEyLTEyLzExZjFmMzQxNTQ5YWFlOTA4MGU2OWFlOWJiYmM1YTEy"
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9vLW5hc2NpbWVudG8tZGUtY3Jpc3RvLXplcm8tZC1jLS1kdWIvZ3J1cG8tY2luZS1pdGFwZXRpbmluZ2EvMjAyNi0xMS0xMi8xMWYxZjM0MTU0OWFhZDQ2ODBlNjlhZTliYmJjNWExMg"
                                 }
                             ]
                         }
@@ -699,7 +462,7 @@
                     "title": "Noite Ainda Mais Infeliz",
                     "url": "https://www.grupocine.com.br/filme/16903/noite-ainda-mais-infeliz",
                     "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16903_medio.jpg",
-                    "tag": "Estreia",
+                    "tag": "",
                     "rating": "16",
                     "genre": "Comédia, Ação",
                     "minutes": 101,
@@ -709,17 +472,22 @@
                             "times": [
                                 {
                                     "time": "21:30",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9ub2l0ZS1haW5kYS1tYWlzLWluZmVsaXotZHViL2dydXBvLWNpbmUtaXRhcGV0aW5pbmdhLzIwMjYtMTItMTIvMTFmMWYzNDE1NDlhYWVhMjgwZTY5YWU5YmJiYzVhMTI"
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9ub2l0ZS1haW5kYS1tYWlzLWluZmVsaXotZHViL2dydXBvLWNpbmUtaXRhcGV0aW5pbmdhLzIwMjYtMTEtMTIvMTFmMWYzNDE1NDlhYWQ5NjgwZTY5YWU5YmJiYzVhMTI"
                                 }
                             ]
                         }
                     ]
-                },
+                }
+            ]
+        },
+        {
+            "date": "2026-12-12",
+            "films": [
                 {
                     "title": "Shrek (25º Aniversário)",
                     "url": "https://www.grupocine.com.br/filme/247/shrek-25o-aniversario",
                     "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/247_medio.jpg",
-                    "tag": "Pré-Venda",
+                    "tag": "Estreia",
                     "rating": "L",
                     "genre": "Fantasia, Ação",
                     "minutes": 89,
@@ -743,6 +511,30 @@
                                 {
                                     "time": "18:40",
                                     "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9zaHJlay0yNS1hbml2ZXJzYXJpby1kdWIvZ3J1cG8tY2luZS1pdGFwZXRpbmluZ2EvMjAyNi0xMi0xMi8xMWYxZjM0MTU0OWFhZTQ0ODBlNjlhZTliYmJjNWExMg"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "title": "A Paixão de Cristo (Relançamento)",
+                    "url": "https://www.grupocine.com.br/filme/17626/a-paixao-de-cristo-relancamento",
+                    "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/17626_medio.jpg",
+                    "tag": "Estreia",
+                    "rating": "14",
+                    "genre": "Drama",
+                    "minutes": 127,
+                    "sessions": [
+                        {
+                            "info": "Sala 3 · Dublado · 2D",
+                            "times": [
+                                {
+                                    "time": "17:45",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9hLXBhaXhhby1kZS1jcmlzdG8tcmVsYW5jYW1lbnRvLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTEyLTEyLzExZjFmMzQxNTQ5YWFlM2E4MGU2OWFlOWJiYmM1YTEy"
+                                },
+                                {
+                                    "time": "20:30",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9hLXBhaXhhby1kZS1jcmlzdG8tcmVsYW5jYW1lbnRvLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTEyLTEyLzExZjFmMzQxNTQ5YWFlNmE4MGU2OWFlOWJiYmM1YTEy"
                                 }
                             ]
                         }
@@ -810,24 +602,24 @@
                     ]
                 },
                 {
-                    "title": "A Paixão de Cristo (Relançamento)",
-                    "url": "https://www.grupocine.com.br/filme/17626/a-paixao-de-cristo-relancamento",
-                    "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/17626_medio.jpg",
-                    "tag": "Pré-Venda",
-                    "rating": "14",
-                    "genre": "Drama",
-                    "minutes": 127,
+                    "title": "Homem-Aranha: Um (Novo) Novo Dia (Versão Estendida)",
+                    "url": "https://www.grupocine.com.br/filme/16312/homem-aranha-um-novo-novo-dia-versao-estendida",
+                    "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16312_medio.jpg",
+                    "tag": "",
+                    "rating": "12",
+                    "genre": "Ficção-científica, Aventura, Ação",
+                    "minutes": 145,
                     "sessions": [
                         {
-                            "info": "Sala 3 · Dublado · 2D",
+                            "info": "Sala 4 · Dublado · 2D",
                             "times": [
                                 {
-                                    "time": "17:45",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9hLXBhaXhhby1kZS1jcmlzdG8tcmVsYW5jYW1lbnRvLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTEyLTEyLzExZjFmMzQxNTQ5YWFlM2E4MGU2OWFlOWJiYmM1YTEy"
+                                    "time": "15:30",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9ob21lbS1hcmFuaGEtdW0tbm92by1ub3ZvLWRpYS12ZXJzYW8tZXN0ZW5kaWRhLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTEyLTEyLzExZjFmMzQxNTQ5YWFkZjA4MGU2OWFlOWJiYmM1YTEy"
                                 },
                                 {
-                                    "time": "20:30",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9hLXBhaXhhby1kZS1jcmlzdG8tcmVsYW5jYW1lbnRvLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTEyLTEyLzExZjFmMzQxNTQ5YWFlNmE4MGU2OWFlOWJiYmM1YTEy"
+                                    "time": "20:45",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9ob21lbS1hcmFuaGEtdW0tbm92by1ub3ZvLWRpYS12ZXJzYW8tZXN0ZW5kaWRhLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTEyLTEyLzExZjFmMzQxNTQ5YWFlNzQ4MGU2OWFlOWJiYmM1YTEy"
                                 }
                             ]
                         }
@@ -872,41 +664,12 @@
                             ]
                         }
                     ]
-                }
-            ]
-        },
-        {
-            "date": "2026-12-13",
-            "films": [
-                {
-                    "title": "Homem-Aranha: Um (Novo) Novo Dia (Versão Estendida)",
-                    "url": "https://www.grupocine.com.br/filme/16312/homem-aranha-um-novo-novo-dia-versao-estendida",
-                    "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16312_medio.jpg",
-                    "tag": "Estreia",
-                    "rating": "12",
-                    "genre": "Ficção-científica, Aventura, Ação",
-                    "minutes": 145,
-                    "sessions": [
-                        {
-                            "info": "Sala 4 · Dublado · 2D",
-                            "times": [
-                                {
-                                    "time": "15:30",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9ob21lbS1hcmFuaGEtdW0tbm92by1ub3ZvLWRpYS12ZXJzYW8tZXN0ZW5kaWRhLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTEzLTEyLzExZjFmMzQxNTQ5YWFlZGE4MGU2OWFlOWJiYmM1YTEy"
-                                },
-                                {
-                                    "time": "20:45",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9ob21lbS1hcmFuaGEtdW0tbm92by1ub3ZvLWRpYS12ZXJzYW8tZXN0ZW5kaWRhLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTEzLTEyLzExZjFmMzQxNTQ5YWFmNWU4MGU2OWFlOWJiYmM1YTEy"
-                                }
-                            ]
-                        }
-                    ]
                 },
                 {
                     "title": "O Nascimento de Cristo: ZERO D.C.",
                     "url": "https://www.grupocine.com.br/filme/17239/o-nascimento-de-cristo-zero-d-c",
                     "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/17239_medio.jpg",
-                    "tag": "Estreia",
+                    "tag": "",
                     "rating": "12",
                     "genre": "Suspense, Drama",
                     "minutes": 105,
@@ -916,7 +679,27 @@
                             "times": [
                                 {
                                     "time": "19:10",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9vLW5hc2NpbWVudG8tZGUtY3Jpc3RvLXplcm8tZC1jLS1kdWIvZ3J1cG8tY2luZS1pdGFwZXRpbmluZ2EvMjAyNi0xMy0xMi8xMWYxZjM0MTU0OWFhZjRhODBlNjlhZTliYmJjNWExMg"
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9vLW5hc2NpbWVudG8tZGUtY3Jpc3RvLXplcm8tZC1jLS1kdWIvZ3J1cG8tY2luZS1pdGFwZXRpbmluZ2EvMjAyNi0xMi0xMi8xMWYxZjM0MTU0OWFhZTYwODBlNjlhZTliYmJjNWExMg"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "title": "Verão da Lata",
+                    "url": "https://www.grupocine.com.br/filme/17270/verao-da-lata",
+                    "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/17270_medio.jpg",
+                    "tag": "",
+                    "rating": "18",
+                    "genre": "Policial",
+                    "minutes": 85,
+                    "sessions": [
+                        {
+                            "info": "Sala 1 · Nacional · 2D",
+                            "times": [
+                                {
+                                    "time": "21:20",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS92ZXJhby1kYS1sYXRhLW5hYy9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTEyLTEyLzExZjFmMzQxNTQ5YWFlOTA4MGU2OWFlOWJiYmM1YTEy"
                                 }
                             ]
                         }
@@ -926,7 +709,7 @@
                     "title": "Noite Ainda Mais Infeliz",
                     "url": "https://www.grupocine.com.br/filme/16903/noite-ainda-mais-infeliz",
                     "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16903_medio.jpg",
-                    "tag": "Estreia",
+                    "tag": "",
                     "rating": "16",
                     "genre": "Comédia, Ação",
                     "minutes": 101,
@@ -936,17 +719,22 @@
                             "times": [
                                 {
                                     "time": "21:30",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9ub2l0ZS1haW5kYS1tYWlzLWluZmVsaXotZHViL2dydXBvLWNpbmUtaXRhcGV0aW5pbmdhLzIwMjYtMTMtMTIvMTFmMWYzNDE1NDlhYWY4YzgwZTY5YWU5YmJiYzVhMTI"
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9ub2l0ZS1haW5kYS1tYWlzLWluZmVsaXotZHViL2dydXBvLWNpbmUtaXRhcGV0aW5pbmdhLzIwMjYtMTItMTIvMTFmMWYzNDE1NDlhYWVhMjgwZTY5YWU5YmJiYzVhMTI"
                                 }
                             ]
                         }
                     ]
-                },
+                }
+            ]
+        },
+        {
+            "date": "2026-12-13",
+            "films": [
                 {
                     "title": "Shrek (25º Aniversário)",
                     "url": "https://www.grupocine.com.br/filme/247/shrek-25o-aniversario",
                     "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/247_medio.jpg",
-                    "tag": "Pré-Venda",
+                    "tag": "Estreia",
                     "rating": "L",
                     "genre": "Fantasia, Ação",
                     "minutes": 89,
@@ -970,6 +758,35 @@
                                 {
                                     "time": "18:40",
                                     "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9zaHJlay0yNS1hbml2ZXJzYXJpby1kdWIvZ3J1cG8tY2luZS1pdGFwZXRpbmluZ2EvMjAyNi0xMy0xMi8xMWYxZjM0MTU0OWFhZjJlODBlNjlhZTliYmJjNWExMg"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "title": "A Paixão de Cristo (Relançamento)",
+                    "url": "https://www.grupocine.com.br/filme/17626/a-paixao-de-cristo-relancamento",
+                    "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/17626_medio.jpg",
+                    "tag": "Estreia",
+                    "rating": "14",
+                    "genre": "Drama",
+                    "minutes": 127,
+                    "sessions": [
+                        {
+                            "info": "Sala 3 · Dublado · 2D",
+                            "times": [
+                                {
+                                    "time": "17:45",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9hLXBhaXhhby1kZS1jcmlzdG8tcmVsYW5jYW1lbnRvLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTEzLTEyLzExZjFmMzQxNTQ5YWFmMjQ4MGU2OWFlOWJiYmM1YTEy"
+                                }
+                            ]
+                        },
+                        {
+                            "info": "Sala 3 · Legendado · 2D",
+                            "times": [
+                                {
+                                    "time": "20:30",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9hLXBhaXhhby1kZS1jcmlzdG8tcmVsYW5jYW1lbnRvLWxlZy9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTEzLTEyLzExZjFmMzQxNTQ5YWFmNTQ4MGU2OWFlOWJiYmM1YTEy"
                                 }
                             ]
                         }
@@ -1037,29 +854,24 @@
                     ]
                 },
                 {
-                    "title": "A Paixão de Cristo (Relançamento)",
-                    "url": "https://www.grupocine.com.br/filme/17626/a-paixao-de-cristo-relancamento",
-                    "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/17626_medio.jpg",
-                    "tag": "Pré-Venda",
-                    "rating": "14",
-                    "genre": "Drama",
-                    "minutes": 127,
+                    "title": "Homem-Aranha: Um (Novo) Novo Dia (Versão Estendida)",
+                    "url": "https://www.grupocine.com.br/filme/16312/homem-aranha-um-novo-novo-dia-versao-estendida",
+                    "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16312_medio.jpg",
+                    "tag": "",
+                    "rating": "12",
+                    "genre": "Ficção-científica, Aventura, Ação",
+                    "minutes": 145,
                     "sessions": [
                         {
-                            "info": "Sala 3 · Dublado · 2D",
+                            "info": "Sala 4 · Dublado · 2D",
                             "times": [
                                 {
-                                    "time": "17:45",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9hLXBhaXhhby1kZS1jcmlzdG8tcmVsYW5jYW1lbnRvLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTEzLTEyLzExZjFmMzQxNTQ5YWFmMjQ4MGU2OWFlOWJiYmM1YTEy"
-                                }
-                            ]
-                        },
-                        {
-                            "info": "Sala 3 · Legendado · 2D",
-                            "times": [
+                                    "time": "15:30",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9ob21lbS1hcmFuaGEtdW0tbm92by1ub3ZvLWRpYS12ZXJzYW8tZXN0ZW5kaWRhLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTEzLTEyLzExZjFmMzQxNTQ5YWFlZGE4MGU2OWFlOWJiYmM1YTEy"
+                                },
                                 {
-                                    "time": "20:30",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9hLXBhaXhhby1kZS1jcmlzdG8tcmVsYW5jYW1lbnRvLWxlZy9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTEzLTEyLzExZjFmMzQxNTQ5YWFmNTQ4MGU2OWFlOWJiYmM1YTEy"
+                                    "time": "20:45",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9ob21lbS1hcmFuaGEtdW0tbm92by1ub3ZvLWRpYS12ZXJzYW8tZXN0ZW5kaWRhLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTEzLTEyLzExZjFmMzQxNTQ5YWFmNWU4MGU2OWFlOWJiYmM1YTEy"
                                 }
                             ]
                         }
@@ -1106,6 +918,26 @@
                     ]
                 },
                 {
+                    "title": "O Nascimento de Cristo: ZERO D.C.",
+                    "url": "https://www.grupocine.com.br/filme/17239/o-nascimento-de-cristo-zero-d-c",
+                    "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/17239_medio.jpg",
+                    "tag": "",
+                    "rating": "12",
+                    "genre": "Suspense, Drama",
+                    "minutes": 105,
+                    "sessions": [
+                        {
+                            "info": "Sala 5 · Dublado · 2D · PREMIUM",
+                            "times": [
+                                {
+                                    "time": "19:10",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9vLW5hc2NpbWVudG8tZGUtY3Jpc3RvLXplcm8tZC1jLS1kdWIvZ3J1cG8tY2luZS1pdGFwZXRpbmluZ2EvMjAyNi0xMy0xMi8xMWYxZjM0MTU0OWFhZjRhODBlNjlhZTliYmJjNWExMg"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
                     "title": "Os Farofeiros 3",
                     "url": "https://www.grupocine.com.br/filme/16672/os-farofeiros-3",
                     "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16672_medio.jpg",
@@ -1124,90 +956,12 @@
                             ]
                         }
                     ]
-                }
-            ]
-        },
-        {
-            "date": "2026-12-14",
-            "films": [
-                {
-                    "title": "Verão da Lata",
-                    "url": "https://www.grupocine.com.br/filme/17270/verao-da-lata",
-                    "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/17270_medio.jpg",
-                    "tag": "Estreia",
-                    "rating": "18",
-                    "genre": "Policial",
-                    "minutes": 85,
-                    "sessions": [
-                        {
-                            "info": "Sala 5 · Nacional · 2D · PREMIUM",
-                            "times": [
-                                {
-                                    "time": "15:00",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS92ZXJhby1kYS1sYXRhLW5hYy9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTE0LTEyLzExZjFmMzQxNTQ5YWFmZDg4MGU2OWFlOWJiYmM1YTEy"
-                                }
-                            ]
-                        },
-                        {
-                            "info": "Sala 1 · Nacional · 2D",
-                            "times": [
-                                {
-                                    "time": "21:40",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS92ZXJhby1kYS1sYXRhLW5hYy9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTE0LTEyLzExZjFmMzQxNTQ5YWIwZDg4MGU2OWFlOWJiYmM1YTEy"
-                                }
-                            ]
-                        }
-                    ]
-                },
-                {
-                    "title": "Homem-Aranha: Um (Novo) Novo Dia (Versão Estendida)",
-                    "url": "https://www.grupocine.com.br/filme/16312/homem-aranha-um-novo-novo-dia-versao-estendida",
-                    "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16312_medio.jpg",
-                    "tag": "Estreia",
-                    "rating": "12",
-                    "genre": "Ficção-científica, Aventura, Ação",
-                    "minutes": 145,
-                    "sessions": [
-                        {
-                            "info": "Sala 4 · Dublado · 2D",
-                            "times": [
-                                {
-                                    "time": "15:30",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9ob21lbS1hcmFuaGEtdW0tbm92by1ub3ZvLWRpYS12ZXJzYW8tZXN0ZW5kaWRhLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTE0LTEyLzExZjFmMzQxNTQ5YWFmZTY4MGU2OWFlOWJiYmM1YTEy"
-                                },
-                                {
-                                    "time": "20:45",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9ob21lbS1hcmFuaGEtdW0tbm92by1ub3ZvLWRpYS12ZXJzYW8tZXN0ZW5kaWRhLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTE0LTEyLzExZjFmMzQxNTQ5YWIwYmM4MGU2OWFlOWJiYmM1YTEy"
-                                }
-                            ]
-                        }
-                    ]
-                },
-                {
-                    "title": "O Nascimento de Cristo: ZERO D.C.",
-                    "url": "https://www.grupocine.com.br/filme/17239/o-nascimento-de-cristo-zero-d-c",
-                    "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/17239_medio.jpg",
-                    "tag": "Estreia",
-                    "rating": "12",
-                    "genre": "Suspense, Drama",
-                    "minutes": 105,
-                    "sessions": [
-                        {
-                            "info": "Sala 5 · Dublado · 2D · PREMIUM",
-                            "times": [
-                                {
-                                    "time": "19:10",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9vLW5hc2NpbWVudG8tZGUtY3Jpc3RvLXplcm8tZC1jLS1kdWIvZ3J1cG8tY2luZS1pdGFwZXRpbmluZ2EvMjAyNi0xNC0xMi8xMWYxZjM0MTU0OWFiMDZjODBlNjlhZTliYmJjNWExMg"
-                                }
-                            ]
-                        }
-                    ]
                 },
                 {
                     "title": "Noite Ainda Mais Infeliz",
                     "url": "https://www.grupocine.com.br/filme/16903/noite-ainda-mais-infeliz",
                     "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16903_medio.jpg",
-                    "tag": "Estreia",
+                    "tag": "",
                     "rating": "16",
                     "genre": "Comédia, Ação",
                     "minutes": 101,
@@ -1217,17 +971,22 @@
                             "times": [
                                 {
                                     "time": "21:30",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9ub2l0ZS1haW5kYS1tYWlzLWluZmVsaXotZHViL2dydXBvLWNpbmUtaXRhcGV0aW5pbmdhLzIwMjYtMTQtMTIvMTFmMWYzNDE1NDlhYjBjYTgwZTY5YWU5YmJiYzVhMTI"
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9ub2l0ZS1haW5kYS1tYWlzLWluZmVsaXotZHViL2dydXBvLWNpbmUtaXRhcGV0aW5pbmdhLzIwMjYtMTMtMTIvMTFmMWYzNDE1NDlhYWY4YzgwZTY5YWU5YmJiYzVhMTI"
                                 }
                             ]
                         }
                     ]
-                },
+                }
+            ]
+        },
+        {
+            "date": "2026-12-14",
+            "films": [
                 {
                     "title": "Shrek (25º Aniversário)",
                     "url": "https://www.grupocine.com.br/filme/247/shrek-25o-aniversario",
                     "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/247_medio.jpg",
-                    "tag": "Pré-Venda",
+                    "tag": "Estreia",
                     "rating": "L",
                     "genre": "Fantasia, Ação",
                     "minutes": 89,
@@ -1251,6 +1010,30 @@
                                 {
                                     "time": "18:40",
                                     "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9zaHJlay0yNS1hbml2ZXJzYXJpby1kdWIvZ3J1cG8tY2luZS1pdGFwZXRpbmluZ2EvMjAyNi0xNC0xMi8xMWYxZjM0MTU0OWFiMDVlODBlNjlhZTliYmJjNWExMg"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "title": "A Paixão de Cristo (Relançamento)",
+                    "url": "https://www.grupocine.com.br/filme/17626/a-paixao-de-cristo-relancamento",
+                    "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/17626_medio.jpg",
+                    "tag": "Estreia",
+                    "rating": "14",
+                    "genre": "Drama",
+                    "minutes": 127,
+                    "sessions": [
+                        {
+                            "info": "Sala 3 · Dublado · 2D",
+                            "times": [
+                                {
+                                    "time": "17:45",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9hLXBhaXhhby1kZS1jcmlzdG8tcmVsYW5jYW1lbnRvLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTE0LTEyLzExZjFmMzQxNTQ5YWIwNTA4MGU2OWFlOWJiYmM1YTEy"
+                                },
+                                {
+                                    "time": "20:30",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9hLXBhaXhhby1kZS1jcmlzdG8tcmVsYW5jYW1lbnRvLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTE0LTEyLzExZjFmMzQxNTQ5YWIwOTQ4MGU2OWFlOWJiYmM1YTEy"
                                 }
                             ]
                         }
@@ -1318,24 +1101,53 @@
                     ]
                 },
                 {
-                    "title": "A Paixão de Cristo (Relançamento)",
-                    "url": "https://www.grupocine.com.br/filme/17626/a-paixao-de-cristo-relancamento",
-                    "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/17626_medio.jpg",
-                    "tag": "Pré-Venda",
-                    "rating": "14",
-                    "genre": "Drama",
-                    "minutes": 127,
+                    "title": "Verão da Lata",
+                    "url": "https://www.grupocine.com.br/filme/17270/verao-da-lata",
+                    "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/17270_medio.jpg",
+                    "tag": "",
+                    "rating": "18",
+                    "genre": "Policial",
+                    "minutes": 85,
                     "sessions": [
                         {
-                            "info": "Sala 3 · Dublado · 2D",
+                            "info": "Sala 5 · Nacional · 2D · PREMIUM",
                             "times": [
                                 {
-                                    "time": "17:45",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9hLXBhaXhhby1kZS1jcmlzdG8tcmVsYW5jYW1lbnRvLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTE0LTEyLzExZjFmMzQxNTQ5YWIwNTA4MGU2OWFlOWJiYmM1YTEy"
+                                    "time": "15:00",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS92ZXJhby1kYS1sYXRhLW5hYy9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTE0LTEyLzExZjFmMzQxNTQ5YWFmZDg4MGU2OWFlOWJiYmM1YTEy"
+                                }
+                            ]
+                        },
+                        {
+                            "info": "Sala 1 · Nacional · 2D",
+                            "times": [
+                                {
+                                    "time": "21:40",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS92ZXJhby1kYS1sYXRhLW5hYy9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTE0LTEyLzExZjFmMzQxNTQ5YWIwZDg4MGU2OWFlOWJiYmM1YTEy"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "title": "Homem-Aranha: Um (Novo) Novo Dia (Versão Estendida)",
+                    "url": "https://www.grupocine.com.br/filme/16312/homem-aranha-um-novo-novo-dia-versao-estendida",
+                    "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16312_medio.jpg",
+                    "tag": "",
+                    "rating": "12",
+                    "genre": "Ficção-científica, Aventura, Ação",
+                    "minutes": 145,
+                    "sessions": [
+                        {
+                            "info": "Sala 4 · Dublado · 2D",
+                            "times": [
+                                {
+                                    "time": "15:30",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9ob21lbS1hcmFuaGEtdW0tbm92by1ub3ZvLWRpYS12ZXJzYW8tZXN0ZW5kaWRhLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTE0LTEyLzExZjFmMzQxNTQ5YWFmZTY4MGU2OWFlOWJiYmM1YTEy"
                                 },
                                 {
-                                    "time": "20:30",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9hLXBhaXhhby1kZS1jcmlzdG8tcmVsYW5jYW1lbnRvLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTE0LTEyLzExZjFmMzQxNTQ5YWIwOTQ4MGU2OWFlOWJiYmM1YTEy"
+                                    "time": "20:45",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9ob21lbS1hcmFuaGEtdW0tbm92by1ub3ZvLWRpYS12ZXJzYW8tZXN0ZW5kaWRhLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTE0LTEyLzExZjFmMzQxNTQ5YWIwYmM4MGU2OWFlOWJiYmM1YTEy"
                                 }
                             ]
                         }
@@ -1360,61 +1172,12 @@
                             ]
                         }
                     ]
-                }
-            ]
-        },
-        {
-            "date": "2026-12-15",
-            "films": [
-                {
-                    "title": "Homem-Aranha: Um (Novo) Novo Dia (Versão Estendida)",
-                    "url": "https://www.grupocine.com.br/filme/16312/homem-aranha-um-novo-novo-dia-versao-estendida",
-                    "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16312_medio.jpg",
-                    "tag": "Estreia",
-                    "rating": "12",
-                    "genre": "Ficção-científica, Aventura, Ação",
-                    "minutes": 145,
-                    "sessions": [
-                        {
-                            "info": "Sala 4 · Dublado · 2D",
-                            "times": [
-                                {
-                                    "time": "15:30",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9ob21lbS1hcmFuaGEtdW0tbm92by1ub3ZvLWRpYS12ZXJzYW8tZXN0ZW5kaWRhLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTE1LTEyLzExZjFmMzQxNTQ5YWIxMzA4MGU2OWFlOWJiYmM1YTEy"
-                                },
-                                {
-                                    "time": "20:45",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9ob21lbS1hcmFuaGEtdW0tbm92by1ub3ZvLWRpYS12ZXJzYW8tZXN0ZW5kaWRhLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTE1LTEyLzExZjFmMzQxNTQ5YWIxZWE4MGU2OWFlOWJiYmM1YTEy"
-                                }
-                            ]
-                        }
-                    ]
-                },
-                {
-                    "title": "Verão da Lata",
-                    "url": "https://www.grupocine.com.br/filme/17270/verao-da-lata",
-                    "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/17270_medio.jpg",
-                    "tag": "Estreia",
-                    "rating": "18",
-                    "genre": "Policial",
-                    "minutes": 85,
-                    "sessions": [
-                        {
-                            "info": "Sala 5 · Nacional · 2D · PREMIUM",
-                            "times": [
-                                {
-                                    "time": "15:00",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS92ZXJhby1kYS1sYXRhLW5hYy9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTE1LTEyLzExZjFmMzQxNTQ5YWIxMjA4MGU2OWFlOWJiYmM1YTEy"
-                                }
-                            ]
-                        }
-                    ]
                 },
                 {
                     "title": "O Nascimento de Cristo: ZERO D.C.",
                     "url": "https://www.grupocine.com.br/filme/17239/o-nascimento-de-cristo-zero-d-c",
                     "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/17239_medio.jpg",
-                    "tag": "Estreia",
+                    "tag": "",
                     "rating": "12",
                     "genre": "Suspense, Drama",
                     "minutes": 105,
@@ -1424,7 +1187,7 @@
                             "times": [
                                 {
                                     "time": "19:10",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9vLW5hc2NpbWVudG8tZGUtY3Jpc3RvLXplcm8tZC1jLS1kdWIvZ3J1cG8tY2luZS1pdGFwZXRpbmluZ2EvMjAyNi0xNS0xMi8xMWYxZjM0MTU0OWFiMWFjODBlNjlhZTliYmJjNWExMg"
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9vLW5hc2NpbWVudG8tZGUtY3Jpc3RvLXplcm8tZC1jLS1kdWIvZ3J1cG8tY2luZS1pdGFwZXRpbmluZ2EvMjAyNi0xNC0xMi8xMWYxZjM0MTU0OWFiMDZjODBlNjlhZTliYmJjNWExMg"
                                 }
                             ]
                         }
@@ -1434,7 +1197,7 @@
                     "title": "Noite Ainda Mais Infeliz",
                     "url": "https://www.grupocine.com.br/filme/16903/noite-ainda-mais-infeliz",
                     "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16903_medio.jpg",
-                    "tag": "Estreia",
+                    "tag": "",
                     "rating": "16",
                     "genre": "Comédia, Ação",
                     "minutes": 101,
@@ -1444,7 +1207,70 @@
                             "times": [
                                 {
                                     "time": "21:30",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9ub2l0ZS1haW5kYS1tYWlzLWluZmVsaXotZHViL2dydXBvLWNpbmUtaXRhcGV0aW5pbmdhLzIwMjYtMTUtMTIvMTFmMWYzNDE1NDlhYjFmYTgwZTY5YWU5YmJiYzVhMTI"
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9ub2l0ZS1haW5kYS1tYWlzLWluZmVsaXotZHViL2dydXBvLWNpbmUtaXRhcGV0aW5pbmdhLzIwMjYtMTQtMTIvMTFmMWYzNDE1NDlhYjBjYTgwZTY5YWU5YmJiYzVhMTI"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-12-15",
+            "films": [
+                {
+                    "title": "Shrek (25º Aniversário)",
+                    "url": "https://www.grupocine.com.br/filme/247/shrek-25o-aniversario",
+                    "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/247_medio.jpg",
+                    "tag": "Estreia",
+                    "rating": "L",
+                    "genre": "Fantasia, Ação",
+                    "minutes": 89,
+                    "sessions": [
+                        {
+                            "info": "Sala 1 · Dublado · 2D",
+                            "times": [
+                                {
+                                    "time": "15:00",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9zaHJlay0yNS1hbml2ZXJzYXJpby1kdWIvZ3J1cG8tY2luZS1pdGFwZXRpbmluZ2EvMjAyNi0xNS0xMi8xMWYxZjM0MTU0OWFiMTAyODBlNjlhZTliYmJjNWExMg"
+                                }
+                            ]
+                        },
+                        {
+                            "info": "Sala 4 · Dublado · 2D",
+                            "times": [
+                                {
+                                    "time": "18:40",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9zaHJlay0yNS1hbml2ZXJzYXJpby1kdWIvZ3J1cG8tY2luZS1pdGFwZXRpbmluZ2EvMjAyNi0xNS0xMi8xMWYxZjM0MTU0OWFiMTljODBlNjlhZTliYmJjNWExMg"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "title": "A Paixão de Cristo (Relançamento)",
+                    "url": "https://www.grupocine.com.br/filme/17626/a-paixao-de-cristo-relancamento",
+                    "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/17626_medio.jpg",
+                    "tag": "Estreia",
+                    "rating": "14",
+                    "genre": "Drama",
+                    "minutes": 127,
+                    "sessions": [
+                        {
+                            "info": "Sala 3 · Dublado · 2D",
+                            "times": [
+                                {
+                                    "time": "17:45",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9hLXBhaXhhby1kZS1jcmlzdG8tcmVsYW5jYW1lbnRvLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTE1LTEyLzExZjFmMzQxNTQ5YWIxNmU4MGU2OWFlOWJiYmM1YTEy"
+                                }
+                            ]
+                        },
+                        {
+                            "info": "Sala 3 · Legendado · 2D",
+                            "times": [
+                                {
+                                    "time": "20:30",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9hLXBhaXhhby1kZS1jcmlzdG8tcmVsYW5jYW1lbnRvLWxlZy9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTE1LTEyLzExZjFmMzQxNTQ5YWIxYmM4MGU2OWFlOWJiYmM1YTEy"
                                 }
                             ]
                         }
@@ -1489,58 +1315,24 @@
                     ]
                 },
                 {
-                    "title": "Shrek (25º Aniversário)",
-                    "url": "https://www.grupocine.com.br/filme/247/shrek-25o-aniversario",
-                    "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/247_medio.jpg",
-                    "tag": "Pré-Venda",
-                    "rating": "L",
-                    "genre": "Fantasia, Ação",
-                    "minutes": 89,
+                    "title": "Homem-Aranha: Um (Novo) Novo Dia (Versão Estendida)",
+                    "url": "https://www.grupocine.com.br/filme/16312/homem-aranha-um-novo-novo-dia-versao-estendida",
+                    "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16312_medio.jpg",
+                    "tag": "",
+                    "rating": "12",
+                    "genre": "Ficção-científica, Aventura, Ação",
+                    "minutes": 145,
                     "sessions": [
-                        {
-                            "info": "Sala 1 · Dublado · 2D",
-                            "times": [
-                                {
-                                    "time": "15:00",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9zaHJlay0yNS1hbml2ZXJzYXJpby1kdWIvZ3J1cG8tY2luZS1pdGFwZXRpbmluZ2EvMjAyNi0xNS0xMi8xMWYxZjM0MTU0OWFiMTAyODBlNjlhZTliYmJjNWExMg"
-                                }
-                            ]
-                        },
                         {
                             "info": "Sala 4 · Dublado · 2D",
                             "times": [
                                 {
-                                    "time": "18:40",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9zaHJlay0yNS1hbml2ZXJzYXJpby1kdWIvZ3J1cG8tY2luZS1pdGFwZXRpbmluZ2EvMjAyNi0xNS0xMi8xMWYxZjM0MTU0OWFiMTljODBlNjlhZTliYmJjNWExMg"
-                                }
-                            ]
-                        }
-                    ]
-                },
-                {
-                    "title": "A Paixão de Cristo (Relançamento)",
-                    "url": "https://www.grupocine.com.br/filme/17626/a-paixao-de-cristo-relancamento",
-                    "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/17626_medio.jpg",
-                    "tag": "Pré-Venda",
-                    "rating": "14",
-                    "genre": "Drama",
-                    "minutes": 127,
-                    "sessions": [
-                        {
-                            "info": "Sala 3 · Dublado · 2D",
-                            "times": [
+                                    "time": "15:30",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9ob21lbS1hcmFuaGEtdW0tbm92by1ub3ZvLWRpYS12ZXJzYW8tZXN0ZW5kaWRhLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTE1LTEyLzExZjFmMzQxNTQ5YWIxMzA4MGU2OWFlOWJiYmM1YTEy"
+                                },
                                 {
-                                    "time": "17:45",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9hLXBhaXhhby1kZS1jcmlzdG8tcmVsYW5jYW1lbnRvLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTE1LTEyLzExZjFmMzQxNTQ5YWIxNmU4MGU2OWFlOWJiYmM1YTEy"
-                                }
-                            ]
-                        },
-                        {
-                            "info": "Sala 3 · Legendado · 2D",
-                            "times": [
-                                {
-                                    "time": "20:30",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9hLXBhaXhhby1kZS1jcmlzdG8tcmVsYW5jYW1lbnRvLWxlZy9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTE1LTEyLzExZjFmMzQxNTQ5YWIxYmM4MGU2OWFlOWJiYmM1YTEy"
+                                    "time": "20:45",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9ob21lbS1hcmFuaGEtdW0tbm92by1ub3ZvLWRpYS12ZXJzYW8tZXN0ZW5kaWRhLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTE1LTEyLzExZjFmMzQxNTQ5YWIxZWE4MGU2OWFlOWJiYmM1YTEy"
                                 }
                             ]
                         }
@@ -1561,6 +1353,26 @@
                                 {
                                     "time": "20:30",
                                     "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9kdW5hLXBhcnRlLTMtZHViL2dydXBvLWNpbmUtaXRhcGV0aW5pbmdhLzIwMjYtMTUtMTIvMTFmMWFlMTNjNjY3ZjBhZDgwZTY5YWU5YmJiYzVhMTI"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "title": "Verão da Lata",
+                    "url": "https://www.grupocine.com.br/filme/17270/verao-da-lata",
+                    "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/17270_medio.jpg",
+                    "tag": "",
+                    "rating": "18",
+                    "genre": "Policial",
+                    "minutes": 85,
+                    "sessions": [
+                        {
+                            "info": "Sala 5 · Nacional · 2D · PREMIUM",
+                            "times": [
+                                {
+                                    "time": "15:00",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS92ZXJhby1kYS1sYXRhLW5hYy9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTE1LTEyLzExZjFmMzQxNTQ5YWIxMjA4MGU2OWFlOWJiYmM1YTEy"
                                 }
                             ]
                         }
@@ -1601,6 +1413,215 @@
                                 {
                                     "time": "18:15",
                                     "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9lbmZlaXRpY2FkYXMtYmVtLXZpbmRvcy1hLWhleGUtZHViL2dydXBvLWNpbmUtaXRhcGV0aW5pbmdhLzIwMjYtMTUtMTIvMTFmMWYzNDE1NDlhYjE3ZTgwZTY5YWU5YmJiYzVhMTI"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "title": "O Nascimento de Cristo: ZERO D.C.",
+                    "url": "https://www.grupocine.com.br/filme/17239/o-nascimento-de-cristo-zero-d-c",
+                    "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/17239_medio.jpg",
+                    "tag": "",
+                    "rating": "12",
+                    "genre": "Suspense, Drama",
+                    "minutes": 105,
+                    "sessions": [
+                        {
+                            "info": "Sala 5 · Dublado · 2D · PREMIUM",
+                            "times": [
+                                {
+                                    "time": "19:10",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9vLW5hc2NpbWVudG8tZGUtY3Jpc3RvLXplcm8tZC1jLS1kdWIvZ3J1cG8tY2luZS1pdGFwZXRpbmluZ2EvMjAyNi0xNS0xMi8xMWYxZjM0MTU0OWFiMWFjODBlNjlhZTliYmJjNWExMg"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "title": "Noite Ainda Mais Infeliz",
+                    "url": "https://www.grupocine.com.br/filme/16903/noite-ainda-mais-infeliz",
+                    "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16903_medio.jpg",
+                    "tag": "",
+                    "rating": "16",
+                    "genre": "Comédia, Ação",
+                    "minutes": 101,
+                    "sessions": [
+                        {
+                            "info": "Sala 5 · Dublado · 2D · PREMIUM",
+                            "times": [
+                                {
+                                    "time": "21:30",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9ub2l0ZS1haW5kYS1tYWlzLWluZmVsaXotZHViL2dydXBvLWNpbmUtaXRhcGV0aW5pbmdhLzIwMjYtMTUtMTIvMTFmMWYzNDE1NDlhYjFmYTgwZTY5YWU5YmJiYzVhMTI"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-12-16",
+            "films": [
+                {
+                    "title": "Shrek (25º Aniversário)",
+                    "url": "https://www.grupocine.com.br/filme/247/shrek-25o-aniversario",
+                    "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/247_medio.jpg",
+                    "tag": "Estreia",
+                    "rating": "L",
+                    "genre": "Fantasia, Ação",
+                    "minutes": 89,
+                    "sessions": [
+                        {
+                            "info": "Sala 4 · Dublado · 2D",
+                            "times": [
+                                {
+                                    "time": "14:50",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9zaHJlay0yNS1hbml2ZXJzYXJpby1kdWIvZ3J1cG8tY2luZS1pdGFwZXRpbmluZ2EvMjAyNi0xNi0xMi8xMWYxZjM0MTU0OWFiMjY4ODBlNjlhZTliYmJjNWExMg"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "title": "Vingadores: Doutor Destino",
+                    "url": "https://www.grupocine.com.br/filme/15049/vingadores-doutor-destino",
+                    "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/15049_medio.jpg",
+                    "tag": "Pré-Venda",
+                    "rating": "A12",
+                    "genre": "Aventura, Ação",
+                    "minutes": 165,
+                    "sessions": [
+                        {
+                            "info": "Sala 1 · Dublado · 2D",
+                            "times": [
+                                {
+                                    "time": "00:05",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS92aW5nYWRvcmVzLWRvdXRvci1kZXN0aW5vLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTE2LTEyLzExZjFiZGNiNzQ4ZTUzMDg4MGU2OWFlOWJiYmM1YTEy"
+                                },
+                                {
+                                    "time": "17:10",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS92aW5nYWRvcmVzLWRvdXRvci1kZXN0aW5vLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTE2LTEyLzExZjFiZGNiNzQ4ZTUzMjI4MGU2OWFlOWJiYmM1YTEy"
+                                },
+                                {
+                                    "time": "20:30",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS92aW5nYWRvcmVzLWRvdXRvci1kZXN0aW5vLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTE2LTEyLzExZjFkYTIyMzlmYTBkODY4MGU2OWFlOWJiYmM1YTEy"
+                                }
+                            ]
+                        },
+                        {
+                            "info": "Sala 4 · Dublado · 2D",
+                            "times": [
+                                {
+                                    "time": "00:15",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS92aW5nYWRvcmVzLWRvdXRvci1kZXN0aW5vLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTE2LTEyLzExZjFkYTIyMzlmYTBkNzg4MGU2OWFlOWJiYmM1YTEy"
+                                },
+                                {
+                                    "time": "17:00",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS92aW5nYWRvcmVzLWRvdXRvci1kZXN0aW5vLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTE2LTEyLzExZjFlOWE2Y2RlNTFlZjM4MGU2OWFlOWJiYmM1YTEy"
+                                },
+                                {
+                                    "time": "20:15",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS92aW5nYWRvcmVzLWRvdXRvci1kZXN0aW5vLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTE2LTEyLzExZjFiZGNiNzQ4ZTUzM2M4MGU2OWFlOWJiYmM1YTEy"
+                                }
+                            ]
+                        },
+                        {
+                            "info": "Sala 2 · Dublado · 3D",
+                            "times": [
+                                {
+                                    "time": "00:25",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS92aW5nYWRvcmVzLWRvdXRvci1kZXN0aW5vLTNkLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTE2LTEyLzExZjFiZTkwNDFhN2RlNTY4MGU2OWFlOWJiYmM1YTEy"
+                                },
+                                {
+                                    "time": "14:15",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS92aW5nYWRvcmVzLWRvdXRvci1kZXN0aW5vLTNkLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTE2LTEyLzExZjFmMzQxNTQ5YWIyMjY4MGU2OWFlOWJiYmM1YTEy"
+                                },
+                                {
+                                    "time": "17:30",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS92aW5nYWRvcmVzLWRvdXRvci1kZXN0aW5vLTNkLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTE2LTEyLzExZjFiZTkwNDFhN2RlNzA4MGU2OWFlOWJiYmM1YTEy"
+                                },
+                                {
+                                    "time": "20:45",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS92aW5nYWRvcmVzLWRvdXRvci1kZXN0aW5vLTNkLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTE2LTEyLzExZjFiZGNiNzQ4ZTUzNGE4MGU2OWFlOWJiYmM1YTEy"
+                                }
+                            ]
+                        },
+                        {
+                            "info": "Sala 5 · Dublado · 2D · PREMIUM",
+                            "times": [
+                                {
+                                    "time": "00:30",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS92aW5nYWRvcmVzLWRvdXRvci1kZXN0aW5vLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTE2LTEyLzExZjFlOWE2Y2RlNTFlZTU4MGU2OWFlOWJiYmM1YTEy"
+                                },
+                                {
+                                    "time": "14:25",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS92aW5nYWRvcmVzLWRvdXRvci1kZXN0aW5vLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTE2LTEyLzExZjFmMzQxNTQ5YWIyNDA4MGU2OWFlOWJiYmM1YTEy"
+                                },
+                                {
+                                    "time": "17:45",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS92aW5nYWRvcmVzLWRvdXRvci1kZXN0aW5vLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTE2LTEyLzExZjFlOWE2Y2RlNTFmMDE4MGU2OWFlOWJiYmM1YTEy"
+                                },
+                                {
+                                    "time": "21:00",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS92aW5nYWRvcmVzLWRvdXRvci1kZXN0aW5vLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTE2LTEyLzExZjFjN2RkMWRkY2E1NDM4MGU2OWFlOWJiYmM1YTEy"
+                                }
+                            ]
+                        },
+                        {
+                            "info": "Sala 3 · Dublado · 2D",
+                            "times": [
+                                {
+                                    "time": "00:35",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS92aW5nYWRvcmVzLWRvdXRvci1kZXN0aW5vLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTE2LTEyLzExZjFmMzQxNTQ5YWIyMGE4MGU2OWFlOWJiYmM1YTEy"
+                                },
+                                {
+                                    "time": "14:00",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS92aW5nYWRvcmVzLWRvdXRvci1kZXN0aW5vLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTE2LTEyLzExZjFmMzQxNTQ5YWIyMTg4MGU2OWFlOWJiYmM1YTEy"
+                                },
+                                {
+                                    "time": "17:25",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS92aW5nYWRvcmVzLWRvdXRvci1kZXN0aW5vLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTE2LTEyLzExZjFmMzQxNTQ5YWIyNzY4MGU2OWFlOWJiYmM1YTEy"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "title": "Duna - Parte Três",
+                    "url": "https://www.grupocine.com.br/filme/16894/duna-parte-tres",
+                    "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16894_medio.jpg",
+                    "tag": "Pré-Venda",
+                    "rating": "14",
+                    "genre": "Ficção-científica, Aventura, Ação",
+                    "minutes": 140,
+                    "sessions": [
+                        {
+                            "info": "Sala 3 · Dublado · 2D",
+                            "times": [
+                                {
+                                    "time": "20:40",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9kdW5hLXBhcnRlLTMtZHViL2dydXBvLWNpbmUtaXRhcGV0aW5pbmdhLzIwMjYtMTYtMTIvMTFmMWRkZDBhY2IyYTRmZTgwZTY5YWU5YmJiYzVhMTI"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "title": "Enfeitiçadas: Bem-vindos a Hexe",
+                    "url": "https://www.grupocine.com.br/filme/16921/enfeiticadas-bem-vindos-a-hexe",
+                    "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16921_medio.jpg",
+                    "tag": "",
+                    "rating": "10",
+                    "genre": "Animação",
+                    "minutes": 103,
+                    "sessions": [
+                        {
+                            "info": "Sala 1 · Dublado · 2D",
+                            "times": [
+                                {
+                                    "time": "14:30",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9lbmZlaXRpY2FkYXMtYmVtLXZpbmRvcy1hLWhleGUtZHViL2dydXBvLWNpbmUtaXRhcGV0aW5pbmdhLzIwMjYtMTYtMTIvMTFmMWYzNDE1NDlhYjI0ZTgwZTY5YWU5YmJiYzVhMTI"
                                 }
                             ]
                         }

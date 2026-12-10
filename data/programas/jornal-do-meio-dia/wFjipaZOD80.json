@@ -6,6 +6,76 @@
     "date": "2026-12-09",
     "seconds": 3583,
     "found_at": "2026-12-09T15:56:28-03:00",
-    "attempts": 1,
-    "error": "Campo titulo vazio ou longo demais."
+    "attempts": 2,
+    "article": {
+        "titulo": "Itapetininga terá nova linha de transporte coletivo a partir do dia 15",
+        "linha_fina": "Novo itinerário vai ligar o Mercado Municipal, a Uskes e a Associação Nossa Senhora Rainha da Paz.",
+        "lide": "No programa de quarta-feira (9), do Jornal do Meio-Dia, da Rádio Super Difusora, foi anunciado que Itapetininga passará a contar com uma nova linha de transporte coletivo a partir de 15 de dezembro. O itinerário vai ligar o Mercado Municipal, a Uskes e a Associação Nossa Senhora Rainha da Paz.",
+        "blocos": [
+            {
+                "intertitulo": "Nova Linha",
+                "paragrafos": [
+                    "A partir do dia 15 de dezembro, Itapetininga terá uma nova linha de ônibus do transporte coletivo, segundo divulgado no programa de quarta-feira (9).",
+                    "O itinerário ligará o Mercado Municipal, a Uskes e a Associação Nossa Senhora Rainha da Paz, operando de terça a sexta-feira, aos domingos e com horários específicos divulgados pela emissora."
+                ]
+            },
+            {
+                "intertitulo": "Atendimento Funcraf",
+                "paragrafos": [
+                    "Em entrevista ao programa, Kelson Roberto Alves Cáceres, supervisor administrativo da Funcraf, detalhou o trabalho desenvolvido pela instituição no município.",
+                    "Segundo o representante, a fundação atua desde 2007 em Itapetininga prestando serviços de fissura labiopalatina e deficiência auditiva, com financiamento do SUS, repasses estaduais, doações e emendas parlamentares."
+                ]
+            },
+            {
+                "intertitulo": "Plantão CDHU",
+                "paragrafos": [
+                    "A CDHU realizará na próxima semana um plantão de atendimento em Itapetininga para renegociação de dívidas de financiamentos habitacionais.",
+                    "A iniciativa busca facilitar a regularização para os moradores que possuem pendências nos contratos de moradia na cidade."
+                ]
+            }
+        ],
+        "fechamento": "Mais informações sobre os horários dos ônibus e os locais de atendimento podem ser acompanhadas na programação da emissora.",
+        "participantes": [
+            {
+                "nome": "Antônio Luiz",
+                "papel": "apresentador"
+            },
+            {
+                "nome": "Juliana Fernandes",
+                "papel": "apresentadora"
+            },
+            {
+                "nome": "Kelson Roberto Alves Cáceres",
+                "papel": "supervisor administrativo da Funcraf"
+            }
+        ],
+        "momentos": [
+            {
+                "inicio": "03:00",
+                "segundos": 180,
+                "assunto": "Nova linha de transporte coletivo a partir de 15 de dezembro"
+            },
+            {
+                "inicio": "03:41",
+                "segundos": 221,
+                "assunto": "Plantão da CDHU para renegociação de dívidas"
+            },
+            {
+                "inicio": "04:25",
+                "segundos": 265,
+                "assunto": "Previsão do tempo para a região"
+            },
+            {
+                "inicio": "08:51",
+                "segundos": 531,
+                "assunto": "Entrevista sobre os serviços da Funcraf em Itapetininga"
+            }
+        ],
+        "omitidos": [
+            "43:40 - Notícia policial sobre resgate de vítima de sequestro e prisão de suspeitos, omitida por envolver caso policial sensível.",
+            "51:40 - Anúncio de falecimentos e velórios, omitido por envolver morte de pessoas identificadas."
+        ]
+    },
+    "written_by": "gemini:gemini-3.5-flash-lite static",
+    "written_at": "2026-12-10T11:32:52-03:00"
 }

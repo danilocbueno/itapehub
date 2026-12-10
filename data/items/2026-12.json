@@ -1,5 +1,53 @@
 [
     {
+        "id": "970405c7cde0157c",
+        "source": "panoramico",
+        "url": "https://jornalpanoramico.com.br/chuva-provoca-alagamentos-em-rodovia-e-cinco-imoveis-em-itapetininga/",
+        "title": "Chuva provoca alagamentos em rodovia e cinco imóveis em Itapetininga",
+        "summary": "Seis pessoas precisaram deixar suas casas e foram encaminhadas para residências de familiares; não houve registro de feridos. A chuva registrada na quarta-feira, 09 de dezembro, provocou alagamentos na Rodovia Antônio Romano Schincariol…",
+        "image": "https://jornalpanoramico.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-10-at-09.57.13.jpeg",
+        "published_at": "2026-12-10T11:28:48-03:00",
+        "collected_at": "2026-12-10T11:32:37-03:00",
+        "cluster": "970405c7cde0157c",
+        "hidden": false
+    },
+    {
+        "id": "d1de50fc18edf5a9",
+        "source": "g1",
+        "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/10/carretas-com-bovinos-e-argamassa-tombam-em-rodovias-do-interior-de-sp-durante-chuvas.ghtml",
+        "title": "Carretas com bovinos e argamassa tombam em rodovias do interior de SP durante chuvas",
+        "summary": "Duas carretas tombaram em rodovias no interior de SP entre quarta-feira (9) e quinta-feira (10). Um dos acidentes foi registrado em Bernardino de Campos (SP), com um veículo que transportava bovinos. Já o outro ocorreu em Itapetininga…",
+        "image": "https://s2-g1.glbimg.com/viGrFwZXfBRphTTCP37Db53ybvY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/d/M/QrYzAbQbWnCBKGwhrn4A/befunky-collage.jpg",
+        "published_at": "2026-12-10T09:30:22-03:00",
+        "collected_at": "2026-12-10T11:32:37-03:00",
+        "cluster": "d1de50fc18edf5a9",
+        "hidden": false
+    },
+    {
+        "id": "38fb80206c76ce4d",
+        "source": "tvsmais",
+        "url": "https://www.tvsmais.com.br/carreta-carregada-com-argamassa-tomba-apos-trecho-alagado-em-itapetininga/",
+        "title": "Carreta carregada com argamassa tomba após trecho alagado em Itapetininga",
+        "summary": "Motorista perdeu o controle ao passar por ponto com água acumulada",
+        "image": "https://www.tvsmais.com.br/wp-content/uploads/2026/12/TVS-SBT-NOTICIAS-1-7.png",
+        "published_at": "2026-12-10T08:14:52-03:00",
+        "collected_at": "2026-12-10T11:32:37-03:00",
+        "cluster": "38fb80206c76ce4d",
+        "hidden": false
+    },
+    {
+        "id": "20f4cbf57a896e89",
+        "source": "tvsmais",
+        "url": "https://www.tvsmais.com.br/chuva-alaga-cinco-imoveis-e-deixa-seis-pessoas-desalojadas-em-itapetininga/",
+        "title": "Chuva alaga cinco imóveis e deixa seis pessoas desalojadas em Itapetininga",
+        "summary": "Temporal também provocou alagamento em rodovia",
+        "image": "https://www.tvsmais.com.br/wp-content/uploads/2026/12/TVS-SBT-NOTICIAS-21.png",
+        "published_at": "2026-12-10T07:43:09-03:00",
+        "collected_at": "2026-12-10T11:32:37-03:00",
+        "cluster": "20f4cbf57a896e89",
+        "hidden": false
+    },
+    {
         "id": "ec81b30f72273d69",
         "source": "prefeitura",
         "url": "https://www.itapetininga.sp.gov.br/noticia/11118/xxii-mostra-de-trabalhos-dos-alunos-emei-prof-angelina-turelli-vieira/",
