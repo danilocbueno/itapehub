@@ -1,5 +1,29 @@
 [
     {
+        "id": "13aaefdd18c9e110",
+        "source": "prefeitura",
+        "url": "https://www.itapetininga.sp.gov.br/noticia/11123/emef-prof-selma-neli-pranches-de-oliveira-realiza-formatura/",
+        "title": "EMEF Prof.ª” Selma Neli Pranches de Oliveira” realiza Formatura",
+        "summary": "No último dia 04 de dezembro foi realizada a cerimônia de formatura dos alunos do 5º ano da EMEF “Prof.ª Selma Neli Pranches de Oliveira”, no Jardim Bela Vista, celebrando o encerramento de uma importante etapa da trajetória escolar dos…",
+        "image": "https://www.itapetininga.sp.gov.br/admin/globalarq/noticia/noticia/651_366/b6320903f57b9b24619a4f0aad212cf7.webp",
+        "published_at": "2026-12-11T12:16:04-03:00",
+        "collected_at": "2026-12-11T12:16:04-03:00",
+        "cluster": "13aaefdd18c9e110",
+        "hidden": false
+    },
+    {
+        "id": "b527cd9251ccdab8",
+        "source": "g1",
+        "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/11/pedagio-eletronico-cobrado-dia-1o-de-janeiro-em-sorocaba-e-itapetininga.ghtml",
+        "title": "Pedágio eletrônico começa a ser cobrado dia 1º de janeiro em cinco pontos das regiões de Sorocaba e Itapetininga",
+        "summary": "Segundo a concessionária Motiva Sorocabana, todos os equipamentos já estão instalados e funcionam atualmente apenas para monitoramento de tráfego, sem cobrança aos motoristas. Pórticos da SP-79 foram instalados em Votorantim e Piedade…",
+        "image": "https://s2-g1.glbimg.com/2I7Qt5DTrQv0BXteJNcDGZ8aXug=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/J/K/jdUoHyT7G1b423TQvVAg/image001.png",
+        "published_at": "2026-12-11T10:00:29-03:00",
+        "collected_at": "2026-12-11T12:16:04-03:00",
+        "cluster": "b527cd9251ccdab8",
+        "hidden": false
+    },
+    {
         "id": "11e2840d93fd6a41",
         "source": "ola",
         "url": "https://olaitapetininga.com.br/educacao/professor-de-itapetininga-conquista-medalha-de-ouro-por-projeto-de-matematica-na-peixoto-gomide/",

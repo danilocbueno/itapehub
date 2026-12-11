@@ -1,0 +1,275 @@
+{
+    "date": "2026-12-10",
+    "attempts": 1,
+    "kind": "ia",
+    "article": {
+        "titulo": "Chuva causa alagamentos e desaloja moradores; PAT abre 405 vagas",
+        "linha_fina": "Dia em Itapetininga teve ainda professor premiado nacionalmente, encerramento de inscrições do Mãos à Obra e proposta de privatização do lixo.",
+        "lide": "O transbordamento de ribeirão e pontos de alagamento causaram estragos e desalojaram moradores em Itapetininga. O dia também foi marcado pela divulgação de novas vagas de emprego e pelo destaque nacional de um professor da rede estadual.",
+        "blocos": [
+            {
+                "intertitulo": "Chuvas e alagamentos",
+                "paragrafos": [
+                    "O transbordamento do Ribeirão Ponte Alta provocou alagamentos na Rua Pilar do Sul e atingiu imóveis em Itapetininga, desalojando moradores após chuvas intensas. De acordo com a SP Águas, foram registrados 48 milímetros de chuva nas últimas 24 horas.",
+                    "A tempestade também causou acúmulo de água na Rodovia Antônio Romano Schincariol, onde uma carreta carregada de argamassa tombou após o motorista perder o controle. Não houve registro de feridos."
+                ],
+                "noticias": [
+                    "n6",
+                    "n11",
+                    "n14",
+                    "n15",
+                    "n16",
+                    "n17",
+                    "n18",
+                    "n19"
+                ]
+            },
+            {
+                "intertitulo": "Emprego e capacitação",
+                "paragrafos": [
+                    "O Posto de Atendimento ao Trabalhador de Itapetininga disponibiliza 405 vagas de emprego para esta sexta-feira (11), com oportunidades para candidatos com ou sem experiência, estagiários e jovens aprendizes.",
+                    "Também terminou nesta quinta-feira (10) o prazo para inscrição no programa Mãos à Obra, que oferece 80 vagas para bolsistas na área de zeladoria e manutenção."
+                ],
+                "noticias": [
+                    "n1",
+                    "n13"
+                ]
+            },
+            {
+                "intertitulo": "Destaque na educação",
+                "paragrafos": [
+                    "O professor Raphael Felipe dos Santos, da Escola Estadual Peixoto Gomide, conquistou medalha de ouro na Olimpíada de Matemática. Com o resultado, o docente ficou entre os 20 melhores professores da disciplina no Brasil e foi contemplado com intercâmbio na China."
+                ],
+                "noticias": [
+                    "n2",
+                    "n3"
+                ]
+            },
+            {
+                "intertitulo": "Gestão e serviços",
+                "paragrafos": [
+                    "A Prefeitura de Itapetininga iniciou avaliações para privatizar os serviços de limpeza urbana e a gestão de resíduos sólidos no município.",
+                    "Em balanço divulgado, a Ouvidoria Municipal do SUS informou ter recebido 384 reclamações de usuários ao longo de 2025."
+                ],
+                "noticias": [
+                    "n7",
+                    "n8"
+                ]
+            }
+        ]
+    },
+    "news": [
+        {
+            "id": "n1",
+            "title": "PAT de Itapetininga oferece 405 vagas de emprego nesta sexta-feira",
+            "summary": "O Posto de Atendimento ao Trabalhador (PAT) de Itapetininga disponibiliza 405 vagas de emprego nesta sexta-feira, dia 11 de dezembro. As oportunidades são destinadas a candidatos com e sem experiência, jovens aprendizes, estagiários e…",
+            "url": "https://jornalpanoramico.com.br/noticias/pat-de-itapetininga-oferece-405-vagas-de-emprego-nesta-sexta-feira/",
+            "image": "https://assets.mktnaweb.com/accounts/2021/11/12/171464/pictures/7295/original_PAT%2011-12.png?1796923214",
+            "sources": [
+                "Panorâmico",
+                "Prefeitura"
+            ],
+            "time": "17:46"
+        },
+        {
+            "id": "n2",
+            "title": "Professor de Itapetininga conquista medalha de ouro por projeto de matemática na Peixoto Gomide",
+            "summary": "Raphael Felipe dos Santos está entre os 20 docentes premiados com oportunidade de intercâmbio na China",
+            "url": "https://olaitapetininga.com.br/educacao/professor-de-itapetininga-conquista-medalha-de-ouro-por-projeto-de-matematica-na-peixoto-gomide/",
+            "image": "https://olaitapetininga.com.br/wp-content/uploads/2026/12/Prof.-Raphael-Felipe-dos-Santos-CAPA.jpeg",
+            "sources": [
+                "Olá"
+            ],
+            "time": "23:09"
+        },
+        {
+            "id": "n3",
+            "title": "Professor de Matemática de Itapetininga está entre os 20 melhores do Brasil",
+            "summary": "O professor de Matemática de Itapetininga, Raphael Felipe dos Santos, da Escola Estadual Peixoto Gomide, está entre os 20 melhores professores de Matemática do Brasil. Ele conquistou a medalha de ouro na terceira edição da Olimpíada de…",
+            "url": "https://www.itapetininga.sp.gov.br/noticia/11122/professor-de-matematica-de-itapetininga-esta-entre-os-20-melhores-do-brasil/",
+            "image": "https://www.itapetininga.sp.gov.br/admin/globalarq/noticia/noticia/651_366/982fe8acbea9035ee4a71c5151a5bbd5.webp",
+            "sources": [
+                "Prefeitura"
+            ],
+            "time": "17:51"
+        },
+        {
+            "id": "n4",
+            "title": "Sarau de Natal: celebrando aprendizagens e fortalecendo vínculos",
+            "summary": "A EMEI “Prof.ª Lucila Piedade Weiss”, na Vila São José, realizou o Sarau de Natal, proporcionando às crianças e famílias um momento especial de integração, alegria e celebração, no último do 7 de dezembro.",
+            "url": "https://www.itapetininga.sp.gov.br/noticia/11121/sarau-de-natal-celebrando-aprendizagens-e-fortalecendo-vinculos/",
+            "image": "https://www.itapetininga.sp.gov.br/admin/globalarq/noticia/noticia/651_366/2cd4eca681e4e6c04412fc63a0c6df07.webp",
+            "sources": [
+                "Prefeitura"
+            ],
+            "time": "17:51"
+        },
+        {
+            "id": "n5",
+            "title": "Atividades esportivas serão realizadas neste sábado, dia 12, em Itapetininga",
+            "summary": "A Prefeitura de Itapetininga, por meio da Secretaria de Esporte, Lazer e Juventude, divulga as atividades esportivas que serão realizadas neste sábado, dia 12.",
+            "url": "https://www.itapetininga.sp.gov.br/noticia/11119/atividades-esportivas-serao-realizadas-neste-sabado-dia-12-em-itapetininga/",
+            "image": "https://www.itapetininga.sp.gov.br/admin/globalarq/noticia/noticia/651_366/2e96968100e28d594b20d38ecc2fa34d.webp",
+            "sources": [
+                "Prefeitura"
+            ],
+            "time": "17:51"
+        },
+        {
+            "id": "n6",
+            "title": "Coletor de recicláveis perde móveis e eletrodomésticos após ribeirão transbordar e alagar casas em Itapetininga: 'Desesperador'",
+            "summary": "Entre os moradores afetados, está Luzimário Pereira, que trabalha como coletor de recicláveis. À TV TEM, ele descreve o momento como desesperador. \"A água chegou a meio metro dentro de casa. Eu moro aqui há três anos e nunca chegou a esse…",
+            "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/10/coletor-de-reciclaveis-perde-moveis-e-eletrodomesticos-apos-ribeirao-transbordar-e-alagar-casas-em-itapetininga-desesperador.ghtml",
+            "image": "https://s2-g1.glbimg.com/TpBoez9qv2wlRApWkF55hPWnByU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/l/N/V2xsJ3RjmucFIEBbYeKg/vlcsnap-2026-12-10-15h35m51s254.png",
+            "sources": [
+                "g1"
+            ],
+            "time": "15:43"
+        },
+        {
+            "id": "n7",
+            "title": "Prefeitura de Itapetininga quer privatizar serviços de limpeza urbana e gestão do lixo",
+            "summary": "A Prefeitura de Itapetininga quer privatizar serviços de limpeza urbana e manejo de resíduos sólidos (lixo) na cidade. Para avaliar a possibilidade do modelo, a...",
+            "url": "https://correiodeitapetininga.com.br/noticia/80948/prefeitura-de-itapetininga-quer-privatizar-servicos-de-limpeza-urbana-e-gestao-do-lixo",
+            "image": "https://correiodeitapetininga.com.br/api/share-image/report/80948?v=Banner_8e3eaa51-bf64-4d48-ae87-89a3adb9c90a_20261210180256.jpg",
+            "sources": [
+                "Correio"
+            ],
+            "time": "14:58"
+        },
+        {
+            "id": "n8",
+            "title": "SUS de Itapetininga recebeu 384 reclamações em 2025",
+            "summary": "A Ouvidoria Municipal do Sistema Único de Saúde (SUS) de Itapetininga recebeu quase 400 reclamações em 2025. Ao longo do ano, foram 384 queixas registradas, o e...",
+            "url": "https://correiodeitapetininga.com.br/noticia/80947/sus-de-itapetininga-recebeu-384-reclamacoes-em-2025",
+            "image": "https://correiodeitapetininga.com.br/api/share-image/report/80947?v=Banner_b13dc0b2-4d57-4b3f-b4c8-8801913e76c2_20261210175509.jpg",
+            "sources": [
+                "Correio"
+            ],
+            "time": "14:50"
+        },
+        {
+            "id": "n9",
+            "title": "Lombadas continuam fora do padrão",
+            "summary": "No Correio há 20 anos",
+            "url": "https://correiodeitapetininga.com.br/noticia/80946/lombadas-continuam-fora-do-padrao",
+            "image": "https://correiodeitapetininga.com.br/api/share-image/report/80946?v=Banner_b9a884f2-8b19-4ec5-aea8-42e99b9289a6_20261210174921.jpg",
+            "sources": [
+                "Correio"
+            ],
+            "time": "14:48"
+        },
+        {
+            "id": "n10",
+            "title": "Itapetininga abre inscrições para Festival de Xadrez com categorias para diversas idades",
+            "summary": "Itapetininga recebe no próximo sábado, dia 12, o Festival de Xadrez 2026, e as inscrições para a competição já estão abertas. O evento é gratuito e será realiza...",
+            "url": "https://correiodeitapetininga.com.br/noticia/80945/itapetininga-abre-inscricoes-para-festival-de-xadrez-com-categorias-para-diversas-idades",
+            "image": "https://correiodeitapetininga.com.br/api/share-image/report/80945?v=Banner_2edb73d3-dd55-471a-a4e9-98675b820268_20261210164235.jpg",
+            "sources": [
+                "Correio"
+            ],
+            "time": "13:34"
+        },
+        {
+            "id": "n11",
+            "title": "Tempestade causa transbordamento de ribeirão e deixa seis famílias desalojadas em Itapetininga",
+            "summary": "Segundo a SP Águas, foram registrados 48 milímetros de chuva na cidade nas últimas 24 horas. O Ribeirão Ponte Alta transbordou e alagou pontos da Rua Pilar do Sul, fazendo com que 13 pessoas fossem obrigadas a deixar as casas onde vivem…",
+            "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/10/tempestade-causa-transbordamento-de-ribeirao-e-deixa-seis-familias-desalojadas-em-itapetininga.ghtml",
+            "image": "https://s2-g1.glbimg.com/XjRaTMD-9bYEJ9AP-sp6DEUrmuo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/y/S/t21nqtRDmSIARGII1Teg/bdc-rede-101226-frame-41516.jpeg",
+            "sources": [
+                "g1"
+            ],
+            "time": "13:16"
+        },
+        {
+            "id": "n12",
+            "title": "Programa Telescópio aborda saúde otorrinolaringológica",
+            "summary": "Médico otorrinolaringologista participa de edição do programa da TV Itapê para discutir cuidados com a saúde.",
+            "url": "https://itapehub.com/programas/telescopio/2026-12-10-medico-otorrinolaringologista-dr-jose-otavio-vasques-ayres/",
+            "image": "https://i.ytimg.com/vi/jbResAOVO_0/hqdefault.jpg",
+            "sources": [
+                "TV Itapê · Telescópio"
+            ],
+            "time": "13:10"
+        },
+        {
+            "id": "n13",
+            "title": "Prazo para inscrição no programa Mãos à Obra termina nesta quinta",
+            "summary": "Programa oferece 80 vagas para bolsistas na área de zeladoria e manutenção na cidade de Itapetininga.",
+            "url": "https://itapehub.com/programas/jornal-do-meio-dia/2026-12-10/",
+            "image": "https://i.ytimg.com/vi/vN0DPI4tClQ/hqdefault.jpg",
+            "sources": [
+                "Rádio Super Difusora · Jornal do Meio-Dia"
+            ],
+            "time": "12:58"
+        },
+        {
+            "id": "n14",
+            "title": "Alerta laranja para chuvas fortes segue até esta quinta-feira em Sorocaba, Jundiaí e Itapeva",
+            "summary": "Defesa Civil prevê novas pancadas fortes após uma semana de chuva. Em Itapetininga, cinco imóveis foram alagados e seis pessoas precisaram deixar as casas",
+            "url": "https://www.tvsmais.com.br/alerta-laranja-para-chuvas-fortes-segue-ate-esta-quinta-feira-em-sorocaba-jundiai-e-itapeva/",
+            "image": "https://www.tvsmais.com.br/wp-content/uploads/2026/12/TVS-SBT-NOTICIAS-2026-12-10T121512.279.jpg",
+            "sources": [
+                "TVS+"
+            ],
+            "time": "12:53"
+        },
+        {
+            "id": "n15",
+            "title": "Chuva provoca alagamentos em rodovia e cinco imóveis em Itapetininga",
+            "summary": "Seis pessoas precisaram deixar suas casas e foram encaminhadas para residências de familiares; não houve registro de feridos. A chuva registrada na quarta-feira, 09 de dezembro, provocou alagamentos na Rodovia Antônio Romano Schincariol…",
+            "url": "https://jornalpanoramico.com.br/chuva-provoca-alagamentos-em-rodovia-e-cinco-imoveis-em-itapetininga/",
+            "image": "https://jornalpanoramico.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-10-at-09.57.13.jpeg",
+            "sources": [
+                "Panorâmico"
+            ],
+            "time": "11:28"
+        },
+        {
+            "id": "n16",
+            "title": "Chuva provoca alagamentos em rodovia e cinco imóveis em Itapetininga",
+            "summary": "Seis pessoas precisaram deixar suas casas e foram encaminhadas para residências de familiares; não houve registro de feridos. A chuva registrada na quarta-feira, 09 de dezembro, provocou alagamentos na Rodovia Antônio Romano Schincariol…",
+            "url": "https://jornalpanoramico.com.br/noticias/chuva-provoca-alagamentos-em-rodovia-e-cinco-imoveis-em-itapetininga/",
+            "image": "https://jornalpanoramico.com.br/wp-content/uploads/2026/12/Sem-nome-Site-3.png",
+            "sources": [
+                "Panorâmico"
+            ],
+            "time": "11:28"
+        },
+        {
+            "id": "n17",
+            "title": "Carretas com bovinos e argamassa tombam em rodovias do interior de SP durante chuvas",
+            "summary": "Duas carretas tombaram em rodovias no interior de SP entre quarta-feira (9) e quinta-feira (10). Um dos acidentes foi registrado em Bernardino de Campos (SP), com um veículo que transportava bovinos. Já o outro ocorreu em Itapetininga…",
+            "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/10/carretas-com-bovinos-e-argamassa-tombam-em-rodovias-do-interior-de-sp-durante-chuvas.ghtml",
+            "image": "https://s2-g1.glbimg.com/viGrFwZXfBRphTTCP37Db53ybvY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/d/M/QrYzAbQbWnCBKGwhrn4A/befunky-collage.jpg",
+            "sources": [
+                "g1"
+            ],
+            "time": "09:30"
+        },
+        {
+            "id": "n18",
+            "title": "Carreta carregada com argamassa tomba após trecho alagado em Itapetininga",
+            "summary": "Motorista perdeu o controle ao passar por ponto com água acumulada",
+            "url": "https://www.tvsmais.com.br/carreta-carregada-com-argamassa-tomba-apos-trecho-alagado-em-itapetininga/",
+            "image": "https://www.tvsmais.com.br/wp-content/uploads/2026/12/TVS-SBT-NOTICIAS-1-7.png",
+            "sources": [
+                "TVS+"
+            ],
+            "time": "08:14"
+        },
+        {
+            "id": "n19",
+            "title": "Chuva alaga cinco imóveis e deixa seis pessoas desalojadas em Itapetininga",
+            "summary": "Temporal também provocou alagamento em rodovia",
+            "url": "https://www.tvsmais.com.br/chuva-alaga-cinco-imoveis-e-deixa-seis-pessoas-desalojadas-em-itapetininga/",
+            "image": "https://www.tvsmais.com.br/wp-content/uploads/2026/12/TVS-SBT-NOTICIAS-21.png",
+            "sources": [
+                "TVS+"
+            ],
+            "time": "07:43"
+        }
+    ],
+    "written_by": "gemini:gemini-3.8-flash",
+    "written_at": "2026-12-11T12:17:16-03:00"
+}
