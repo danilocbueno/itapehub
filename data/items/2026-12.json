@@ -1,5 +1,65 @@
 [
     {
+        "id": "b1f8ec57381fec5c",
+        "source": "prefeitura",
+        "url": "https://www.itapetininga.sp.gov.br/noticia/11126/fundo-social-de-itapetininga-realiza-entrega-de-brinquedos-neste-sabado-12-em-itapetininga/",
+        "title": "Fundo Social de Itapetininga realiza entrega de brinquedos neste sábado (12) em Itapetininga",
+        "summary": "O “Natal Encantado”, campanha desenvolvida anualmente pela Prefeitura de Itapetininga com a articulação do Fundo Social de Solidariedade, realiza neste sábado, dia 12, a entrega de brinquedos às crianças de oito bairros da cidade.",
+        "image": "https://www.itapetininga.sp.gov.br/admin/globalarq/noticia/noticia/651_366/e05736a8c2bcbade245e6a7361afccdc.webp",
+        "published_at": "2026-12-11T18:56:32-03:00",
+        "collected_at": "2026-12-11T18:56:32-03:00",
+        "cluster": "b1f8ec57381fec5c",
+        "hidden": false
+    },
+    {
+        "id": "a34a711e28baf14a",
+        "source": "prefeitura",
+        "url": "https://www.itapetininga.sp.gov.br/noticia/11125/emei-prof-angelina-turelli-vieira-realiza-cantata-de-natal/",
+        "title": "EMEI “Prof.ª Angelina Turelli Vieira” realiza Cantata de Natal",
+        "summary": "Na manhã do dia 05 de dezembro, a EMEI “Prof.ª Angelina Turelli Vieira” viveu momentos de muita emoção e encanto com a realização de sua Cantata de Natal. Cada turma apresentou uma linda canção natalina aos familiares e convidados…",
+        "image": "https://www.itapetininga.sp.gov.br/admin/globalarq/noticia/noticia/651_366/4ab1e72e1b81c4ac51f0af0e668fbf52.webp",
+        "published_at": "2026-12-11T18:56:32-03:00",
+        "collected_at": "2026-12-11T18:56:32-03:00",
+        "cluster": "a34a711e28baf14a",
+        "hidden": false
+    },
+    {
+        "id": "0c3cbe72430d9ef6",
+        "source": "prefeitura",
+        "url": "https://www.itapetininga.sp.gov.br/noticia/11124/pat-de-itapetininga-tem-406-vagas-de-emprego-na-proxima-segunda-feira-14-de-dezembro/",
+        "title": "PAT de Itapetininga tem 406 vagas de emprego na próxima segunda-feira, 14 de dezembro",
+        "summary": "O Posto de Atendimento ao Trabalhador (PAT) de Itapetininga oferece na próxima segunda-feira, dia 14 de dezembro, 406 vagas de emprego.",
+        "image": "https://www.itapetininga.sp.gov.br/admin/globalarq/noticia/noticia/651_366/e644d2ba32e7fde9e9f58744c10f3b68.webp",
+        "published_at": "2026-12-11T18:56:32-03:00",
+        "collected_at": "2026-12-11T18:56:32-03:00",
+        "cluster": "0c3cbe72430d9ef6",
+        "hidden": false
+    },
+    {
+        "id": "557b36a0a1480c75",
+        "source": "jornal",
+        "url": "https://www.jornaldeitapetininga.com.br/noticias/cybelar-reinaugura--loja-em-itapetininga",
+        "title": "Cybelar reinaugura loja em Itapetininga",
+        "summary": "A Cybelar reinaugurou sua loja em Itapetininga nesta sexta-feira (11). A unidade está localizada na Rua Campos Salles, nº 510, no Centro da cidade. A loja conta com uma variedade de produtos, incluindo móveis, eletrodomésticos…",
+        "image": "https://www.jornaldeitapetininga.com.br/arquivos_personalizados/uploads/noticias/fotos/cybelar-reinaugura--loja-em-itapetininga-2c9add9efd.jpg",
+        "published_at": "2026-12-11T18:43:08-03:00",
+        "collected_at": "2026-12-11T18:56:32-03:00",
+        "cluster": "557b36a0a1480c75",
+        "hidden": false
+    },
+    {
+        "id": "4889a4981c1b6679",
+        "source": "g1",
+        "url": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/11/temporais-e-chuva-intensa-podem-atingir-o-interior-de-sp-durante-o-fim-de-semana-alerta-defesa-civil.ghtml",
+        "title": "Temporais e chuva intensa podem atingir o interior de SP durante o fim de semana, alerta Defesa Civil",
+        "summary": "Temporais e chuva intensa podem atingir o interior de SP durante o fim de semana, conforme comunicado divulgado pela Defesa Civil estadual. A previsão indica que as regiões de Presidente Prudente, Araçatuba e Sorocaba podem ser as mais…",
+        "image": "https://s2-g1.glbimg.com/6AwIwm5tSq-2bFQdh40CWhTq47c=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/i/N/OPTuwVT8KgCJgna8D47w/whatsapp-image-2026-12-02-at-14.01.58.jpeg",
+        "published_at": "2026-12-11T15:00:11-03:00",
+        "collected_at": "2026-12-11T18:56:32-03:00",
+        "cluster": "4889a4981c1b6679",
+        "hidden": false
+    },
+    {
         "id": "13aaefdd18c9e110",
         "source": "prefeitura",
         "url": "https://www.itapetininga.sp.gov.br/noticia/11123/emef-prof-selma-neli-pranches-de-oliveira-realiza-formatura/",

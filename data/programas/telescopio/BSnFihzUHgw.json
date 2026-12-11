@@ -1,0 +1,48 @@
+{
+    "program": "telescopio",
+    "video": "BSnFihzUHgw",
+    "title": "Telescópio - 11/12/2026 - Atletas de Itapetininga se preparam para a São Silvestre",
+    "topic": "Atletas de Itapetininga se preparam para a São Silvestre",
+    "date": "2026-12-11",
+    "seconds": 4827,
+    "found_at": "2026-12-11T18:56:44-03:00",
+    "attempts": 1,
+    "article": {
+        "titulo": "Atletas de Itapetininga se preparam para a Corrida de São Silvestre",
+        "linha_fina": "Assunto foi destaque no programa Telescópio, da TV Itapê, transmitido nesta sexta-feira.",
+        "lide": "No programa Telescópio, da TV Itapê, foi abordada a preparação de atletas de Itapetininga para a Corrida de São Silvestre. A edição foi ao ar no programa de sexta-feira (11). O tema destacou a rotina e a expectativa dos competidores locais.",
+        "blocos": [
+            {
+                "intertitulo": "Preparação para a prova",
+                "paragrafos": [
+                    "O programa Telescópio destacou a rotina de treinos dos atletas de Itapetininga que participam da Corrida de São Silvestre.",
+                    "A edição abordou as expectativas e os preparativos dos competidores locais para o evento esportivo."
+                ]
+            },
+            {
+                "intertitulo": "Esportistas locais",
+                "paragrafos": [
+                    "Durante a atração da TV Itapê, foram apresentados detalhes sobre o envolvimento dos esportistas da cidade com a competição.",
+                    "O assunto evidenciou a participação de representantes de Itapetininga na tradicional prova."
+                ]
+            }
+        ],
+        "fechamento": "",
+        "participantes": [
+            {
+                "nome": "",
+                "papel": "Apresentador"
+            }
+        ],
+        "momentos": [
+            {
+                "inicio": "00:00",
+                "segundos": 0,
+                "assunto": "Atletas de Itapetininga se preparam para a São Silvestre"
+            }
+        ],
+        "omitidos": []
+    },
+    "written_by": "gemini:gemini-3.5-flash-lite agentic",
+    "written_at": "2026-12-11T18:56:44-03:00"
+}

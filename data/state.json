@@ -1,16 +1,16 @@
 {
     "sources": {
         "camara": {
-            "last_success": "2026-12-11T12:16:04-03:00",
+            "last_success": "2026-12-11T18:56:32-03:00",
             "last_count": 10,
             "etag": null,
-            "last_modified": "Fri, 11 Dec 2026 15:16:00 GMT",
+            "last_modified": "Fri, 11 Dec 2026 21:56:27 GMT",
             "errors": 0,
             "last_error": null,
             "last_new_at": "2026-11-27T16:29:18-03:00"
         },
         "correio": {
-            "last_success": "2026-12-11T12:16:04-03:00",
+            "last_success": "2026-12-11T18:56:32-03:00",
             "last_count": 25,
             "etag": null,
             "last_modified": null,
@@ -20,7 +20,7 @@
             "last_error_at": "2026-11-03T09:46:59-03:00"
         },
         "folha": {
-            "last_success": "2026-12-11T12:16:04-03:00",
+            "last_success": "2026-12-11T18:56:32-03:00",
             "last_count": 3,
             "etag": null,
             "last_modified": null,
@@ -29,27 +29,27 @@
             "last_error_at": "2026-12-04T16:05:03-03:00"
         },
         "g1": {
-            "last_success": "2026-12-11T12:16:04-03:00",
+            "last_success": "2026-12-11T18:56:32-03:00",
             "last_count": 100,
-            "etag": "\"0d9ec3da55dc08beebfb426bc3c08479932eb663\"",
+            "etag": "\"a4e70121639c32e8b801a14b509b26d85b99f0f1\"",
             "last_modified": null,
             "errors": 0,
             "last_error": null,
-            "last_new_at": "2026-12-11T12:16:04-03:00",
+            "last_new_at": "2026-12-11T18:56:32-03:00",
             "last_error_at": "2026-12-04T02:56:01-03:00"
         },
         "jornal": {
-            "last_success": "2026-12-11T12:16:04-03:00",
+            "last_success": "2026-12-11T18:56:32-03:00",
             "last_count": 50,
             "etag": null,
             "last_modified": null,
             "errors": 0,
             "last_error": null,
-            "last_new_at": "2026-12-09T15:56:13-03:00",
+            "last_new_at": "2026-12-11T18:56:32-03:00",
             "last_error_at": "2026-12-08T18:57:06-03:00"
         },
         "ola": {
-            "last_success": "2026-12-11T12:16:04-03:00",
+            "last_success": "2026-12-11T18:56:32-03:00",
             "last_count": 50,
             "etag": "W/\"e94da16100f4dace5514fc2b8027f773\"",
             "last_modified": null,
@@ -58,7 +58,7 @@
             "last_new_at": "2026-12-11T00:30:50-03:00"
         },
         "panoramico": {
-            "last_success": "2026-12-11T12:16:04-03:00",
+            "last_success": "2026-12-11T18:56:32-03:00",
             "last_count": 10,
             "etag": "W/\"a0a1a48863551babf3e5304dfe6688df\"",
             "last_modified": "Thu, 10 Dec 2026 21:12:50 GMT",
@@ -67,27 +67,27 @@
             "last_new_at": "2026-12-10T17:51:18-03:00"
         },
         "prefeitura": {
-            "last_success": "2026-12-11T12:16:04-03:00",
+            "last_success": "2026-12-11T18:56:32-03:00",
             "last_count": 7,
             "etag": null,
             "last_modified": null,
             "errors": 0,
             "last_error": null,
-            "last_new_at": "2026-12-11T12:16:04-03:00",
+            "last_new_at": "2026-12-11T18:56:32-03:00",
             "last_error_at": "2026-12-04T16:05:03-03:00"
         },
         "tvsmais": {
-            "last_success": "2026-12-11T12:16:04-03:00",
+            "last_success": "2026-12-11T18:56:32-03:00",
             "last_count": 10,
             "etag": null,
-            "last_modified": "Fri, 11 Dec 2026 14:07:08 GMT",
+            "last_modified": "Fri, 11 Dec 2026 21:01:47 GMT",
             "errors": 0,
             "last_error": null,
             "last_new_at": "2026-12-10T17:51:18-03:00",
             "last_error_at": "2026-11-29T04:36:12-03:00"
         },
         "xeh": {
-            "last_success": "2026-12-11T12:16:04-03:00",
+            "last_success": "2026-12-11T18:56:32-03:00",
             "last_count": 10,
             "etag": null,
             "last_modified": "Tue, 03 Nov 2026 20:55:17 GMT",
