@@ -5,5 +5,36 @@
     "topic": "",
     "date": "2026-12-11",
     "seconds": 3565,
-    "found_at": "2026-12-11T18:56:44-03:00"
+    "found_at": "2026-12-11T18:56:44-03:00",
+    "attempts": 1,
+    "article": {
+        "titulo": "Rádio Super Difusora transmite edição do Jornal do Meio-Dia",
+        "linha_fina": "Programa foi levado ao ar pela emissora nesta sexta-feira.",
+        "lide": "No programa de sexta-feira (11), o Jornal do Meio-Dia, da Rádio Super Difusora, levou informações ao ar.",
+        "blocos": [
+            {
+                "intertitulo": "Transmissão",
+                "paragrafos": [
+                    "A edição foi transmitida ao vivo pela emissora de rádio."
+                ]
+            }
+        ],
+        "fechamento": "",
+        "participantes": [
+            {
+                "nome": "",
+                "papel": "apresentador"
+            }
+        ],
+        "momentos": [
+            {
+                "inicio": "00:00",
+                "segundos": 0,
+                "assunto": "Transmissão do programa"
+            }
+        ],
+        "omitidos": []
+    },
+    "written_by": "gemini:gemini-3.5-flash-lite agentic",
+    "written_at": "2026-12-12T00:24:02-03:00"
 }
