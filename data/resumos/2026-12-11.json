@@ -1,0 +1,146 @@
+{
+    "date": "2026-12-11",
+    "attempts": 1,
+    "kind": "ia",
+    "article": {
+        "titulo": "Defesa Civil alerta para temporais no fim de semana; pedágio eletrônico terá cobrança na região",
+        "linha_fina": "PAT oferece 406 vagas de emprego, Fundo Social entrega brinquedos e comércio ganha reinauguração.",
+        "lide": "A Defesa Civil emitiu alerta para temporais e chuva intensa no interior paulista durante o fim de semana. Na região, o pedágio eletrônico começa a ser cobrado a partir de janeiro.",
+        "blocos": [
+            {
+                "intertitulo": "Clima e Rodovias",
+                "paragrafos": [
+                    "A Defesa Civil estadual emitiu um alerta para temporais e chuva intensa que podem atingir o interior de São Paulo durante o fim de semana, incluindo a região de Sorocaba.",
+                    "A partir de 1º de janeiro, o pedágio eletrônico começa a ser cobrado em cinco pontos das regiões de Sorocaba e Itapetininga, com pórticos na SP-79."
+                ],
+                "noticias": [
+                    "n5",
+                    "n9"
+                ]
+            },
+            {
+                "intertitulo": "Empregos e Comércio",
+                "paragrafos": [
+                    "O Posto de Atendimento ao Trabalhador (PAT) de Itapetininga oferece 406 vagas de emprego na próxima segunda-feira, dia 14 de dezembro.",
+                    "Nesta sexta-feira (11), a cidade registrou a reinauguração de uma loja da Cybelar localizada no Centro."
+                ],
+                "noticias": [
+                    "n3",
+                    "n4"
+                ]
+            },
+            {
+                "intertitulo": "Ação Social",
+                "paragrafos": [
+                    "O Fundo Social de Solidariedade realiza neste sábado (12) a entrega de brinquedos a crianças de oito bairros de Itapetininga, por meio da campanha Natal Encantado."
+                ],
+                "noticias": [
+                    "n1"
+                ]
+            }
+        ]
+    },
+    "news": [
+        {
+            "id": "n1",
+            "title": "Fundo Social de Itapetininga realiza entrega de brinquedos neste sábado (12) em Itapetininga",
+            "summary": "O “Natal Encantado”, campanha desenvolvida anualmente pela Prefeitura de Itapetininga com a articulação do Fundo Social de Solidariedade, realiza neste sábado, dia 12, a entrega de brinquedos às crianças de oito bairros da cidade.",
+            "url": "https://www.itapetininga.sp.gov.br/noticia/11126/fundo-social-de-itapetininga-realiza-entrega-de-brinquedos-neste-sabado-12-em-itapetininga/",
+            "image": "https://www.itapetininga.sp.gov.br/admin/globalarq/noticia/noticia/651_366/e05736a8c2bcbade245e6a7361afccdc.webp",
+            "sources": [
+                "Prefeitura"
+            ],
+            "time": "18:56"
+        },
+        {
+            "id": "n2",
+            "title": "EMEI “Prof.ª Angelina Turelli Vieira” realiza Cantata de Natal",
+            "summary": "Na manhã do dia 05 de dezembro, a EMEI “Prof.ª Angelina Turelli Vieira” viveu momentos de muita emoção e encanto com a realização de sua Cantata de Natal. Cada turma apresentou uma linda canção natalina aos familiares e convidados…",
+            "url": "https://www.itapetininga.sp.gov.br/noticia/11125/emei-prof-angelina-turelli-vieira-realiza-cantata-de-natal/",
+            "image": "https://www.itapetininga.sp.gov.br/admin/globalarq/noticia/noticia/651_366/4ab1e72e1b81c4ac51f0af0e668fbf52.webp",
+            "sources": [
+                "Prefeitura"
+            ],
+            "time": "18:56"
+        },
+        {
+            "id": "n3",
+            "title": "PAT de Itapetininga tem 406 vagas de emprego na próxima segunda-feira, 14 de dezembro",
+            "summary": "O Posto de Atendimento ao Trabalhador (PAT) de Itapetininga oferece na próxima segunda-feira, dia 14 de dezembro, 406 vagas de emprego.",
+            "url": "https://www.itapetininga.sp.gov.br/noticia/11124/pat-de-itapetininga-tem-406-vagas-de-emprego-na-proxima-segunda-feira-14-de-dezembro/",
+            "image": "https://www.itapetininga.sp.gov.br/admin/globalarq/noticia/noticia/651_366/e644d2ba32e7fde9e9f58744c10f3b68.webp",
+            "sources": [
+                "Prefeitura"
+            ],
+            "time": "18:56"
+        },
+        {
+            "id": "n4",
+            "title": "Cybelar reinaugura loja em Itapetininga",
+            "summary": "A Cybelar reinaugurou sua loja em Itapetininga nesta sexta-feira (11). A unidade está localizada na Rua Campos Salles, nº 510, no Centro da cidade. A loja conta com uma variedade de produtos, incluindo móveis, eletrodomésticos…",
+            "url": "https://www.jornaldeitapetininga.com.br/noticias/cybelar-reinaugura--loja-em-itapetininga",
+            "image": "https://www.jornaldeitapetininga.com.br/arquivos_personalizados/uploads/noticias/fotos/cybelar-reinaugura--loja-em-itapetininga-2c9add9efd.jpg",
+            "sources": [
+                "Jornal"
+            ],
+            "time": "18:43"
+        },
+        {
+            "id": "n5",
+            "title": "Temporais e chuva intensa podem atingir o interior de SP durante o fim de semana, alerta Defesa Civil",
+            "summary": "Temporais e chuva intensa podem atingir o interior de SP durante o fim de semana, conforme comunicado divulgado pela Defesa Civil estadual. A previsão indica que as regiões de Presidente Prudente, Araçatuba e Sorocaba podem ser as mais…",
+            "url": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/11/temporais-e-chuva-intensa-podem-atingir-o-interior-de-sp-durante-o-fim-de-semana-alerta-defesa-civil.ghtml",
+            "image": "https://s2-g1.glbimg.com/6AwIwm5tSq-2bFQdh40CWhTq47c=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/i/N/OPTuwVT8KgCJgna8D47w/whatsapp-image-2026-12-02-at-14.01.58.jpeg",
+            "sources": [
+                "g1"
+            ],
+            "time": "15:00"
+        },
+        {
+            "id": "n6",
+            "title": "Atletas de Itapetininga se preparam para a Corrida de São Silvestre",
+            "summary": "Assunto foi destaque no programa Telescópio, da TV Itapê, transmitido nesta sexta-feira.",
+            "url": "https://itapehub.com/programas/telescopio/2026-12-11-atletas-de-itapetininga-se-preparam-para-a-sao-silvestre/",
+            "image": "https://i.ytimg.com/vi/BSnFihzUHgw/hqdefault.jpg",
+            "sources": [
+                "TV Itapê · Telescópio"
+            ],
+            "time": "13:20"
+        },
+        {
+            "id": "n7",
+            "title": "Rádio Super Difusora transmite edição do Jornal do Meio-Dia",
+            "summary": "Programa foi levado ao ar pela emissora nesta sexta-feira.",
+            "url": "https://itapehub.com/programas/jornal-do-meio-dia/2026-12-11/",
+            "image": "https://i.ytimg.com/vi/58GB7tNejDA/hqdefault.jpg",
+            "sources": [
+                "Rádio Super Difusora · Jornal do Meio-Dia"
+            ],
+            "time": "12:59"
+        },
+        {
+            "id": "n8",
+            "title": "EMEF Prof.ª” Selma Neli Pranches de Oliveira” realiza Formatura",
+            "summary": "No último dia 04 de dezembro foi realizada a cerimônia de formatura dos alunos do 5º ano da EMEF “Prof.ª Selma Neli Pranches de Oliveira”, no Jardim Bela Vista, celebrando o encerramento de uma importante etapa da trajetória escolar dos…",
+            "url": "https://www.itapetininga.sp.gov.br/noticia/11123/emef-prof-selma-neli-pranches-de-oliveira-realiza-formatura/",
+            "image": "https://www.itapetininga.sp.gov.br/admin/globalarq/noticia/noticia/651_366/b6320903f57b9b24619a4f0aad212cf7.webp",
+            "sources": [
+                "Prefeitura"
+            ],
+            "time": "12:16"
+        },
+        {
+            "id": "n9",
+            "title": "Pedágio eletrônico começa a ser cobrado dia 1º de janeiro em cinco pontos das regiões de Sorocaba e Itapetininga",
+            "summary": "Segundo a concessionária Motiva Sorocabana, todos os equipamentos já estão instalados e funcionam atualmente apenas para monitoramento de tráfego, sem cobrança aos motoristas. Pórticos da SP-79 foram instalados em Votorantim e Piedade…",
+            "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/11/pedagio-eletronico-cobrado-dia-1o-de-janeiro-em-sorocaba-e-itapetininga.ghtml",
+            "image": "https://s2-g1.glbimg.com/2I7Qt5DTrQv0BXteJNcDGZ8aXug=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/J/K/jdUoHyT7G1b423TQvVAg/image001.png",
+            "sources": [
+                "g1"
+            ],
+            "time": "10:00"
+        }
+    ],
+    "written_by": "gemini:gemini-3.5-flash-lite",
+    "written_at": "2026-12-12T11:53:13-03:00"
+}
