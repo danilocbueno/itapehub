@@ -1,5 +1,53 @@
 [
     {
+        "id": "ffb3946de26ae3ea",
+        "source": "g1",
+        "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/13/policial-rodoviario-e-atropelado-durante-atendimento-a-ocorrencia-na-raposo-tavares-em-itapetininga.ghtml",
+        "title": "Policial rodoviário é atropelado durante atendimento a ocorrência na Raposo Tavares em Itapetininga",
+        "summary": "Um policial militar rodoviário foi atropelado, na madrugada deste domingo (13), enquanto atendia uma ocorrência na Rodovia Raposo Tavares (SP-270), em Itapetininga (SP). O choque também deixou uma segunda vítima ferida. De acordo com a Via…",
+        "image": "https://s2-g1.glbimg.com/4T9NCDp_TRL1NZpCICoUMoPX65o=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/P/1/eAxZhAQVKYooG8RzdJbw/whatsapp-image-2026-12-13-at-11.56.43.jpeg",
+        "published_at": "2026-12-13T14:00:36-03:00",
+        "collected_at": "2026-12-13T16:55:00-03:00",
+        "cluster": "ffb3946de26ae3ea",
+        "hidden": false
+    },
+    {
+        "id": "c995d3acec25169e",
+        "source": "tvsmais",
+        "url": "https://www.tvsmais.com.br/policial-rodoviario-e-atropelado-por-carro-durante-atendimento-na-raposo-tavares-em-itapetininga/",
+        "title": "Policial rodoviário é atropelado por carro durante atendimento na Raposo Tavares, em Itapetininga",
+        "summary": "Carro perdeu o controle da direção, atingiu a barreira de concreto, atropelou o agente e bateu contra uma viatura da Polícia Rodoviária",
+        "image": "https://www.tvsmais.com.br/wp-content/uploads/2026/12/TVS-SBT-NOTICIAS-2026-12-13T133914.049.jpg",
+        "published_at": "2026-12-13T13:47:48-03:00",
+        "collected_at": "2026-12-13T16:55:00-03:00",
+        "cluster": "ffb3946de26ae3ea",
+        "hidden": false
+    },
+    {
+        "id": "466dd8f624e51c4c",
+        "source": "panoramico",
+        "url": "https://jornalpanoramico.com.br/noticias/parques-estaduais-da-regiao-de-itapetininga-tem-programacao-de-ferias-ate-fevereiro/",
+        "title": "Parques estaduais da região de Itapetininga têm programação de férias até fevereiro",
+        "summary": "Parques estaduais e Unidades de Conservação da região de Itapetininga (SP) oferecem atividades de férias entre dezembro de 2026 e fevereiro de 2027. A programação inclui trilhas, oficinas, ações educativas e observação da natureza em…",
+        "image": "https://jornalpanoramico.com.br/wp-content/uploads/2026/12/images.jpg",
+        "published_at": "2026-12-13T11:01:06-03:00",
+        "collected_at": "2026-12-13T16:55:00-03:00",
+        "cluster": "bd290e6260edd88e",
+        "hidden": false
+    },
+    {
+        "id": "6ccbfb8f81e015c1",
+        "source": "panoramico",
+        "url": "https://jornalpanoramico.com.br/noticias/pat-de-itapetininga-oferece-406-vagas-de-emprego-nesta-segunda-feira/",
+        "title": "PAT de Itapetininga oferece 406 vagas de emprego nesta segunda-feira",
+        "summary": "O Posto de Atendimento ao Trabalhador (PAT) de Itapetininga disponibiliza 406 vagas de emprego nesta segunda-feira, dia 14 de dezembro. As oportunidades são destinadas a candidatos com e sem experiência profissional, jovens aprendizes…",
+        "image": "https://assets.mktnaweb.com/accounts/2021/11/12/171464/pictures/7298/original_PAT%2014-12.png?1797009460",
+        "published_at": "2026-12-13T10:51:13-03:00",
+        "collected_at": "2026-12-13T16:55:00-03:00",
+        "cluster": "0c3cbe72430d9ef6",
+        "hidden": false
+    },
+    {
         "id": "bd290e6260edd88e",
         "source": "g1",
         "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/12/parques-estaduais-da-regiao-de-itapetininga-tem-programacao-especial-de-ferias-ate-fevereiro-veja-atracoes.ghtml",
