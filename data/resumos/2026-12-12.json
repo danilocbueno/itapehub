@@ -1,0 +1,56 @@
+{
+    "date": "2026-12-12",
+    "attempts": 1,
+    "kind": "ia",
+    "article": {
+        "titulo": "CDHU anuncia plantão de dívidas e parques da região iniciam programação de férias",
+        "linha_fina": "Mutuários podem renegociar débitos sem entrada em dezembro; parques estaduais preparam atrações especiais até fevereiro.",
+        "lide": "Neste sábado (12), a CDHU divulgou um plantão de renegociação de dívidas habitacionais em Itapetininga para dezembro. Em paralelo, os parques estaduais da região anunciaram uma programação especial de férias com diversas atrações.",
+        "blocos": [
+            {
+                "intertitulo": "Habitação e Serviços",
+                "paragrafos": [
+                    "A CDHU realiza um plantão de atendimento gratuito nos dias 15 e 16 de dezembro para a renegociação de dívidas habitacionais na cidade. O atendimento não exige agendamento prévio e oferece opções de acordo sem o pagamento de entrada."
+                ],
+                "noticias": [
+                    "n2"
+                ]
+            },
+            {
+                "intertitulo": "Lazer e Turismo",
+                "paragrafos": [
+                    "Os parques estaduais e unidades de conservação da região de Itapetininga contam com uma programação especial de férias entre dezembro de 2026 e fevereiro de 2027. Promovida pela Fundação Florestal, a agenda inclui atividades como trilhas e oficinas."
+                ],
+                "noticias": [
+                    "n1"
+                ]
+            }
+        ]
+    },
+    "news": [
+        {
+            "id": "n1",
+            "title": "Parques estaduais da região de Itapetininga têm programação especial de férias até fevereiro; veja atrações",
+            "summary": "Parques estaduais e Unidades de Conservação da região de Itapetininga (SP) contam com uma programação especial de férias entre dezembro de 2026 e fevereiro de 2027. A agenda, promovida pela Fundação Florestal, reúne trilhas, oficinas…",
+            "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/12/parques-estaduais-da-regiao-de-itapetininga-tem-programacao-especial-de-ferias-ate-fevereiro-veja-atracoes.ghtml",
+            "image": "https://s2-g1.glbimg.com/Nu-zq-0jXgUUTZAvoVdGmpMoPYE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Y/u/9rKufAQiicKhW7lztuBQ/whatsapp-image-2026-12-10-at-14.29.33.jpeg",
+            "sources": [
+                "g1"
+            ],
+            "time": "18:18"
+        },
+        {
+            "id": "n2",
+            "title": "CDHU faz plantão para renegociar dívidas habitacionais em Itapetininga",
+            "summary": "Atendimento gratuito será realizado nos dias 15 e 16 de dezembro, sem necessidade de agendamento; mutuários poderão consultar opções de negociação sem pagamento de entrada",
+            "url": "https://www.tvsmais.com.br/cdhu-faz-plantao-para-renegociar-dividas-habitacionais-em-itapetininga/",
+            "image": "https://www.tvsmais.com.br/wp-content/uploads/2026/12/TVS-SBT-NOTICIAS-2026-12-11T160927.831.jpg",
+            "sources": [
+                "TVS+"
+            ],
+            "time": "10:45"
+        }
+    ],
+    "written_by": "gemini:gemini-3.5-flash-lite",
+    "written_at": "2026-12-13T10:33:09-03:00"
+}
