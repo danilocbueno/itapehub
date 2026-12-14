@@ -1,5 +1,53 @@
 [
     {
+        "id": "f38d9dd15665b373",
+        "source": "prefeitura",
+        "url": "https://www.itapetininga.sp.gov.br/noticia/11127/prefeitura-de-itapetininga-mantem-monitoramento-diario-e-atendimento-as-familias-atingidas-pela-cheia-do-rio-itapetininga/",
+        "title": "Prefeitura de Itapetininga mantém monitoramento diário e atendimento às famílias atingidas pela cheia do Rio Itapetininga",
+        "summary": "A Prefeitura de Itapetininga, por meio da Coordenadoria Municipal de Proteção e Defesa Civil, continua realizando o monitoramento permanente e prestando atendimento às famílias da região rural do Rio Itapetininga, atingidas pelas…",
+        "image": "https://www.itapetininga.sp.gov.br/admin/globalarq/noticia/noticia/651_366/a0a95075ba9f615cb755e6522913f46d.webp",
+        "published_at": "2026-12-14T11:19:30-03:00",
+        "collected_at": "2026-12-14T11:19:30-03:00",
+        "cluster": "f38d9dd15665b373",
+        "hidden": false
+    },
+    {
+        "id": "3ccc8bebd1c6f796",
+        "source": "correio",
+        "url": "https://correiodeitapetininga.com.br/noticia/80950/capela-do-alto-abre-concurso-na-educacao",
+        "title": "Capela do Alto abre concurso na educação",
+        "summary": "A Prefeitura de Capela do Alto anunciou o edital n.º 001/2026 de concurso com o objetivo de preencher 16 vagas, entre imediatas e cadastro reserva. Os cargos di...",
+        "image": "https://correiodeitapetininga.com.br/api/share-image/report/80950?v=Banner_c126806e-8777-4194-9c15-6a9775b51a76_20261214133457.jpg",
+        "published_at": "2026-12-14T10:32:53-03:00",
+        "collected_at": "2026-12-14T11:19:30-03:00",
+        "cluster": "3ccc8bebd1c6f796",
+        "hidden": false
+    },
+    {
+        "id": "d57e0bd4a3c54450",
+        "source": "g1",
+        "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/14/homem-suspeito-de-aplicar-golpe-do-amor-em-app-e-reconhecido-por-mais-vitimas-apos-reportagem-mudei-minha-vida.ghtml",
+        "title": "Homem suspeito de aplicar 'golpe do amor' em app é reconhecido por mais vítimas após reportagem: 'Mudei minha vida'",
+        "summary": "Um homem de 28 anos, suspeito de aplicar o chamado \"golpe do amor\" por meio de aplicativos de relacionamento, foi reconhecido por mais vítimas após a publicação de uma reportagem no g1 sobre o caso, em 23 de novembro deste ano…",
+        "image": "https://s2-g1.glbimg.com/C0TwTthyJAMEP4u5dm9XsiVm64w=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/h/D/lgjVrMRum6Rccxdajo2w/imagem.jpg",
+        "published_at": "2026-12-14T07:15:04-03:00",
+        "collected_at": "2026-12-14T11:19:30-03:00",
+        "cluster": "d57e0bd4a3c54450",
+        "hidden": false
+    },
+    {
+        "id": "cbf7b61a9250f91c",
+        "source": "jornal",
+        "url": "https://www.jornaldeitapetininga.com.br/noticias/nota-de-falecimento-daniele-aparecida-clemente-dos-santos",
+        "title": "Nota de falecimento: Daniele Aparecida Clemente dos Santos",
+        "summary": "Daniele Aparecida Clemente dos Santos, de 40 anos, faleceu no último domingo, 13 de dezembro de 2026, às 16h39, em Itapetininga. Solteira, Daniele era filha de Reinaldo Martins dos Santos e Cleide Regina Clemente dos Santos. Não deixa…",
+        "image": "https://www.jornaldeitapetininga.com.br/arquivos_personalizados/uploads/noticias/fotos/nota-de-falecimento-daniele-aparecida-clemente-dos-santos-4b75c90921.png",
+        "published_at": "2026-12-14T01:10:00-03:00",
+        "collected_at": "2026-12-14T11:19:30-03:00",
+        "cluster": "cbf7b61a9250f91c",
+        "hidden": false
+    },
+    {
         "id": "ffb3946de26ae3ea",
         "source": "g1",
         "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/13/policial-rodoviario-e-atropelado-durante-atendimento-a-ocorrencia-na-raposo-tavares-em-itapetininga.ghtml",

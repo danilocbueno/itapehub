@@ -1,0 +1,38 @@
+{
+    "date": "2026-12-13",
+    "attempts": 1,
+    "kind": "ia",
+    "article": {
+        "titulo": "Policial rodoviário é atropelado durante atendimento na Raposo Tavares",
+        "linha_fina": "Veículo perdeu o controle da direção, atingiu barreira de concreto e colidiu com viatura em Itapetininga.",
+        "lide": "Um policial rodoviário foi atropelado por um carro na Rodovia Raposo Tavares, em Itapetininga, neste domingo (13). O acidente ocorreu enquanto o agente realizava um atendimento na pista.",
+        "blocos": [
+            {
+                "intertitulo": "Acidente na rodovia",
+                "paragrafos": [
+                    "O atropelamento aconteceu durante um atendimento realizado na Rodovia Raposo Tavares, no trecho de Itapetininga.",
+                    "Um carro perdeu o controle da direção, atingiu a barreira de concreto, atropelou o policial rodoviário e bateu contra uma viatura da corporação."
+                ],
+                "noticias": [
+                    "n1"
+                ]
+            }
+        ]
+    },
+    "news": [
+        {
+            "id": "n1",
+            "title": "Policial rodoviário é atropelado por carro durante atendimento na Raposo Tavares, em Itapetininga",
+            "summary": "Carro perdeu o controle da direção, atingiu a barreira de concreto, atropelou o agente e bateu contra uma viatura da Polícia Rodoviária",
+            "url": "https://www.tvsmais.com.br/policial-rodoviario-e-atropelado-por-carro-durante-atendimento-na-raposo-tavares-em-itapetininga/",
+            "image": "https://www.tvsmais.com.br/wp-content/uploads/2026/12/TVS-SBT-NOTICIAS-2026-12-13T133914.049.jpg",
+            "sources": [
+                "TVS+",
+                "g1"
+            ],
+            "time": "13:47"
+        }
+    ],
+    "written_by": "gemini:gemini-3.8-flash",
+    "written_at": "2026-12-14T11:19:44-03:00"
+}
