@@ -1,0 +1,11 @@
+{
+    "program": "telescopio",
+    "video": "zpMWTK9qbkM",
+    "title": "Telescópio - 14/12/2026 - Livro 81 anos do CASI",
+    "topic": "Livro 81 anos do CASI",
+    "date": "2026-12-14",
+    "seconds": 5411,
+    "found_at": "2026-12-14T19:33:27-03:00",
+    "attempts": 0,
+    "error": "gemini-3.5-flash-lite agentic: HTTP 503: gemini-3.5-flash-lite is currently experiencing high demand, spikes in demand are usually temporary. Please try again later. | gemini-3.5-flash-lite static: HTTP 400: The YouTube video cannot be processed: no supported video format is available for it."
+}
