@@ -1,0 +1,198 @@
+{
+    "date": "2026-12-14",
+    "attempts": 1,
+    "kind": "ia",
+    "article": {
+        "titulo": "Ex-secretario morre aos 97 anos e Prefeitura monitora cheia do rio nesta segunda-feira (14)",
+        "linha_fina": "Conquistas na educacao, vagas no PAT e plantao da CDHU tambem movimentam a cidade.",
+        "lide": "A Defesa Civil mantem o monitoramento das familias atingidas pela cheia do Rio Itapetininga. A cidade registra o falecimento do professor e ex-secretario Jose Maria de Camargo Junior nesta segunda-feira (14).",
+        "blocos": [
+            {
+                "intertitulo": "Servicos e Cidade",
+                "paragrafos": [
+                    "A Prefeitura de Itapetininga, por meio da Defesa Civil, segue com o monitoramento permanente e atendimento as familias da regiao rural atingidas pela cheia do Rio Itapetininga.",
+                    "O Posto de Atendimento ao Trabalhador (PAT) oferece 411 vagas de emprego. A cidade tambem recebe um plantao de atendimento da CDHU para renegociacao de dividas habitacionais nos dias 15 e 16 de dezembro.",
+                    "Motoristas devem redobrar a atencao nas rodovias da regiao devido a obras e interdicoes programadas ate o proximo domingo (20)."
+                ],
+                "noticias": [
+                    "n2",
+                    "n4",
+                    "n5",
+                    "n7",
+                    "n1"
+                ]
+            },
+            {
+                "intertitulo": "Educacao e Luto",
+                "paragrafos": [
+                    "Morreu aos 97 anos, nesta segunda-feira (14), o professor Jose Maria de Camargo Junior, ex-secretario municipal de Educacao, Cultura, Esporte e Turismo.",
+                    "Na area da educacao, o professor de matematica Raphael dos Santos conquistou medalha de ouro e figurou entre os 20 melhores professores do Brasil na Olimpiada de Professores de Matematica do Ensino Basico."
+                ],
+                "noticias": [
+                    "n11",
+                    "n8"
+                ]
+            }
+        ]
+    },
+    "news": [
+        {
+            "id": "n1",
+            "title": "Rodovias da região de Itapetininga têm obras e interdições nesta semana; veja os trechos",
+            "summary": "Serviços seguem até domingo, 20 de dezembro, e incluem recuperação do pavimento, implantação de faixas e construção de viadutos; motoristas devem ficar atentos às alterações no trânsito. Motoristas que trafegam pelas rodovias da região de…",
+            "url": "https://jornalpanoramico.com.br/noticias/rodovias-da-regiao-de-itapetininga-tem-obras-e-interdicoes-nesta-semana-veja-os-trechos-2/",
+            "image": "https://jornalpanoramico.com.br/wp-content/uploads/2026/12/original_fdg.jpg",
+            "sources": [
+                "Panorâmico",
+                "Prefeitura"
+            ],
+            "time": "17:29"
+        },
+        {
+            "id": "n2",
+            "title": "Prefeitura de Itapetininga mantém monitoramento diário e atendimento às famílias atingidas pela cheia do Rio Itapetininga",
+            "summary": "A Prefeitura de Itapetininga, por meio da Coordenadoria Municipal de Proteção e Defesa Civil, continua realizando o monitoramento permanente e prestando atendimento às famílias da região rural do Rio Itapetininga, atingidas pelas…",
+            "url": "https://www.itapetininga.sp.gov.br/noticia/11127/prefeitura-de-itapetininga-mantem-monitoramento-diario-e-atendimento-as-familias-atingidas-pela-cheia-do-rio-itapetininga/",
+            "image": "https://www.itapetininga.sp.gov.br/admin/globalarq/noticia/noticia/651_366/a0a95075ba9f615cb755e6522913f46d.webp",
+            "sources": [
+                "Prefeitura",
+                "Panorâmico"
+            ],
+            "time": "11:19"
+        },
+        {
+            "id": "n3",
+            "title": "A magia do Natal tomou conta da nossa 6ª Tarde de Histórias!",
+            "summary": "No dia 12 de dezembro, o Espaço Estação Leitura viveu mais um encontro especial, repleto de fantasia, música, imaginação e encantamento!",
+            "url": "https://www.itapetininga.sp.gov.br/noticia/11131/a-magia-do-natal-tomou-conta-da-nossa-6-tarde-de-historias/",
+            "image": "https://www.itapetininga.sp.gov.br/admin/globalarq/noticia/noticia/651_366/a7d6643dc2352bc521ecabdc1df12767.webp",
+            "sources": [
+                "Prefeitura"
+            ],
+            "time": "19:33"
+        },
+        {
+            "id": "n4",
+            "title": "PAT de Itapetininga tem 411 vagas de emprego nesta terça-feira, 15 de dezembro",
+            "summary": "O Posto de Atendimento ao Trabalhador (PAT) de Itapetininga oferece nesta terça-feira, dia 15 de dezembro, 411 vagas de emprego.",
+            "url": "https://www.itapetininga.sp.gov.br/noticia/11130/pat-de-itapetininga-tem-411-vagas-de-emprego-nesta-terca-feira-15-de-dezembro/",
+            "image": "https://www.itapetininga.sp.gov.br/admin/globalarq/noticia/noticia/651_366/67de79cf3422bdf91d8d692f0ac5db23.webp",
+            "sources": [
+                "Prefeitura"
+            ],
+            "time": "19:33"
+        },
+        {
+            "id": "n5",
+            "title": "CDHU realiza plantão da campanha Casa em Dia em Itapetininga nesta terça e quarta, 15 e 16 de dezembro",
+            "summary": "Será realizado nesta terça e quarta-feira, dias 15 e 16 de dezembro, o plantão de atendimento da campanha Casa em Dia, da Companhia de Desenvolvimento Habitacional e Urbano (CDHU), com o apoio da Prefeitura de Itapetininga.",
+            "url": "https://www.itapetininga.sp.gov.br/noticia/11128/cdhu-realiza-plantao-da-campanha-casa-em-dia-em-itapetininga-nesta-terca-e-quarta-15-e-16-de-dezembro/",
+            "image": "https://www.itapetininga.sp.gov.br/admin/globalarq/noticia/noticia/651_366/46c8498c5deccb92e3dc417a0b5e996b.webp",
+            "sources": [
+                "Prefeitura"
+            ],
+            "time": "19:33"
+        },
+        {
+            "id": "n6",
+            "title": "Polícia Civil prende três homens e apreende mais de 2,5 mil porções de drogas em Tatuí",
+            "summary": "Três homens, de 18, 26 e 28 anos, foram presos durante uma operação da Polícia Civil que apreendeu 2.529 porções e embalagens de drogas em Tatuí (SP), neste domingo, 13 de dezembro. A ação foi realizada no bairro Santa Rita de Cássia e…",
+            "url": "https://jornalpanoramico.com.br/noticias/policia-civil-prende-tres-homens-e-apreende-mais-de-25-mil-porcoes-de-drogas-em-tatui/",
+            "image": "https://jornalpanoramico.com.br/wp-content/uploads/2026/12/Sem-nome-Site-5.png",
+            "sources": [
+                "Panorâmico"
+            ],
+            "time": "17:13"
+        },
+        {
+            "id": "n7",
+            "title": "CDHU realiza plantão para renegociação de dívidas habitacionais em Itapetininga nesta terça e quarta-feira",
+            "summary": "A Companhia de Desenvolvimento Habitacional e Urbano (CDHU) realiza nesta terça e quarta-feira, dias 15 e 16 de dezembro, um plantão de atendimento da campanha Casa em Dia, em Itapetininga. A ação, com apoio da Prefeitura, será realizada…",
+            "url": "https://jornalpanoramico.com.br/noticias/cdhu-realiza-plantao-para-renegociacao-de-dividas-habitacionais-em-itapetininga-nesta-terca-e-quarta-feira/",
+            "image": "https://jornalpanoramico.com.br/wp-content/uploads/2026/12/original_CDHU-realiza-plantao-da-campanha-Casa-em-Dia-em-Itapetininga-nos-dias-15-e-16-de-dezembro.jpeg",
+            "sources": [
+                "Panorâmico"
+            ],
+            "time": "17:05"
+        },
+        {
+            "id": "n8",
+            "title": "Educador de Itapetininga está entre os 20 melhores professores de matemática do Brasil",
+            "summary": "O professor de matemática Raphael dos Santos, de Itapetininga, conquistou a medalha de ouro na 3ª edição da Olimpíada de Professores de Matemática do Ensino Bás...",
+            "url": "https://correiodeitapetininga.com.br/noticia/80953/educador-de-itapetininga-esta-entre-os-20-melhores-professores-de-matematica-do-brasil",
+            "image": "https://correiodeitapetininga.com.br/api/share-image/report/80953?v=Banner_ce53972d-234e-46ee-921f-68bc37fa469e_20261214165125.jpg",
+            "sources": [
+                "Correio"
+            ],
+            "time": "13:48"
+        },
+        {
+            "id": "n9",
+            "title": "Livro resgata os 81 anos de história do Clube Atlético Sorocabano",
+            "summary": "Programa local detalha obra comemorativa, trajetória da fundação por ferroviários, conquistas no futebol feminino e o museu instalado no espaço.",
+            "url": "https://itapehub.com/programas/telescopio/2026-12-14-livro-81-anos-do-casi-zpmwtk9qbkm/",
+            "image": "https://i.ytimg.com/vi/zpMWTK9qbkM/hqdefault.jpg",
+            "sources": [
+                "TV Itapê · Telescópio"
+            ],
+            "time": "13:30"
+        },
+        {
+            "id": "n10",
+            "title": "Jogador que cresceu em Itapetininga conquista terceiro título mundial de Counter-Strike",
+            "summary": "Um jogador que começou a construir sua trajetória nos videogames ainda na infância, em Itapetininga, fez história no cenário internacional dos esportes eletrôni...",
+            "url": "https://correiodeitapetininga.com.br/noticia/80952/jogador-que-cresceu-em-itapetininga-conquista-terceiro-titulo-mundial-de-counter-strike",
+            "image": "https://correiodeitapetininga.com.br/api/share-image/report/80952?v=Banner_849a4404-15fc-4e5d-a634-b6ae19ad0696_20261214162556.jpg",
+            "sources": [
+                "Correio"
+            ],
+            "time": "13:22"
+        },
+        {
+            "id": "n11",
+            "title": "Morre aos 97 anos José Maria de Camargo Júnior, professor e ex-secretário de Itapetininga",
+            "summary": "Morreu aos 97 anos, nesta segunda-feira, dia 14, o professor José Maria de Camargo Júnior, ex-secretário municipal de Educação, Cultura, Esporte e Turismo de It...",
+            "url": "https://correiodeitapetininga.com.br/noticia/80951/morre-aos-97-anos-jose-maria-de-camargo-junior-professor-e-ex-secretario-de-itapetininga",
+            "image": "https://correiodeitapetininga.com.br/api/share-image/report/80951?v=Banner_876ff3bf-510e-4d8c-84df-aadb3d03d2a6_20261214160430.jpg",
+            "sources": [
+                "Correio"
+            ],
+            "time": "13:02"
+        },
+        {
+            "id": "n12",
+            "title": "Capela do Alto abre concurso na educação",
+            "summary": "A Prefeitura de Capela do Alto anunciou o edital n.º 001/2026 de concurso com o objetivo de preencher 16 vagas, entre imediatas e cadastro reserva. Os cargos di...",
+            "url": "https://correiodeitapetininga.com.br/noticia/80950/capela-do-alto-abre-concurso-na-educacao",
+            "image": "https://correiodeitapetininga.com.br/api/share-image/report/80950?v=Banner_c126806e-8777-4194-9c15-6a9775b51a76_20261214133457.jpg",
+            "sources": [
+                "Correio"
+            ],
+            "time": "10:32"
+        },
+        {
+            "id": "n13",
+            "title": "Homem suspeito de aplicar 'golpe do amor' em app é reconhecido por mais vítimas após reportagem: 'Mudei minha vida'",
+            "summary": "Um homem de 28 anos, suspeito de aplicar o chamado \"golpe do amor\" por meio de aplicativos de relacionamento, foi reconhecido por mais vítimas após a publicação de uma reportagem no g1 sobre o caso, em 23 de novembro deste ano…",
+            "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/14/homem-suspeito-de-aplicar-golpe-do-amor-em-app-e-reconhecido-por-mais-vitimas-apos-reportagem-mudei-minha-vida.ghtml",
+            "image": "https://s2-g1.glbimg.com/C0TwTthyJAMEP4u5dm9XsiVm64w=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/h/D/lgjVrMRum6Rccxdajo2w/imagem.jpg",
+            "sources": [
+                "g1"
+            ],
+            "time": "07:15"
+        },
+        {
+            "id": "n14",
+            "title": "Nota de falecimento: Daniele Aparecida Clemente dos Santos",
+            "summary": "Daniele Aparecida Clemente dos Santos, de 40 anos, faleceu no último domingo, 13 de dezembro de 2026, às 16h39, em Itapetininga. Solteira, Daniele era filha de Reinaldo Martins dos Santos e Cleide Regina Clemente dos Santos. Não deixa…",
+            "url": "https://www.jornaldeitapetininga.com.br/noticias/nota-de-falecimento-daniele-aparecida-clemente-dos-santos",
+            "image": "https://www.jornaldeitapetininga.com.br/arquivos_personalizados/uploads/noticias/fotos/nota-de-falecimento-daniele-aparecida-clemente-dos-santos-4b75c90921.png",
+            "sources": [
+                "Jornal"
+            ],
+            "time": "01:10"
+        }
+    ],
+    "written_by": "gemini:gemini-3.5-flash-lite",
+    "written_at": "2026-12-15T04:42:23-03:00"
+}

@@ -6,6 +6,82 @@
     "date": "2026-12-14",
     "seconds": 5411,
     "found_at": "2026-12-14T19:33:27-03:00",
-    "attempts": 0,
-    "error": "gemini-3.5-flash-lite agentic: HTTP 503: gemini-3.5-flash-lite is currently experiencing high demand, spikes in demand are usually temporary. Please try again later. | gemini-3.5-flash-lite static: HTTP 400: The YouTube video cannot be processed: no supported video format is available for it."
+    "attempts": 1,
+    "article": {
+        "titulo": "Livro resgata os 81 anos de história do Clube Atlético Sorocabano",
+        "linha_fina": "Programa local detalha obra comemorativa, trajetória da fundação por ferroviários, conquistas no futebol feminino e o museu instalado no espaço.",
+        "lide": "No programa de segunda-feira (14), o programa Telescópio, da TV Itapê, recebeu convidados para detalhar o lançamento do livro comemorativo dos 81 anos do Clube Atlético Sorocabano (CASE). Durante a entrevista, os participantes abordaram a fundação da instituição por ferroviários em 1945, momentos marcantes do esporte na cidade e o funcionamento do museu ferroviário local.",
+        "blocos": [
+            {
+                "intertitulo": "História e Memória",
+                "paragrafos": [
+                    "Segundo um dos convidados, o clube foi fundado em 11 de junho de 1945 por ferroviários da Estrada de Ferro Sorocabana e rapidamente formou equipes de destaque no futebol regional.",
+                    "Entre os marcos citados estão a conquista regional de 1953 e a retomada das atividades esportivas por meio do futebol feminino, que se tornou referência e principal destaque da instituição."
+                ]
+            },
+            {
+                "intertitulo": "Museu e Locomotiva",
+                "paragrafos": [
+                    "O museólogo e autor convidado destacou que o espaço preserva peças históricas como aparelhos telegráficos e de estafe, além da Locomotiva 7, fabricada em Berlim, na Alemanha, em 1911.",
+                    "O presidente do museu explicou que o acervo retrata a memória ferroviária de Itapetininga e recebe visitas agendadas de escolas e do público em geral."
+                ]
+            },
+            {
+                "intertitulo": "Esporte e Parceria",
+                "paragrafos": [
+                    "Os participantes destacaram a parceria do clube com a Copa TVI, cujas partidas ocorreram no ginásio da instituição, dando visibilidade à cidade e às equipes locais.",
+                    "O programa também abordou o grupo Raízes do Case, formado por veteranos que mantêm atividades esportivas e participam da convivência no clube."
+                ]
+            }
+        ],
+        "fechamento": "O livro comemorativo dos 81 anos traz registros fotográficos e históricos do clube e tem previsão de lançamento comercial em formato digital para o início de janeiro.",
+        "participantes": [
+            {
+                "nome": "",
+                "papel": "apresentador"
+            },
+            {
+                "nome": "",
+                "papel": "autor do livro comemorativo"
+            },
+            {
+                "nome": "",
+                "papel": "museólogo e autor"
+            },
+            {
+                "nome": "",
+                "papel": "presidente do museu ferroviário"
+            }
+        ],
+        "momentos": [
+            {
+                "inicio": "09:12",
+                "segundos": 552,
+                "assunto": "História da fundação do CASE por ferroviários em 1945"
+            },
+            {
+                "inicio": "11:10",
+                "segundos": 670,
+                "assunto": "A retomada do esporte e o destaque do futebol feminino"
+            },
+            {
+                "inicio": "20:40",
+                "segundos": 1240,
+                "assunto": "A criação do Museu Ferroviário e a história da Locomotiva 7"
+            },
+            {
+                "inicio": "28:39",
+                "segundos": 1719,
+                "assunto": "A parceria do clube com a Copa TVI"
+            },
+            {
+                "inicio": "45:10",
+                "segundos": 2710,
+                "assunto": "O lançamento do livro comemorativo de 81 anos do CASE"
+            }
+        ],
+        "omitidos": []
+    },
+    "written_by": "gemini:gemini-3.5-flash-lite agentic",
+    "written_at": "2026-12-15T04:41:34-03:00"
 }
