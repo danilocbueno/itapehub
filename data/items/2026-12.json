@@ -1,5 +1,101 @@
 [
     {
+        "id": "486031740f386e11",
+        "source": "prefeitura",
+        "url": "https://www.itapetininga.sp.gov.br/noticia/11135/reta-final-do-natal-encantado-em-itapetininga-promete-agitar-publico-na-praca-peixoto-gomide/",
+        "title": "Reta final do “Natal Encantado” em Itapetininga promete agitar público na Praça Peixoto Gomide",
+        "summary": "A reta final do “Natal Encantado” na Praça Peixoto Gomide promete animar todos os públicos uma programação diversificada, reunindo música, dança, teatro, artesanato, gastronomia e atrações para toda a família.",
+        "image": "https://www.itapetininga.sp.gov.br/admin/globalarq/noticia/noticia/651_366/44a2b10959dcec2c9882f46ab6c00fde.webp",
+        "published_at": "2026-12-15T22:07:48-03:00",
+        "collected_at": "2026-12-15T22:07:48-03:00",
+        "cluster": "486031740f386e11",
+        "hidden": false
+    },
+    {
+        "id": "ce55e3fa1b373f40",
+        "source": "prefeitura",
+        "url": "https://www.itapetininga.sp.gov.br/noticia/11134/da-escola-a-comunidade-estudantes-de-itapetininga-arrecadam-183-toneladas-de-reciclaveis-e-impulsionam-a-economia-circular/",
+        "title": "Da escola à comunidade: estudantes de Itapetininga arrecadam 18,3 toneladas de recicláveis e impulsionam a economia circular",
+        "summary": "Uma garrafa PET que deixa de ser descartada no lixo comum, uma família que passa a separar os resíduos em casa e um catador que encontra na reciclagem uma oportunidade de renda. São atitudes que, conectadas, movimentam a economia circular…",
+        "image": "https://www.itapetininga.sp.gov.br/admin/globalarq/noticia/noticia/651_366/9a7b0c762a4d21003beb2c767984c73b.webp",
+        "published_at": "2026-12-15T22:07:48-03:00",
+        "collected_at": "2026-12-15T22:07:48-03:00",
+        "cluster": "ce55e3fa1b373f40",
+        "hidden": false
+    },
+    {
+        "id": "289fbb3a7763050a",
+        "source": "prefeitura",
+        "url": "https://www.itapetininga.sp.gov.br/noticia/11133/festival-de-xadrez-reune-39-jogadores-no-ginasio-municipal-ayrton-senna-da-silva-de-itapetininga/",
+        "title": "Festival de Xadrez reúne 39 jogadores no Ginásio Municipal “Ayrton Senna da Silva” de Itapetininga",
+        "summary": "O Festival de Xadrez, realizado pela Prefeitura de Itapetininga, por meio da Secretaria de Esporte, Lazer e Juventude, reuniu 39 jogadores no Ginásio Municipal “Ayrton Senna da Silva”, no último sábado, dia 12.",
+        "image": "https://www.itapetininga.sp.gov.br/admin/globalarq/noticia/noticia/651_366/aca7e96eafd07acc8513753ee5d40d48.webp",
+        "published_at": "2026-12-15T22:07:48-03:00",
+        "collected_at": "2026-12-15T22:07:48-03:00",
+        "cluster": "289fbb3a7763050a",
+        "hidden": false
+    },
+    {
+        "id": "c55d7c83bbfbd108",
+        "source": "panoramico",
+        "url": "https://jornalpanoramico.com.br/noticias/festival-de-xadrez-reune-39-jogadores-em-itapetininga/",
+        "title": "Festival de Xadrez reúne 39 jogadores em Itapetininga",
+        "summary": "O Festival de Xadrez de Itapetininga reuniu 39 jogadores no último sábado, 12 de dezembro, no Ginásio Municipal “Ayrton Senna da Silva”. O evento foi promovido pela Prefeitura, por meio da Secretaria de Esporte, Lazer e Juventude, e contou…",
+        "image": "https://jornalpanoramico.com.br/wp-content/uploads/2026/12/original_WhatsApp-Image-2026-12-15-at-16.56.40-768x1024-1.jpeg",
+        "published_at": "2026-12-15T19:09:04-03:00",
+        "collected_at": "2026-12-15T22:07:48-03:00",
+        "cluster": "289fbb3a7763050a",
+        "hidden": false
+    },
+    {
+        "id": "46c4a1a759fd7d02",
+        "source": "panoramico",
+        "url": "https://jornalpanoramico.com.br/noticias/carreta-permanece-tombada-na-raposo-tavares-e-retirada-da-carga-esta-prevista-para-quarta-feira-em-itapetininga/",
+        "title": "Carreta permanece tombada na Raposo Tavares e retirada da carga está prevista para quarta-feira em Itapetininga",
+        "summary": "Uma carreta tombou e interditou parcialmente a Rodovia Raposo Tavares (SP-270), em Itapetininga (SP), na manhã desta terça-feira, 15 de dezembro. Ninguém ficou ferido. O transbordo da carga será realizado nesta quarta-feira, 16 de…",
+        "image": "https://jornalpanoramico.com.br/wp-content/uploads/2026/12/621c869c-c4bd-406a-950b-7cc760423fb4.jpg",
+        "published_at": "2026-12-15T18:34:52-03:00",
+        "collected_at": "2026-12-15T22:07:48-03:00",
+        "cluster": "46c4a1a759fd7d02",
+        "hidden": false
+    },
+    {
+        "id": "75ccb7aa58d4a1b8",
+        "source": "panoramico",
+        "url": "https://jornalpanoramico.com.br/noticias/natal-encantado-e-feira-da-lua-tem-programacao-ate-23-de-dezembro-em-itapetininga/",
+        "title": "Natal Encantado e Feira da Lua têm programação até 23 de dezembro em Itapetininga",
+        "summary": "A programação de Natal em Itapetininga segue até o dia 23 de dezembro com atrações culturais na Praça Peixoto Gomide e uma edição especial da Feira da Lua na Praça Duque de Caxias, conhecida como Praça da Matriz. As atividades incluem…",
+        "image": "https://jornalpanoramico.com.br/wp-content/uploads/2026/12/original_WhatsApp-Image-2026-12-15-at-17.47.12.jpeg",
+        "published_at": "2026-12-15T18:12:34-03:00",
+        "collected_at": "2026-12-15T22:07:48-03:00",
+        "cluster": "75ccb7aa58d4a1b8",
+        "hidden": false
+    },
+    {
+        "id": "833b0d5af6777cf5",
+        "source": "panoramico",
+        "url": "https://jornalpanoramico.com.br/noticias/estudantes-de-itapetininga-arrecadam-183-toneladas-de-materiais-reciclaveis-em-gincana/",
+        "title": "Estudantes de Itapetininga arrecadam 18,3 toneladas de materiais recicláveis em gincana",
+        "summary": "Iniciativa da Sabesp envolveu 3.020 alunos de dez escolas públicas e mobilizou famílias e catadores entre agosto e novembro de 2026. Estudantes de dez escolas da rede pública de Itapetininga arrecadaram 18,3 toneladas de materiais…",
+        "image": "https://jornalpanoramico.com.br/wp-content/uploads/2026/12/original_WhatsApp-Image-2026-12-15-at-17.01.39.jpeg",
+        "published_at": "2026-12-15T18:02:40-03:00",
+        "collected_at": "2026-12-15T22:07:48-03:00",
+        "cluster": "ce55e3fa1b373f40",
+        "hidden": false
+    },
+    {
+        "id": "e45f667b2937f8fb",
+        "source": "panoramico",
+        "url": "https://jornalpanoramico.com.br/noticias/homem-e-preso-suspeito-de-aplicar-golpes-com-comprovantes-falsos-de-pix-em-itapetininga/",
+        "title": "Homem é preso suspeito de aplicar golpes com comprovantes falsos de Pix em Itapetininga",
+        "summary": "Um homem foi preso em flagrante suspeito de aplicar golpes em estabelecimentos comerciais de Itapetininga (SP) usando comprovantes falsos de pagamento via Pix, gerados por inteligência artificial. Segundo a Polícia Civil, ele teria causado…",
+        "image": "https://jornalpanoramico.com.br/wp-content/uploads/2025/03/Plantao-Policial-1-1.jpg",
+        "published_at": "2026-12-15T17:50:45-03:00",
+        "collected_at": "2026-12-15T22:07:48-03:00",
+        "cluster": "8bd5be095e9cc5ea",
+        "hidden": false
+    },
+    {
         "id": "92693f73bbd28a07",
         "source": "prefeitura",
         "url": "https://www.itapetininga.sp.gov.br/noticia/11132/pat-de-itapetininga-tem-422-vagas-de-emprego-nesta-quarta-feira-16-de-dezembro/",
@@ -165,6 +261,18 @@
         "published_at": "2026-12-15T07:13:18-03:00",
         "collected_at": "2026-12-15T16:36:35-03:00",
         "cluster": "f6eb75b4a163ee1b",
+        "hidden": false
+    },
+    {
+        "id": "5534d2a77e1b06f9",
+        "source": "g1",
+        "url": "https://g1.globo.com/sp/itapetininga-regiao/previsao-do-tempo/noticia/2026/12/15/previsao-do-tempo-hoje-para-itapetininga-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
+        "title": "Previsão do tempo hoje para Itapetininga (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+        "summary": "A previsão do tempo para esta terça-feira (15) para Itapetininga (SP) é de sol com muitas nuvens e períodos de céu nublado. Noite com pancadas de chuva. As máximas são de 32°C e as mínimas de 21°C. Clique aqui para ver a previsão em todo o…",
+        "image": "https://s2-g1.glbimg.com/3NIg3L0hhcGaQKaFUO_l9J9IW3I=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/c/6/9BJhFPQdeqOcS6ZhZMKg/previsao-tempo-itapetininga-2026-12-15-image-today.jpeg",
+        "published_at": "2026-12-15T04:35:18-03:00",
+        "collected_at": "2026-12-15T22:07:48-03:00",
+        "cluster": "5534d2a77e1b06f9",
         "hidden": false
     },
     {

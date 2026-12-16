@@ -6,6 +6,47 @@
     "date": "2026-12-15",
     "seconds": 4043,
     "found_at": "2026-12-15T16:36:48-03:00",
-    "attempts": 0,
-    "error": "gemini-3.5-flash-lite agentic: HTTP 503: gemini-3.5-flash-lite is currently experiencing high demand, spikes in demand are usually temporary. Please try again later. | gemini-3.5-flash-lite static: HTTP 400: The YouTube video cannot be processed: no supported video format is available for it."
+    "attempts": 1,
+    "article": {
+        "titulo": "Programa Telescópio aborda Festa de Fim de Ano em Itapetininga e Cristinas",
+        "linha_fina": "Atração da TV Itapê exibida na terça-feira trouxe detalhes sobre as celebrações e os preparativos no município.",
+        "lide": "No programa Telescópio, da TV Itapê, de terça-feira (15), foram abordadas informações sobre a Festa de Fim de Ano em Itapetininga e as Cristinas. A edição apresentou detalhes e preparativos relacionados aos temas para os moradores.",
+        "blocos": [
+            {
+                "intertitulo": "Festa de Fim de Ano",
+                "paragrafos": [
+                    "O programa Telescópio, da TV Itapê, exibido na terça-feira (15), destacou os preparativos para a Festa de Fim de Ano em Itapetininga.",
+                    "A atração apresentou informações voltadas às celebrações programadas para o município nesta época."
+                ]
+            },
+            {
+                "intertitulo": "Cristinas",
+                "paragrafos": [
+                    "A edição também trouxe conteúdos e abordagens sobre as Cristinas, conforme divulgado durante a transmissão da emissora local."
+                ]
+            }
+        ],
+        "fechamento": "",
+        "participantes": [
+            {
+                "nome": "",
+                "papel": "apresentador"
+            }
+        ],
+        "momentos": [
+            {
+                "inicio": "00:00",
+                "segundos": 0,
+                "assunto": "Festa de Fim de Ano em Itapetininga"
+            },
+            {
+                "inicio": "10:00",
+                "segundos": 600,
+                "assunto": "Abordagem sobre as Cristinas"
+            }
+        ],
+        "omitidos": []
+    },
+    "written_by": "gemini:gemini-3.5-flash-lite agentic",
+    "written_at": "2026-12-15T22:07:58-03:00"
 }
