@@ -1,5 +1,41 @@
 [
     {
+        "id": "2f4102112045affb",
+        "source": "prefeitura",
+        "url": "https://www.itapetininga.sp.gov.br/noticia/11136/itapetininga-conquista-selo-ouro-do-sebrae-pelo-3-ano-consecutivo/",
+        "title": "Itapetininga conquista Selo Ouro do Sebrae pelo 3º ano consecutivo",
+        "summary": "O Sebrae Aqui de Itapetininga - Unidade I conquistou, pelo 3º ano consecutivo, o Selo Ouro de Referência em Atendimento 2026 do Sebrae-SP. A premiação ocorreu nesta terça-feira (15), de forma online.",
+        "image": "https://www.itapetininga.sp.gov.br/admin/globalarq/noticia/noticia/651_366/1f8c7c8a93584b46c22eb0fd7b53858b.webp",
+        "published_at": "2026-12-16T12:57:23-03:00",
+        "collected_at": "2026-12-16T12:57:23-03:00",
+        "cluster": "2f4102112045affb",
+        "hidden": false
+    },
+    {
+        "id": "c118c20df63c123b",
+        "source": "g1",
+        "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/16/percebemos-o-quao-grande-ele-era-diz-irmao-de-brasileiro-que-morreu-engasgado-durante-churrasco-com-amigos-no-chile.ghtml",
+        "title": "'Percebemos o quão grande ele era', diz irmão de brasileiro que morreu engasgado durante churrasco com amigos no Chile",
+        "summary": "Em um discurso emocionado e levemente descontraído, Guilherme Vendramini lembrou do irmão mais novo, o engenheiro mecatrônico Rodrigo Vendramini, durante uma missa realizada nesta quarta-feira (16) em Concepción, no Chile. Ele morreu…",
+        "image": "https://s2-g1.glbimg.com/3MBaaWRjFqJraSMvCldzgGBQ7gY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/k/a/MKuSFBQVGuvIBDDJYZJQ/untitled.jpg",
+        "published_at": "2026-12-16T12:39:33-03:00",
+        "collected_at": "2026-12-16T12:57:23-03:00",
+        "cluster": "c118c20df63c123b",
+        "hidden": false
+    },
+    {
+        "id": "0e793abc8d0fb217",
+        "source": "jornal",
+        "url": "https://www.jornaldeitapetininga.com.br/noticias/policia-federal-deflagra-operacao-contra-fraudes-bancarias-e-cumpre-mandados-em-itapetininga",
+        "title": "Polícia Federal deflagra operação contra fraudes bancárias e cumpre mandados em Itapetininga",
+        "summary": "A Polícia Federal deflagrou, na última terça-feira (15), a Operação Speculum, com o objetivo de desarticular uma organização criminosa especializada em fraudes bancárias eletrônicas, crimes cibernéticos e lavagem de dinheiro. Entre os…",
+        "image": "https://www.jornaldeitapetininga.com.br/arquivos_personalizados/uploads/noticias/fotos/policia-federal-deflagra-operacao-contra-fraudes-bancarias-e-cumpre-mandados-em-itapetininga-7ac7e1837d.jpg",
+        "published_at": "2026-12-16T12:27:34-03:00",
+        "collected_at": "2026-12-16T12:57:23-03:00",
+        "cluster": "e36c85a3be206c4d",
+        "hidden": false
+    },
+    {
         "id": "b9b137bc591db1cf",
         "source": "g1",
         "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/16/itapetininga-e-tatui-elegem-novas-mesas-diretoras-das-camaras-veja-quem-sao-os-vereadores-escolhidos.ghtml",
