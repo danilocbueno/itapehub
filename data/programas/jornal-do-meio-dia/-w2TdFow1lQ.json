@@ -5,5 +5,92 @@
     "topic": "",
     "date": "2026-12-15",
     "seconds": 22450,
-    "found_at": "2026-12-15T22:07:58-03:00"
+    "found_at": "2026-12-15T22:07:58-03:00",
+    "attempts": 1,
+    "article": {
+        "titulo": "Câmara de Itapetininga aprova orçamento recorde de mais de R$ 1 bilhão para 2027",
+        "linha_fina": "Sessão legislativa também elegeu nova mesa diretora, enquanto comércio local projeta alta nas vendas de Natal e região registra chuvas e instabilidade.",
+        "lide": "No programa Jornal do Meio-Dia, da Rádio Super Difusora, transmitido na terça-feira (15), foi anunciado que a Câmara Municipal de Itapetininga aprovou um orçamento superior a R$ 1 bilhão para 2027. O montante representa um crescimento de 8,62% em relação ao ano atual, com foco principal nas áreas de educação e saúde.",
+        "blocos": [
+            {
+                "intertitulo": "Orçamento de 2027",
+                "paragrafos": [
+                    "A Câmara Municipal de Itapetininga aprovou na noite de segunda-feira (14) o projeto de lei orçamentária anual para 2027, fixando receitas e despesas em R$ 1.005.497.360. É a primeira vez na história do município que a previsão financeira ultrapassa a marca de R$ 1 bilhão, com alta de 8,62% frente ao ano vigente.",
+                    "Do total aprovado, cerca de R$ 832,67 milhões serão administrados diretamente pela prefeitura, sendo que 55% dos recursos serão direcionados para as secretarias de Educação e Saúde. A educação lidera com R$ 288,86 milhões, seguida pela saúde com R$ 262,66 milhões."
+                ]
+            },
+            {
+                "intertitulo": "Mesa Diretora",
+                "paragrafos": [
+                    "Durante a sessão, também foi definida a nova composição da mesa diretora da Câmara Municipal para o biênio de 2027 a 2028. O vereador G. Araújo foi eleito presidente por unanimidade em votação de chapa única.",
+                    "Ele vai suceder o atual presidente no comando do Legislativo a partir de 1º de janeiro de 2027. A nova equipe será responsável por coordenar os trabalhos e a administração da estrutura da casa."
+                ]
+            },
+            {
+                "intertitulo": "Vendas de Natal",
+                "paragrafos": [
+                    "O comércio de Itapetininga projeta um aumento entre 6% e 8% nas vendas de Natal em comparação ao mesmo período do ano anterior. O otimismo foi destaque no programa ao abordar a movimentação de fim de ano.",
+                    "Em entrevista, a docente de gestão e negócios do SENAC Itapetininga, Ana Sanchez, ressaltou que os lojistas devem investir em planejamento de estoque, atendimento humanizado e agilidade nos canais digitais para atrair clientes."
+                ]
+            },
+            {
+                "intertitulo": "Previsão do Tempo",
+                "paragrafos": [
+                    "A terça-feira em Itapetininga é marcada por instabilidade e pancadas de chuva, após o registro de 39,2 mm nas últimas 24 horas. A previsão indica continuidade de nebulosidade e risco de temporais com raios e rajadas de vento.",
+                    "Na região, os transtornos já atingiram municípios vizinhos como Pilar do Sul, onde uma árvore de grande porte caiu sobre a rodovia SP-250, interditando os dois sentidos da pista sem deixar feridos."
+                ]
+            }
+        ],
+        "fechamento": "A Defesa Civil atende em caso de emergências pelo telefone 199 e o Corpo de Bombeiros pelo 193.",
+        "participantes": [
+            {
+                "nome": "Juliana Fernandes",
+                "papel": "apresentadora e produtora"
+            },
+            {
+                "nome": "Antônio Luís",
+                "papel": "apresentador"
+            },
+            {
+                "nome": "Antônio Rodrigo",
+                "papel": "responsável pela mesa de áudio e previsão do tempo"
+            },
+            {
+                "nome": "Ana Sanchez",
+                "papel": "docente de gestão e negócios do SENAC Itapetininga"
+            },
+            {
+                "nome": "G. Araújo",
+                "papel": "vereador e presidente eleito da Câmara"
+            }
+        ],
+        "momentos": [
+            {
+                "inicio": "03:31",
+                "segundos": 211,
+                "assunto": "Previsão do tempo e chuvas em Itapetininga e região"
+            },
+            {
+                "inicio": "08:30",
+                "segundos": 510,
+                "assunto": "Expectativa do comércio de Itapetininga para as vendas de Natal"
+            },
+            {
+                "inicio": "31:40",
+                "segundos": 1900,
+                "assunto": "Aprovação do orçamento de mais de R$ 1 bilhão da Câmara para 2027"
+            },
+            {
+                "inicio": "37:42",
+                "segundos": 2262,
+                "assunto": "Eleição da nova mesa diretora da Câmara Municipal para o biênio 2027-2028"
+            }
+        ],
+        "omitidos": [
+            "42:40 - Noticiário policial sobre a prisão em flagrante de suspeito por aplicar golpes com comprovantes falsos de Pix (assunto sensível envolvendo acusação contra pessoa identificada)",
+            "44:51 - Palestra e dados médicos sobre os riscos do cigarro eletrônico, doenças pulmonares e mortes (assunto sensível de saúde)"
+        ]
+    },
+    "written_by": "gemini:gemini-3.5-flash-lite agentic",
+    "written_at": "2026-12-16T01:45:31-03:00"
 }
