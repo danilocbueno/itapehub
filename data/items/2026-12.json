@@ -1,5 +1,29 @@
 [
     {
+        "id": "9f1ba3160fedab00",
+        "source": "prefeitura",
+        "url": "https://www.itapetininga.sp.gov.br/noticia/11137/pat-de-itapetininga-tem-421-vagas-de-emprego-nesta-quinta-feira-17-de-dezembro/",
+        "title": "PAT de Itapetininga tem 421 vagas de emprego nesta quinta-feira, 17 de dezembro",
+        "summary": "O Posto de Atendimento ao Trabalhador (PAT) de Itapetininga oferece nesta quinta-feira, dia 17 de dezembro, 421 vagas de emprego.",
+        "image": "https://www.itapetininga.sp.gov.br/admin/globalarq/noticia/noticia/651_366/c7162e81b2fe224deb477e64f7142fbd.webp",
+        "published_at": "2026-12-16T16:55:55-03:00",
+        "collected_at": "2026-12-16T16:55:55-03:00",
+        "cluster": "9f1ba3160fedab00",
+        "hidden": false
+    },
+    {
+        "id": "ce200bf9792d141e",
+        "source": "correio",
+        "url": "https://correiodeitapetininga.com.br/noticia/80962/nascida-no-natal-itapetiningana-transforma-paixao-pela-data-em-colecao-com-mais-de-700-pecas",
+        "title": "Nascida no Natal, itapetiningana transforma paixão pela data em coleção com mais de 700 peças",
+        "summary": "Rosana Iglésias, moradora de Itapetininga, nasceu justamente no dia 25 de dezembro e carrega desde a infância uma paixão especial pela data. Há quase 30 anos, e...",
+        "image": "https://correiodeitapetininga.com.br/api/share-image/report/80962?v=Banner_694a9db6-0c2b-4466-ad4c-06afcdce229f_20261216162242.jpg",
+        "published_at": "2026-12-16T13:04:00-03:00",
+        "collected_at": "2026-12-16T16:55:55-03:00",
+        "cluster": "ce200bf9792d141e",
+        "hidden": false
+    },
+    {
         "id": "2f4102112045affb",
         "source": "prefeitura",
         "url": "https://www.itapetininga.sp.gov.br/noticia/11136/itapetininga-conquista-selo-ouro-do-sebrae-pelo-3-ano-consecutivo/",
@@ -33,6 +57,54 @@
         "published_at": "2026-12-16T12:27:34-03:00",
         "collected_at": "2026-12-16T12:57:23-03:00",
         "cluster": "e36c85a3be206c4d",
+        "hidden": false
+    },
+    {
+        "id": "d2de85a838f2c5cc",
+        "source": "correio",
+        "url": "https://correiodeitapetininga.com.br/noticia/80961/natal-encantado-e-feira-da-lua-tem-programacao-especial-ate-23-de-dezembro-em-itapetininga",
+        "title": "Natal Encantado e Feira da Lua têm programação especial até 23 de dezembro em Itapetininga",
+        "summary": "A programação de Natal em Itapetininga segue até o dia 23 de dezembro com atrações culturais, música, dança, teatro, artesanato e gastronomia. As atividades est...",
+        "image": "https://correiodeitapetininga.com.br/api/share-image/report/80961?v=Banner_c0b4df66-7214-4a5e-bd0e-68b25d595346_20261216141321.jpg",
+        "published_at": "2026-12-16T11:45:00-03:00",
+        "collected_at": "2026-12-16T16:55:55-03:00",
+        "cluster": "75ccb7aa58d4a1b8",
+        "hidden": false
+    },
+    {
+        "id": "677a3472d7b1f197",
+        "source": "panoramico",
+        "url": "https://jornalpanoramico.com.br/noticias/sogra-reconhece-genro-em-fotos-de-roubo-a-residencia-em-itapetininga-e-ajuda-policia-civil-a-prende-lo/",
+        "title": "Sogra reconhece genro em fotos de roubo a residência em Itapetininga e ajuda Polícia Civil a prendê-lo",
+        "summary": "A sogra de um homem investigado por roubo a uma residência em Itapetininga (SP) reconheceu o genro em fotografias do crime e também identificou a calça usada por ele durante a ação. O reconhecimento contribuiu para as investigações da…",
+        "image": "https://jornalpanoramico.com.br/wp-content/uploads/2026/12/Sem-nome-Site-6.png",
+        "published_at": "2026-12-16T11:11:39-03:00",
+        "collected_at": "2026-12-16T16:55:55-03:00",
+        "cluster": "677a3472d7b1f197",
+        "hidden": false
+    },
+    {
+        "id": "473a974651c686d4",
+        "source": "correio",
+        "url": "https://correiodeitapetininga.com.br/noticia/80960/itapetiningano-de-44-anos-morre-apos-se-engasgar-durante-confraternizacao-no-chile",
+        "title": "Itapetiningano de 44 anos morre após se engasgar durante confraternização no Chile",
+        "summary": "O engenheiro Rodrigo Vendramini Santos, de 44 anos, natural de Itapetininga, morreu após se engasgar durante uma confraternização com amigos em Concepción, no C...",
+        "image": "https://correiodeitapetininga.com.br/api/share-image/report/80960?v=Banner_1fdbf9b3-7124-4163-946d-2d17fe85c635_20261216134603.jpg",
+        "published_at": "2026-12-16T10:20:00-03:00",
+        "collected_at": "2026-12-16T16:55:55-03:00",
+        "cluster": "473a974651c686d4",
+        "hidden": false
+    },
+    {
+        "id": "d3ec1abf84bebecb",
+        "source": "tvsmais",
+        "url": "https://www.tvsmais.com.br/investigado-por-roubo-a-residencia-em-itapetininga-e-preso-em-carapicuiba/",
+        "title": "Investigado por roubo a residência em Itapetininga é preso em Carapicuíba",
+        "summary": "Homem foi identificado durante investigação da Polícia Civil sobre crime cometido em junho, na Vila Mazzei; ele confessou participação no roubo",
+        "image": "https://www.tvsmais.com.br/wp-content/uploads/2026/12/TVS-SBT-NOTICIAS-2026-12-16T093334.514.jpg",
+        "published_at": "2026-12-16T09:53:40-03:00",
+        "collected_at": "2026-12-16T16:55:55-03:00",
+        "cluster": "d3ec1abf84bebecb",
         "hidden": false
     },
     {

@@ -1,5 +1,5 @@
 {
-    "fetched_at": "2026-12-16T12:57:23-03:00",
+    "fetched_at": "2026-12-16T16:55:55-03:00",
     "name": "Grupo Cine Itapetininga",
     "url": "https://www.grupocine.com.br/itapetininga/programacao",
     "days": [
@@ -11,7 +11,7 @@
                     "url": "https://www.grupocine.com.br/filme/15049/vingadores-doutor-destino",
                     "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/15049_medio.jpg",
                     "tag": "Estreia",
-                    "rating": "A14",
+                    "rating": "14",
                     "genre": "Aventura, Ação",
                     "minutes": 165,
                     "sessions": [
@@ -45,10 +45,6 @@
                             "info": "Sala 2 · Dublado · 3D",
                             "times": [
                                 {
-                                    "time": "14:15",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS92aW5nYWRvcmVzLWRvdXRvci1kZXN0aW5vLTNkLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTE2LTEyLzExZjFmMzQxNTQ5YWIyMjY4MGU2OWFlOWJiYmM1YTEy"
-                                },
-                                {
                                     "time": "17:30",
                                     "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS92aW5nYWRvcmVzLWRvdXRvci1kZXN0aW5vLTNkLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTE2LTEyLzExZjFiZTkwNDFhN2RlNzA4MGU2OWFlOWJiYmM1YTEy"
                                 },
@@ -62,10 +58,6 @@
                             "info": "Sala 5 · Dublado · 2D · PREMIUM",
                             "times": [
                                 {
-                                    "time": "14:25",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS92aW5nYWRvcmVzLWRvdXRvci1kZXN0aW5vLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTE2LTEyLzExZjFmMzQxNTQ5YWIyNDA4MGU2OWFlOWJiYmM1YTEy"
-                                },
-                                {
                                     "time": "17:45",
                                     "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS92aW5nYWRvcmVzLWRvdXRvci1kZXN0aW5vLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTE2LTEyLzExZjFlOWE2Y2RlNTFmMDE4MGU2OWFlOWJiYmM1YTEy"
                                 },
@@ -78,10 +70,6 @@
                         {
                             "info": "Sala 3 · Dublado · 2D",
                             "times": [
-                                {
-                                    "time": "14:00",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS92aW5nYWRvcmVzLWRvdXRvci1kZXN0aW5vLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTE2LTEyLzExZjFmMzQxNTQ5YWIyMTg4MGU2OWFlOWJiYmM1YTEy"
-                                },
                                 {
                                     "time": "17:25",
                                     "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS92aW5nYWRvcmVzLWRvdXRvci1kZXN0aW5vLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTE2LTEyLzExZjFmMzQxNTQ5YWIyNzY4MGU2OWFlOWJiYmM1YTEy"
@@ -121,12 +109,7 @@
                     "sessions": [
                         {
                             "info": "Sala 1 · Dublado · 2D",
-                            "times": [
-                                {
-                                    "time": "14:30",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9lbmZlaXRpY2FkYXMtYmVtLXZpbmRvcy1hLWhleGUtZHViL2dydXBvLWNpbmUtaXRhcGV0aW5pbmdhLzIwMjYtMTYtMTIvMTFmMWYzNDE1NDlhYjI0ZTgwZTY5YWU5YmJiYzVhMTI"
-                                }
-                            ]
+                            "times": []
                         }
                     ]
                 },
@@ -141,12 +124,7 @@
                     "sessions": [
                         {
                             "info": "Sala 4 · Dublado · 2D",
-                            "times": [
-                                {
-                                    "time": "14:50",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9zaHJlay0yNS1hbml2ZXJzYXJpby1kdWIvZ3J1cG8tY2luZS1pdGFwZXRpbmluZ2EvMjAyNi0xNi0xMi8xMWYxZjM0MTU0OWFiMjY4ODBlNjlhZTliYmJjNWExMg"
-                                }
-                            ]
+                            "times": []
                         }
                     ]
                 }
@@ -160,7 +138,7 @@
                     "url": "https://www.grupocine.com.br/filme/15049/vingadores-doutor-destino",
                     "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/15049_medio.jpg",
                     "tag": "Estreia",
-                    "rating": "A14",
+                    "rating": "14",
                     "genre": "Aventura, Ação",
                     "minutes": 165,
                     "sessions": [
@@ -309,7 +287,7 @@
                     "url": "https://www.grupocine.com.br/filme/15049/vingadores-doutor-destino",
                     "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/15049_medio.jpg",
                     "tag": "Estreia",
-                    "rating": "A14",
+                    "rating": "14",
                     "genre": "Aventura, Ação",
                     "minutes": 165,
                     "sessions": [
@@ -458,7 +436,7 @@
                     "url": "https://www.grupocine.com.br/filme/15049/vingadores-doutor-destino",
                     "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/15049_medio.jpg",
                     "tag": "Estreia",
-                    "rating": "A14",
+                    "rating": "14",
                     "genre": "Aventura, Ação",
                     "minutes": 165,
                     "sessions": [
@@ -632,7 +610,7 @@
                     "url": "https://www.grupocine.com.br/filme/15049/vingadores-doutor-destino",
                     "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/15049_medio.jpg",
                     "tag": "Estreia",
-                    "rating": "A14",
+                    "rating": "14",
                     "genre": "Aventura, Ação",
                     "minutes": 165,
                     "sessions": [
@@ -806,7 +784,7 @@
                     "url": "https://www.grupocine.com.br/filme/15049/vingadores-doutor-destino",
                     "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/15049_medio.jpg",
                     "tag": "Estreia",
-                    "rating": "A14",
+                    "rating": "14",
                     "genre": "Aventura, Ação",
                     "minutes": 165,
                     "sessions": [
@@ -955,7 +933,7 @@
                     "url": "https://www.grupocine.com.br/filme/15049/vingadores-doutor-destino",
                     "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/15049_medio.jpg",
                     "tag": "Estreia",
-                    "rating": "A14",
+                    "rating": "14",
                     "genre": "Aventura, Ação",
                     "minutes": 165,
                     "sessions": [

@@ -1,9 +1,9 @@
 {
-    "fetched_at": "2026-12-16T12:57:23-03:00",
+    "fetched_at": "2026-12-16T16:55:55-03:00",
     "current": {
-        "temperature": 25.2,
+        "temperature": 23.6,
         "code": 95,
-        "time": "2026-12-16T12:45"
+        "time": "2026-12-16T16:45"
     },
     "daily": [
         {
