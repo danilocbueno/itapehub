@@ -1,0 +1,302 @@
+{
+    "date": "2026-12-15",
+    "attempts": 1,
+    "kind": "ia",
+    "article": {
+        "titulo": "Câmara aprova orçamento de R$ 1 bi e PF deflagra operação",
+        "linha_fina": "Carreta tomba na Raposo Tavares, homem é preso por golpe com Pix e cidade tem programação de fim de ano.",
+        "lide": "A Câmara Municipal de Itapetininga aprovou um orçamento recorde de mais de R$ 1 bilhão para 2027 e elegeu sua nova mesa diretora. Nesta terça-feira (15), a Polícia Federal realizou operação contra fraudes bancárias e uma carreta tombou na Rodovia Raposo Tavares.",
+        "blocos": [
+            {
+                "intertitulo": "Política e Contas",
+                "paragrafos": [
+                    "A Câmara Municipal de Itapetininga aprovou a proposta do Executivo para o orçamento municipal de 2027, estimado em mais de R$ 1 bilhão pela primeira vez na história da cidade.",
+                    "Na mesma sessão, o vereador Gê de Araújo foi eleito presidente do Legislativo para o novo biênio."
+                ],
+                "noticias": [
+                    "n9",
+                    "n13",
+                    "n15",
+                    "n20"
+                ]
+            },
+            {
+                "intertitulo": "Segurança e Trânsito",
+                "paragrafos": [
+                    "A Polícia Federal realizou diligências em Itapetininga nesta terça-feira (15) durante a Operação Speculum, que investiga uma organização criminosa suspeita de fraudes bancárias eletrônicas. A Polícia Civil também prendeu em flagrante um homem suspeito de aplicar golpes com Pix utilizando inteligência artificial.",
+                    "Na Rodovia Raposo Tavares, uma carreta tombou e interditou parcialmente a pista nesta terça-feira (15). Não houve feridos e o transbordo da carga está previsto para quarta-feira (16)."
+                ],
+                "noticias": [
+                    "n3",
+                    "n5",
+                    "n8",
+                    "n12"
+                ]
+            },
+            {
+                "intertitulo": "Natal e Serviços",
+                "paragrafos": [
+                    "A programação de fim de ano em Itapetininga conta com atrações do Natal Encantado na Praça Peixoto Gomide e a Festa de Fim de Ano, que começa neste sábado (19) na Avenida Cinco de Novembro.",
+                    "O Posto de Atendimento ao Trabalhador (PAT) oferece 422 vagas de emprego nesta quarta-feira (16). Estudantes de dez escolas públicas também arrecadaram 18,3 toneladas de materiais recicláveis em gincana da Sabesp."
+                ],
+                "noticias": [
+                    "n2",
+                    "n7",
+                    "n10",
+                    "n11",
+                    "n14",
+                    "n16"
+                ]
+            },
+            {
+                "intertitulo": "Previsão do Tempo",
+                "paragrafos": [
+                    "A previsão do tempo para esta terça-feira (15) em Itapetininga registrou sol com muitas nuvens, períodos de céu nublado e pancadas de chuva à noite, com temperaturas entre 21°C e 32°C."
+                ],
+                "noticias": [
+                    "n21"
+                ]
+            }
+        ]
+    },
+    "news": [
+        {
+            "id": "n1",
+            "title": "Festival de Xadrez reúne 39 jogadores em Itapetininga",
+            "summary": "O Festival de Xadrez de Itapetininga reuniu 39 jogadores no último sábado, 12 de dezembro, no Ginásio Municipal “Ayrton Senna da Silva”. O evento foi promovido pela Prefeitura, por meio da Secretaria de Esporte, Lazer e Juventude, e contou…",
+            "url": "https://jornalpanoramico.com.br/noticias/festival-de-xadrez-reune-39-jogadores-em-itapetininga/",
+            "image": "https://jornalpanoramico.com.br/wp-content/uploads/2026/12/original_WhatsApp-Image-2026-12-15-at-16.56.40-768x1024-1.jpeg",
+            "sources": [
+                "Panorâmico",
+                "Prefeitura"
+            ],
+            "time": "19:09"
+        },
+        {
+            "id": "n2",
+            "title": "Estudantes de Itapetininga arrecadam 18,3 toneladas de materiais recicláveis em gincana",
+            "summary": "Iniciativa da Sabesp envolveu 3.020 alunos de dez escolas públicas e mobilizou famílias e catadores entre agosto e novembro de 2026. Estudantes de dez escolas da rede pública de Itapetininga arrecadaram 18,3 toneladas de materiais…",
+            "url": "https://jornalpanoramico.com.br/noticias/estudantes-de-itapetininga-arrecadam-183-toneladas-de-materiais-reciclaveis-em-gincana/",
+            "image": "https://jornalpanoramico.com.br/wp-content/uploads/2026/12/original_WhatsApp-Image-2026-12-15-at-17.01.39.jpeg",
+            "sources": [
+                "Panorâmico",
+                "Prefeitura"
+            ],
+            "time": "18:02"
+        },
+        {
+            "id": "n3",
+            "title": "Polícia Federal realiza operação contra fraudes bancárias e cumpre mandados em Itapetininga",
+            "summary": "Itapetininga (SP) está entre as cidades onde a Polícia Federal realiza diligências nesta terça-feira (15) durante a Operação Speculum, que investiga uma organização criminosa suspeita de envolvimento em fraudes bancárias eletrônicas…",
+            "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/15/policia-federal-realiza-operacao-contra-fraudes-bancarias-e-cumpre-mandados-em-itapetininga.ghtml",
+            "image": "https://s2-g1.glbimg.com/QbkOGTd-s-LBVmopY_ZvNfltsZg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/z/J/LKTleTQM2IllNr70Opkg/befunky-collage-1-.jpg",
+            "sources": [
+                "g1",
+                "TVS+"
+            ],
+            "time": "13:08"
+        },
+        {
+            "id": "n4",
+            "title": "Suzano contribui para retirar 140 mil pessoas da linha da pobreza com geração de renda e inclusão produtiva",
+            "summary": "Resultado equivale a 71% da meta global da companhia para 2030 e contou com R$ 80 milhões em investimentos próprios e de parceiros no último ano",
+            "url": "https://www.jornaldeitapetininga.com.br/noticias/suzano-contribui-para-retirar-140-mil-pessoas-da-linha-da-pobreza-com-geracao-de-renda-e-inclusao-produtiva",
+            "image": "https://www.jornaldeitapetininga.com.br/arquivos_personalizados/uploads/noticias/fotos/suzano-contribui-para-retirar-140-mil-pessoas-da-linha-da-pobreza-com-geracao-de-renda-e-inclusao-produtiva-16af5e8bbd.jpg",
+            "sources": [
+                "Jornal",
+                "Correio"
+            ],
+            "time": "11:41"
+        },
+        {
+            "id": "n5",
+            "title": "Homem é preso suspeito de usar inteligência artificial para aplicar golpes com Pix no interior de SP",
+            "summary": "Um homem foi preso em flagrante por suspeita de estelionato nesta segunda-feira (14), em Itapetininga (SP). De acordo com a Polícia Civil, a Guarda Civil Municipal (GCM) recebeu uma ocorrência envolvendo um homem suspeito de aplicar golpes…",
+            "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/15/homem-e-preso-suspeito-de-usar-inteligencia-artificial-para-aplicar-golpes-com-pix-no-interior-de-sp.ghtml",
+            "image": "https://s2-g1.glbimg.com/LyFXOBFYNjMFk-SNf3FwYMD_eaA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/h/1/gLtCKFSTKK8c1Vesebyg/whatsapp-image-2026-12-15-at-09.05.48.jpeg",
+            "sources": [
+                "g1",
+                "Panorâmico"
+            ],
+            "time": "11:24"
+        },
+        {
+            "id": "n6",
+            "title": "Unimed Sul Paulista realiza 10ª edição de encontro com a imprensa",
+            "summary": "A Unimed Sul Paulista realizou, na noite da última segunda-feira (14), a 10ª edição do Encontro com a Imprensa, reunindo representantes de veículos de comunicação e formadores de opinião da região. O encontro contou com a presença dos três…",
+            "url": "https://www.jornaldeitapetininga.com.br/noticias/unimed-sul-paulista-realiza-10-edicao-de-encontro-com-a-imprensa",
+            "image": "https://www.jornaldeitapetininga.com.br/arquivos_personalizados/uploads/noticias/fotos/unimed-sul-paulista-realiza-10a-edicao-de-encontro-com-a-imprensa-91e166fc58.jpg",
+            "sources": [
+                "Jornal"
+            ],
+            "time": "23:18"
+        },
+        {
+            "id": "n7",
+            "title": "Reta final do “Natal Encantado” em Itapetininga promete agitar público na Praça Peixoto Gomide",
+            "summary": "A reta final do “Natal Encantado” na Praça Peixoto Gomide promete animar todos os públicos uma programação diversificada, reunindo música, dança, teatro, artesanato, gastronomia e atrações para toda a família.",
+            "url": "https://www.itapetininga.sp.gov.br/noticia/11135/reta-final-do-natal-encantado-em-itapetininga-promete-agitar-publico-na-praca-peixoto-gomide/",
+            "image": "https://www.itapetininga.sp.gov.br/admin/globalarq/noticia/noticia/651_366/44a2b10959dcec2c9882f46ab6c00fde.webp",
+            "sources": [
+                "Prefeitura"
+            ],
+            "time": "22:07"
+        },
+        {
+            "id": "n8",
+            "title": "Carreta permanece tombada na Raposo Tavares e retirada da carga está prevista para quarta-feira em Itapetininga",
+            "summary": "Uma carreta tombou e interditou parcialmente a Rodovia Raposo Tavares (SP-270), em Itapetininga (SP), na manhã desta terça-feira, 15 de dezembro. Ninguém ficou ferido. O transbordo da carga será realizado nesta quarta-feira, 16 de…",
+            "url": "https://jornalpanoramico.com.br/noticias/carreta-permanece-tombada-na-raposo-tavares-e-retirada-da-carga-esta-prevista-para-quarta-feira-em-itapetininga/",
+            "image": "https://jornalpanoramico.com.br/wp-content/uploads/2026/12/621c869c-c4bd-406a-950b-7cc760423fb4.jpg",
+            "sources": [
+                "Panorâmico"
+            ],
+            "time": "18:34"
+        },
+        {
+            "id": "n9",
+            "title": "Câmara de Itapetininga aprova orçamento recorde de mais de R$ 1 bilhão para 2027",
+            "summary": "Sessão legislativa também elegeu nova mesa diretora, enquanto comércio local projeta alta nas vendas de Natal e região registra chuvas e instabilidade.",
+            "url": "https://itapehub.com/programas/jornal-do-meio-dia/2026-12-15/",
+            "image": "https://i.ytimg.com/vi/-w2TdFow1lQ/hqdefault.jpg",
+            "sources": [
+                "Rádio Super Difusora · Jornal do Meio-Dia"
+            ],
+            "time": "18:14"
+        },
+        {
+            "id": "n10",
+            "title": "Natal Encantado e Feira da Lua têm programação até 23 de dezembro em Itapetininga",
+            "summary": "A programação de Natal em Itapetininga segue até o dia 23 de dezembro com atrações culturais na Praça Peixoto Gomide e uma edição especial da Feira da Lua na Praça Duque de Caxias, conhecida como Praça da Matriz. As atividades incluem…",
+            "url": "https://jornalpanoramico.com.br/noticias/natal-encantado-e-feira-da-lua-tem-programacao-ate-23-de-dezembro-em-itapetininga/",
+            "image": "https://jornalpanoramico.com.br/wp-content/uploads/2026/12/original_WhatsApp-Image-2026-12-15-at-17.47.12.jpeg",
+            "sources": [
+                "Panorâmico"
+            ],
+            "time": "18:12"
+        },
+        {
+            "id": "n11",
+            "title": "PAT de Itapetininga tem 422 vagas de emprego nesta quarta-feira, 16 de dezembro",
+            "summary": "O Posto de Atendimento ao Trabalhador (PAT) de Itapetininga oferece nesta terça-feira, dia 16 de dezembro, 422 vagas de emprego.",
+            "url": "https://www.itapetininga.sp.gov.br/noticia/11132/pat-de-itapetininga-tem-422-vagas-de-emprego-nesta-quarta-feira-16-de-dezembro/",
+            "image": "https://www.itapetininga.sp.gov.br/admin/globalarq/noticia/noticia/651_366/f25848ad252eba869852a3d67bd8bc7a.webp",
+            "sources": [
+                "Prefeitura"
+            ],
+            "time": "16:36"
+        },
+        {
+            "id": "n12",
+            "title": "Carreta tomba e interdita parcialmente Rodovia Raposo Tavares em Itapetininga",
+            "summary": "Uma carreta tombou e interditou parcialmente a Rodovia Raposo Tavares (SP-270), em Itapetininga (SP), na manhã desta terça-feira (15). Não houve feridos. Segundo a Motiva SPVias, concessionária que administra o trecho, o acidente aconteceu…",
+            "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/15/carreta-tomba-e-interdita-parcialmente-rodovia-raposo-tavares-em-itapetininga.ghtml",
+            "image": "https://s2-g1.glbimg.com/Ou1H2JdW6fW4CLwR1xH2lCtDMXo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/F/M/AjTBBwQXSIVutuTj2HWQ/621c869c-c4bd-406a-950b-7cc760423fb4.jpg",
+            "sources": [
+                "g1"
+            ],
+            "time": "15:16"
+        },
+        {
+            "id": "n13",
+            "title": "Câmara aprova orçamento municipal de R$ 1 bilhão para 2027 em Itapetininga",
+            "summary": "A Câmara Municipal de Itapetininga aprovou, na noite de segunda-feira, dia 14, a proposta do Executivo para o orçamento municipal de 2027, estimado em R$ 1.005....",
+            "url": "https://correiodeitapetininga.com.br/noticia/80958/camara-aprova-orcamento-municipal-de-r-1-bilhao-para-2027-em-itapetininga",
+            "image": "https://correiodeitapetininga.com.br/api/share-image/report/80958?v=Banner_67ae07d8-8d20-4bf8-8eff-1ddfe2f603b7_20261215174923.jpg",
+            "sources": [
+                "Correio"
+            ],
+            "time": "14:36"
+        },
+        {
+            "id": "n14",
+            "title": "Programa Telescópio aborda Festa de Fim de Ano em Itapetininga e Cristinas",
+            "summary": "Atração da TV Itapê exibida na terça-feira trouxe detalhes sobre as celebrações e os preparativos no município.",
+            "url": "https://itapehub.com/programas/telescopio/2026-12-15-festa-de-fim-de-ano-em-itapetininga-cristinas/",
+            "image": "https://i.ytimg.com/vi/rQbIHnO7OBw/hqdefault.jpg",
+            "sources": [
+                "TV Itapê · Telescópio"
+            ],
+            "time": "13:07"
+        },
+        {
+            "id": "n15",
+            "title": "Gê de Araújo é eleito presidente da Câmara de Itapetininga",
+            "summary": "O vereador Gê de Araújo (PP) foi eleito presidente da Câmara Municipal de Itapetininga na noite desta segunda-feira, dia 14. Ele comandará o Legislativo no biên...",
+            "url": "https://correiodeitapetininga.com.br/noticia/80957/ge-de-araujo-e-eleito-presidente-da-camara-de-itapetininga",
+            "image": "https://correiodeitapetininga.com.br/api/share-image/report/80957?v=Banner_28d85190-6e7b-4cc6-bc90-e47a3b651127_20261215154602.jpg",
+            "sources": [
+                "Correio"
+            ],
+            "time": "12:44"
+        },
+        {
+            "id": "n16",
+            "title": "Festa de Fim de Ano Itapetininga começa neste sábado (19)",
+            "summary": "A Festa de Fim de Ano Itapetininga começa neste sábado (19). O evento será realizado até 10 de janeiro de 2027, na Avenida Cinco de Novembro, em Itapetininga. Os preparativos para a festa já começaram, e o espaço está sendo organizado para…",
+            "url": "https://www.jornaldeitapetininga.com.br/noticias/festa-de-fim-de-ano-itapetininga-comeca-neste-sabado-19",
+            "image": "https://www.jornaldeitapetininga.com.br/arquivos_personalizados/uploads/noticias/fotos/festa-de-fim-de-ano-itapetininga-comeca-neste-sabado-19-3addd43af1.jpg",
+            "sources": [
+                "Jornal"
+            ],
+            "time": "12:34"
+        },
+        {
+            "id": "n17",
+            "title": "Polícia Rodoviária promove evento natalino com Papai Noel, atrações infantis e arrecadação de fraldas em Itapetininga",
+            "summary": "A Base da Polícia Rodoviária de Itapetininga realiza, na sexta-feira, dia 18, a 2ª edição consecutiva do Natal Iluminado. O evento será aberto ao público em ger...",
+            "url": "https://correiodeitapetininga.com.br/noticia/80956/policia-rodoviaria-promove-evento-natalino-com-papai-noel-atracoes-infantis-e-arrecadacao-de-fraldas-em-itapetininga",
+            "image": "https://correiodeitapetininga.com.br/api/share-image/report/80956?v=Banner_55da9110-32a0-439c-80f1-59ee6d994409_20261215150921.jpg",
+            "sources": [
+                "Correio"
+            ],
+            "time": "12:08"
+        },
+        {
+            "id": "n18",
+            "title": "Senac Itapetininga orienta comerciantes sobre estratégias para fortalecer as vendas de Natal",
+            "summary": "O Natal é um dos períodos mais importantes para o comércio, com oportunidades para atrair novos consumidores e ampliar as vendas. Para aproveitar o movimento, o...",
+            "url": "https://correiodeitapetininga.com.br/noticia/80954/senac-itapetininga-orienta-comerciantes-sobre-estrategias-para-fortalecer-as-vendas-de-natal",
+            "image": "https://correiodeitapetininga.com.br/api/share-image/report/80954?v=Banner_0a4c7229-c536-4afc-91ca-9650acc3dd8e_20261215150459.jpg",
+            "sources": [
+                "Correio"
+            ],
+            "time": "12:03"
+        },
+        {
+            "id": "n19",
+            "title": "Brasileiro morre engasgado durante confraternização com amigos no Chile",
+            "summary": "Um brasileiro morreu engasgado durante uma confraternização em Concepción, no Chile, na noite de sábado (12). A informação foi confirmada ao g1 pela família. Segundo os familiares, Rodrigo Vendramini Santos, de Itapetininga, no interior de…",
+            "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/15/engenheiro-de-itapetininga-morre-engasgado-no-chile.ghtml",
+            "image": "https://s2-g1.glbimg.com/3MBaaWRjFqJraSMvCldzgGBQ7gY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/k/a/MKuSFBQVGuvIBDDJYZJQ/untitled.jpg",
+            "sources": [
+                "g1"
+            ],
+            "time": "11:26"
+        },
+        {
+            "id": "n20",
+            "title": "Orçamento de Itapetininga supera R$ 1 bilhão pela 1ª vez em 2027; veja para onde vai o dinheiro",
+            "summary": "É a primeira vez que o orçamento do município ultrapassa a marca de R$ 1 bilhão, com valor de receitas e despesas fixado em R$ 1.005.497.360,00. 🔎 A Lei Orçamentária Anual (LOA) estima quanto o governo vai arrecadar e fixa onde esse…",
+            "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/15/orcamento-de-itapetininga-supera-r-1-bilhao-pela-1a-vez-em-2027-veja-para-onde-vai-o-dinheiro.ghtml",
+            "image": "https://s2-g1.glbimg.com/BE4CKGTV-jjgkaRzBa9Au43CAeQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/6/p/h4UjhPQAqDy7IW6DHBPg/3964874a-8054-4d5c-a604-8809b7d9bc4e.jpeg",
+            "sources": [
+                "g1"
+            ],
+            "time": "07:13"
+        },
+        {
+            "id": "n21",
+            "title": "Previsão do tempo hoje para Itapetininga (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+            "summary": "A previsão do tempo para esta terça-feira (15) para Itapetininga (SP) é de sol com muitas nuvens e períodos de céu nublado. Noite com pancadas de chuva. As máximas são de 32°C e as mínimas de 21°C. Clique aqui para ver a previsão em todo o…",
+            "url": "https://g1.globo.com/sp/itapetininga-regiao/previsao-do-tempo/noticia/2026/12/15/previsao-do-tempo-hoje-para-itapetininga-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
+            "image": "https://s2-g1.glbimg.com/3NIg3L0hhcGaQKaFUO_l9J9IW3I=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/c/6/9BJhFPQdeqOcS6ZhZMKg/previsao-tempo-itapetininga-2026-12-15-image-today.jpeg",
+            "sources": [
+                "g1"
+            ],
+            "time": "04:35"
+        }
+    ],
+    "written_by": "gemini:gemini-3.5-flash-lite",
+    "written_at": "2026-12-16T08:47:25-03:00"
+}
