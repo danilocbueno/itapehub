@@ -1,0 +1,40 @@
+{
+    "program": "telescopio",
+    "video": "Id_qDSquxNg",
+    "title": "Telescópio - 17/12/2026 - Poiésis Clube (Clube de Leitura de Poesia)",
+    "topic": "Poiésis Clube (Clube de Leitura de Poesia)",
+    "date": "2026-12-17",
+    "seconds": 3662,
+    "found_at": "2026-12-17T13:37:29-03:00",
+    "attempts": 1,
+    "article": {
+        "titulo": "Programa Telescópio aborda o Poiésis Clube e a leitura de poesia",
+        "linha_fina": "Edição do programa da TV Itapê exibida nesta quinta-feira destacou a iniciativa voltada à literatura e à poesia.",
+        "lide": "No programa Telescópio, da TV Itapê, de quinta-feira (17), o assunto em destaque foi o Poiésis Clube, um clube de leitura de poesia. A atração apresentou iniciativas voltadas ao incentivo literário.",
+        "blocos": [
+            {
+                "intertitulo": "Clube de Leitura",
+                "paragrafos": [
+                    "A edição de quinta-feira (17) do programa Telescópio foi dedicada ao Poiésis Clube, iniciativa voltada à leitura e apreciação de poesias. O programa abordou a atuação do grupo e sua proposta cultural."
+                ]
+            }
+        ],
+        "fechamento": "Detalhes sobre a programação e as atividades do clube de leitura podem ser conferidos no vídeo do programa.",
+        "participantes": [
+            {
+                "nome": "",
+                "papel": "apresentador"
+            }
+        ],
+        "momentos": [
+            {
+                "inicio": "00:00",
+                "segundos": 0,
+                "assunto": "Apresentação do Poiésis Clube no programa Telescópio"
+            }
+        ],
+        "omitidos": []
+    },
+    "written_by": "gemini:gemini-3.5-flash-lite agentic",
+    "written_at": "2026-12-17T13:37:29-03:00"
+}

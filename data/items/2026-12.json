@@ -1,5 +1,53 @@
 [
     {
+        "id": "7e321155c19a719b",
+        "source": "correio",
+        "url": "https://correiodeitapetininga.com.br/noticia/80969/ginasios-custarao-r-18-mi",
+        "title": "Ginásios custarão R$ 1,8 mi",
+        "summary": "No Correio há 20 anos",
+        "image": "https://correiodeitapetininga.com.br/api/share-image/report/80969?v=Banner_80c8bcda-da27-42c7-99c1-2a73e58cde0e_20261217161634.jpg",
+        "published_at": "2026-12-17T13:15:05-03:00",
+        "collected_at": "2026-12-17T13:37:16-03:00",
+        "cluster": "7e321155c19a719b",
+        "hidden": false
+    },
+    {
+        "id": "7f724cb1a916570a",
+        "source": "correio",
+        "url": "https://correiodeitapetininga.com.br/noticia/80965/casos-de-covid-19-aumentam-174-em-itapetininga",
+        "title": "Casos de Covid-19 aumentam 174% em Itapetininga",
+        "summary": "O número de casos de Covid-19 em Itapetininga aumentou 174,7% em um período de dois meses, conforme dados divulgados pela Prefeitura. Até outubro, o município h...",
+        "image": "https://correiodeitapetininga.com.br/api/share-image/report/80965?v=Banner_2b80926f-42f8-41d3-9d57-c8314ffdd9dd_20261217150117.jpg",
+        "published_at": "2026-12-17T11:53:00-03:00",
+        "collected_at": "2026-12-17T13:37:16-03:00",
+        "cluster": "7f724cb1a916570a",
+        "hidden": false
+    },
+    {
+        "id": "e5aec3aab2f2953b",
+        "source": "correio",
+        "url": "https://correiodeitapetininga.com.br/noticia/80964/cetesb-multa-prefeitura-de-itapetininga-em-r-25-mil-por-descarte-irregular-de-lixo-em-terreno-publico",
+        "title": "Cetesb multa Prefeitura de Itapetininga em R$ 25 mil por descarte irregular de lixo em terreno público",
+        "summary": "A Companhia Ambiental do Estado de São Paulo (Cetesb) multou a Prefeitura de Itapetininga em R$ 25 mil após constatar o descarte irregular de resíduos em um ant...",
+        "image": "https://correiodeitapetininga.com.br/api/share-image/report/80964?v=Banner_70805415-c093-483c-8650-f0474fbe0714_20261217130844.jpg",
+        "published_at": "2026-12-17T09:57:00-03:00",
+        "collected_at": "2026-12-17T13:37:16-03:00",
+        "cluster": "e5aec3aab2f2953b",
+        "hidden": false
+    },
+    {
+        "id": "bc4e40a0b88cc582",
+        "source": "correio",
+        "url": "https://correiodeitapetininga.com.br/noticia/80966/sesi-itapetininga-promove-oficinas-gratuitas-de-bordado-e-carimbos-natalinos",
+        "title": "Sesi Itapetininga promove oficinas gratuitas de bordado e carimbos natalinos",
+        "summary": "O Sesi Itapetininga promove duas oficinas gratuitas de artes visuais com temática natalina nos dias 18 e 19 de dezembro. As atividades propõem experiências manu...",
+        "image": "https://correiodeitapetininga.com.br/api/share-image/report/80966?v=Banner_b46d7a78-81f7-44e9-9dd8-2816f1ef0331_20261217145621.jpg",
+        "published_at": "2026-12-17T09:30:00-03:00",
+        "collected_at": "2026-12-17T13:37:16-03:00",
+        "cluster": "bc4e40a0b88cc582",
+        "hidden": false
+    },
+    {
         "id": "6d490124813c2597",
         "source": "g1",
         "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/17/viajante-esportista-e-comunicativo-quem-era-o-brasileiro-que-morreu-engasgado-em-churrasco-com-amigos-no-chile.ghtml",

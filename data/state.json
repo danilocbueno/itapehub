@@ -1,26 +1,26 @@
 {
     "sources": {
         "camara": {
-            "last_success": "2026-12-17T08:39:31-03:00",
+            "last_success": "2026-12-17T13:37:16-03:00",
             "last_count": 10,
             "etag": null,
-            "last_modified": "Thu, 17 Dec 2026 11:39:47 GMT",
+            "last_modified": "Thu, 17 Dec 2026 16:37:18 GMT",
             "errors": 0,
             "last_error": null,
             "last_new_at": "2026-11-27T16:29:18-03:00"
         },
         "correio": {
-            "last_success": "2026-12-16T22:25:30-03:00",
+            "last_success": "2026-12-17T13:37:16-03:00",
             "last_count": 25,
             "etag": null,
             "last_modified": null,
-            "errors": 2,
-            "last_error": "Connection refused for URI https://correiodeitapetininga.com.br/sitemap.xml",
-            "last_new_at": "2026-12-16T16:55:55-03:00",
+            "errors": 0,
+            "last_error": null,
+            "last_new_at": "2026-12-17T13:37:16-03:00",
             "last_error_at": "2026-12-17T08:39:31-03:00"
         },
         "folha": {
-            "last_success": "2026-12-17T08:39:31-03:00",
+            "last_success": "2026-12-17T13:37:16-03:00",
             "last_count": 3,
             "etag": null,
             "last_modified": null,
@@ -29,9 +29,9 @@
             "last_error_at": "2026-12-04T16:05:03-03:00"
         },
         "g1": {
-            "last_success": "2026-12-17T08:39:31-03:00",
+            "last_success": "2026-12-17T13:37:16-03:00",
             "last_count": 100,
-            "etag": "\"1228d87046d2ee1c04e0879413dc3affe72840a1\"",
+            "etag": "\"65cb2e543a73ffa01d53ebf02721eba6d3a2ba43\"",
             "last_modified": null,
             "errors": 0,
             "last_error": null,
@@ -39,7 +39,7 @@
             "last_error_at": "2026-12-04T02:56:01-03:00"
         },
         "jornal": {
-            "last_success": "2026-12-17T08:39:31-03:00",
+            "last_success": "2026-12-17T13:37:16-03:00",
             "last_count": 50,
             "etag": null,
             "last_modified": null,
@@ -49,27 +49,27 @@
             "last_error_at": "2026-12-14T19:33:09-03:00"
         },
         "ola": {
-            "last_success": "2026-12-16T22:25:30-03:00",
+            "last_success": "2026-12-17T13:37:16-03:00",
             "last_count": 50,
             "etag": "W/\"e94da16100f4dace5514fc2b8027f773\"",
             "last_modified": null,
-            "errors": 2,
-            "last_error": "cURL error 28: Connection timed out after 10000 milliseconds (see https://curl.se/libcurl/c/libcurl-errors.html) for https://olaitapetininga.com.br/feed",
+            "errors": 0,
+            "last_error": null,
             "last_new_at": "2026-12-11T00:30:50-03:00",
             "last_error_at": "2026-12-17T08:39:31-03:00"
         },
         "panoramico": {
-            "last_success": "2026-12-16T22:25:30-03:00",
+            "last_success": "2026-12-17T13:37:16-03:00",
             "last_count": 10,
             "etag": "W/\"ab93519b8e3ea70ff895dfd4827c56cb\"",
             "last_modified": "Wed, 16 Dec 2026 20:46:29 GMT",
-            "errors": 2,
-            "last_error": "cURL error 28: Connection timed out after 10000 milliseconds (see https://curl.se/libcurl/c/libcurl-errors.html) for https://jornalpanoramico.com.br/feed/",
+            "errors": 0,
+            "last_error": null,
             "last_new_at": "2026-12-16T22:25:30-03:00",
             "last_error_at": "2026-12-17T08:39:31-03:00"
         },
         "prefeitura": {
-            "last_success": "2026-12-17T08:39:31-03:00",
+            "last_success": "2026-12-17T13:37:16-03:00",
             "last_count": 7,
             "etag": null,
             "last_modified": null,
@@ -79,17 +79,17 @@
             "last_error_at": "2026-12-04T16:05:03-03:00"
         },
         "tvsmais": {
-            "last_success": "2026-12-16T22:25:30-03:00",
+            "last_success": "2026-12-17T13:37:16-03:00",
             "last_count": 10,
             "etag": null,
-            "last_modified": "Wed, 16 Dec 2026 22:51:18 GMT",
-            "errors": 2,
-            "last_error": "Formato: Feed inválido:  is invalid XML, likely due to invalid characters. XML error: Mismatched tag at line 92, column 8",
+            "last_modified": "Thu, 17 Dec 2026 15:30:15 GMT",
+            "errors": 0,
+            "last_error": null,
             "last_new_at": "2026-12-16T22:25:30-03:00",
             "last_error_at": "2026-12-17T08:39:31-03:00"
         },
         "xeh": {
-            "last_success": "2026-12-17T08:39:31-03:00",
+            "last_success": "2026-12-17T13:37:16-03:00",
             "last_count": 10,
             "etag": null,
             "last_modified": "Tue, 03 Nov 2026 20:55:17 GMT",
