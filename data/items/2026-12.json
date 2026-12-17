@@ -1,5 +1,53 @@
 [
     {
+        "id": "7490ed28ecd2d8f0",
+        "source": "g1",
+        "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/16/engasgo-saiba-identificar-sinais-de-emergencia-e-como-fazer-manobra-de-desobstrucao-das-vias-aereas.ghtml",
+        "title": "Engasgo: saiba identificar sinais de emergência e como fazer manobra de desobstrução das vias aéreas",
+        "summary": "Com a proximidade das festas de fim de ano, período marcado por confraternizações e refeições em família, conhecer as técnicas de primeiros socorros pode fazer a diferença enquanto o atendimento especializado não chega. A enfermeira…",
+        "image": "https://s2-g1.glbimg.com/GX3Qvm60zXH8IGZX0Da9wabDBI0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/s/S/sUIyk3RrGRE9AkfrRwfQ/img-4791-frame-1181.jpeg",
+        "published_at": "2026-12-16T19:25:34-03:00",
+        "collected_at": "2026-12-16T22:25:30-03:00",
+        "cluster": "7490ed28ecd2d8f0",
+        "hidden": false
+    },
+    {
+        "id": "aceeec5bf7c85f17",
+        "source": "panoramico",
+        "url": "https://jornalpanoramico.com.br/noticias/camara-de-itapetininga-elege-ge-de-araujo-para-a-presidencia-no-bienio-2027-2028/",
+        "title": "Câmara de Itapetininga elege Gê de Araújo para a presidência no biênio 2027-2028",
+        "summary": "O vereador Gê de Araújo (PP) foi eleito presidente da Câmara Municipal de Itapetininga (SP) para o biênio 2027-2028. A eleição ocorreu na segunda-feira, 14 de dezmbro, durante sessão legislativa, por meio de votação de chapa única. Além do…",
+        "image": "https://jornalpanoramico.com.br/wp-content/uploads/2026/12/CAMARA-MUNICIPAL-DE-ITAPETININGA-110123.jpg",
+        "published_at": "2026-12-16T17:46:28-03:00",
+        "collected_at": "2026-12-16T22:25:30-03:00",
+        "cluster": "aceeec5bf7c85f17",
+        "hidden": false
+    },
+    {
+        "id": "e58c3b3f18c7b044",
+        "source": "panoramico",
+        "url": "https://jornalpanoramico.com.br/noticias/pat-de-itapetininga-oferece-421-vagas-de-emprego-nesta-quinta-feira/",
+        "title": "PAT de Itapetininga oferece 421 vagas de emprego nesta quinta-feira",
+        "summary": "O Posto de Atendimento ao Trabalhador (PAT) de Itapetininga disponibiliza 421 vagas de emprego nesta quinta-feira, dia 17 de dezembro. As oportunidades estão distribuídas entre candidatos com e sem experiência, jovens aprendizes…",
+        "image": "https://assets.mktnaweb.com/accounts/2021/11/12/171464/pictures/7328/original_PAT%2017-12.png?1797444234",
+        "published_at": "2026-12-16T17:11:38-03:00",
+        "collected_at": "2026-12-16T22:25:30-03:00",
+        "cluster": "9f1ba3160fedab00",
+        "hidden": false
+    },
+    {
+        "id": "ac577c21114f6f51",
+        "source": "tvsmais",
+        "url": "https://www.tvsmais.com.br/engenheiro-de-itapetininga-morre-apos-engasgar-durante-churrasco-no-chile/",
+        "title": "Engenheiro de Itapetininga morre após engasgar durante churrasco no Chile",
+        "summary": "Brasileiro de 44 anos participava de uma confraternização em Concepción; família organiza o traslado do corpo para o Brasil e ainda não definiu a data do sepultamento",
+        "image": "https://www.tvsmais.com.br/wp-content/uploads/2026/12/Engenheiro-de-Itapetininga-morre-apos-engasgar-durante-churrasco-no-Chile.png",
+        "published_at": "2026-12-16T16:58:34-03:00",
+        "collected_at": "2026-12-16T22:25:30-03:00",
+        "cluster": "473a974651c686d4",
+        "hidden": false
+    },
+    {
         "id": "9f1ba3160fedab00",
         "source": "prefeitura",
         "url": "https://www.itapetininga.sp.gov.br/noticia/11137/pat-de-itapetininga-tem-421-vagas-de-emprego-nesta-quinta-feira-17-de-dezembro/",

@@ -6,6 +6,36 @@
     "date": "2026-12-16",
     "seconds": 4343,
     "found_at": "2026-12-16T16:56:09-03:00",
-    "attempts": 0,
-    "error": "gemini-3.5-flash-lite agentic: HTTP 503: gemini-3.5-flash-lite is currently experiencing high demand, spikes in demand are usually temporary. Please try again later. | gemini-3.5-flash-lite static: HTTP 400: The YouTube video cannot be processed: no supported video format is available for it."
+    "attempts": 1,
+    "article": {
+        "titulo": "Programa Telescópio discute arte, cultura e trabalho social",
+        "linha_fina": "Edição da TV Itapê abordou temas culturais, poesia, música e ações sociais.",
+        "lide": "No programa Telescópio, da TV Itapê, transmitido no programa de quarta-feira (16), foram abordados temas como arte, cultura, música, poesia e trabalho social.",
+        "blocos": [
+            {
+                "intertitulo": "Arte e Cultura",
+                "paragrafos": [
+                    "A edição abordou conteúdos voltados à arte, à cultura, à música e à poesia."
+                ]
+            },
+            {
+                "intertitulo": "Trabalho Social",
+                "paragrafos": [
+                    "O programa também apresentou discussões e informações sobre o trabalho social."
+                ]
+            }
+        ],
+        "fechamento": "",
+        "participantes": [],
+        "momentos": [
+            {
+                "inicio": "00:00",
+                "segundos": 0,
+                "assunto": "Apresentação dos temas de arte, cultura e trabalho social"
+            }
+        ],
+        "omitidos": []
+    },
+    "written_by": "gemini:gemini-3.5-flash-lite agentic",
+    "written_at": "2026-12-16T22:25:56-03:00"
 }
