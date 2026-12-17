@@ -5,5 +5,76 @@
     "topic": "",
     "date": "2026-12-14",
     "seconds": 3478,
-    "found_at": "2026-12-14T19:33:27-03:00"
+    "found_at": "2026-12-14T19:33:27-03:00",
+    "attempts": 1,
+    "article": {
+        "titulo": "Fatec Itapetininga abre inscrições para minicurso gratuito de IA",
+        "linha_fina": "Aulas presenciais ocorrem em janeiro e CDHU realiza plantão de renegociação de dívidas habitacionais nesta semana na cidade.",
+        "lide": "No Jornal do Meio-Dia desta segunda-feira (14), na Rádio Super Difusora, a Faculdade de Tecnologia de Itapetininga anunciou inscrições abertas para um minicurso gratuito de criação de projetos digitais com inteligência artificial. A edição também destacou o mutirão da CDHU e campanha de doação de sangue.",
+        "blocos": [
+            {
+                "intertitulo": "Minicurso Gratuito",
+                "paragrafos": [
+                    "A Faculdade de Tecnologia (Fatec) de Itapetininga está com inscrições abertas para um minicurso gratuito de criação de projetos digitais com inteligência artificial, utilizando ferramentas gratuitas. As aulas presenciais serão realizadas entre os dias 11 e 26 de janeiro de 2027, das 18h30 às 22h30.",
+                    "Segundo a instituição, o curso é voltado para estudantes e interessados em aprender a desenvolver projetos e aplicativos. As inscrições gratuitas podem ser feitas até sexta-feira (18) pelo perfil do Instagram da Fatec Itapetininga."
+                ]
+            },
+            {
+                "intertitulo": "Renegociação CDHU",
+                "paragrafos": [
+                    "Moradores que possuem casas financiadas pela CDHU com prestações atrasadas terão a oportunidade de renegociar a dívida nesta terça e quarta-feira. A companhia realiza um plantão de atendimento no Fundo Social de Solidariedade, localizado na Praça Gaspar Ricardo, 68.",
+                    "De acordo com a organização, o atendimento acontece das 9h às 17h, com possibilidade de renegociação de débitos e parcelamentos sem entrada, conforme a realidade financeira de cada família."
+                ]
+            },
+            {
+                "intertitulo": "Doação de Sangue",
+                "paragrafos": [
+                    "O grupo Amigos do Sangue de Itapê realiza neste sábado (19) uma campanha de doação em parceria com o Hospital Amaral Carvalho de Jaú. A ação acontece na Faculdade Anhanguera, das 7h às 10h30.",
+                    "A organização informou que ainda são necessários voluntários para atingir a meta de doações para o banco de sangue do hospital."
+                ]
+            }
+        ],
+        "fechamento": "O plantão de renegociação da CDHU ocorre na terça e quarta-feira, das 9h às 17h, na Praça Gaspar Ricardo, 68. A campanha de doação de sangue será no sábado (19), das 7h às 10h30, na Faculdade Anhanguera.",
+        "participantes": [
+            {
+                "nome": "Antonio Rodrigues",
+                "papel": "apresentador"
+            },
+            {
+                "nome": "Juliana Fernandes",
+                "papel": "apresentadora"
+            }
+        ],
+        "momentos": [
+            {
+                "inicio": "02:31",
+                "segundos": 151,
+                "assunto": "Mutirão da CDHU para renegociação de dívidas"
+            },
+            {
+                "inicio": "06:37",
+                "segundos": 397,
+                "assunto": "Detalhes do plantão de atendimento da CDHU"
+            },
+            {
+                "inicio": "10:48",
+                "segundos": 648,
+                "assunto": "Minicurso gratuito de inteligência artificial na Fatec"
+            },
+            {
+                "inicio": "30:31",
+                "segundos": 1831,
+                "assunto": "Campanha de doação de sangue na Faculdade Anhanguera"
+            }
+        ],
+        "omitidos": [
+            "02:54 - Busca por jovem desaparecido após entrar em água em balneário em Guareí, por tratar de assunto sensível",
+            "42:41 - Anúncio de falecimento e velório de Hélio Antônio Carneiro, por se tratar de óbito",
+            "43:14 - Anúncio de falecimento e velório de Sélio Aires dos Santos, por se tratar de óbito",
+            "43:43 - Anúncio de falecimento e velório de Daniele Aparecida Clemente dos Santos, por se tratar de óbito",
+            "44:08 - Anúncio de falecimento e velório de José Maria de Camargo Júnior, por se tratar de óbito"
+        ]
+    },
+    "written_by": "gemini:gemini-3.5-flash-lite static",
+    "written_at": "2026-12-17T08:40:26-03:00"
 }
