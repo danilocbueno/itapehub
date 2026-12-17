@@ -5,5 +5,82 @@
     "topic": "",
     "date": "2026-12-16",
     "seconds": 3508,
-    "found_at": "2026-12-16T16:56:09-03:00"
+    "found_at": "2026-12-16T16:56:09-03:00",
+    "attempts": 1,
+    "article": {
+        "titulo": "Polícia Rodoviária promove 2º Natal Iluminado em Itapetininga",
+        "linha_fina": "Campanha solidária arrecada fraldas geriátricas para o Lar São Vicente de Paulo com evento na base da Rodovia Raposo Tavares.",
+        "lide": "No Jornal do Meio-Dia de quarta-feira (16), a Polícia Rodoviária anunciou a segunda edição do Natal Iluminado em Itapetininga. Segundo a capitã Ângera Maria Rocha, a campanha solidária arrecada fraldas geriátricas para o Lar São Vicente de Paulo.",
+        "blocos": [
+            {
+                "intertitulo": "Natal Iluminado",
+                "paragrafos": [
+                    "A ação solidária ocorre nesta sexta-feira (18), a partir das 17h, na base do policiamento rodoviário situada no quilômetro 166 da Rodovia Raposo Tavares, em Itapetininga.",
+                    "A programação conta com exposição de viaturas e equipamentos, recepção da banda do Instituto Federal, brincadeiras para as crianças e a visita do Papai Noel. As doações de fraldas geriátricas para o Lar São Vicente de Paulo podem ser entregues em qualquer base da Polícia Rodoviária."
+                ]
+            },
+            {
+                "intertitulo": "Voluntariado na OIPA",
+                "paragrafos": [
+                    "A União Internacional Protagonista dos Animais busca novos voluntários em Itapetininga para atuar em quatro áreas: marketing, fotografia, serviços administrativos e divulgação nas redes sociais como influenciadores digitais.",
+                    "O trabalho é voluntário e sem remuneração, com o objetivo de ampliar a divulgação das ações e melhorar o atendimento aos animais acolhidos pela entidade na cidade."
+                ]
+            },
+            {
+                "intertitulo": "Alerta de chuvas",
+                "paragrafos": [
+                    "A previsão do tempo para esta quarta-feira (16) indica instabilidade, com pancadas de chuva, rajadas de vento e possibilidade de granizo em Itapetininga e região devido à passagem de uma frente fria.",
+                    "A Defesa Civil do Estado emitiu alerta para tempestades com acumulados entre 50 e 100 milímetros. Moradores de áreas próximas ao Rio Itapetininga devem redobrar os cuidados devido aos efeitos persistentes do transbordamento ocorrido em setembro."
+                ]
+            }
+        ],
+        "fechamento": "O evento do Natal Iluminado será nesta sexta-feira (18), às 17h, na base da Polícia Rodoviária (km 166 da Rodovia Raposo Tavares).",
+        "participantes": [
+            {
+                "nome": "Antônio Rodrigues",
+                "papel": "apresentador"
+            },
+            {
+                "nome": "Juliana Fernandes",
+                "papel": "apresentadora"
+            },
+            {
+                "nome": "Ângera Maria Rocha",
+                "papel": "capitã da Polícia Rodoviária - 5º BPRV"
+            }
+        ],
+        "momentos": [
+            {
+                "inicio": "06:46",
+                "segundos": 406,
+                "assunto": "Abertura do Jornal do Meio-Dia"
+            },
+            {
+                "inicio": "08:20",
+                "segundos": 500,
+                "assunto": "Segunda edição do Natal Iluminado da Polícia Rodoviária"
+            },
+            {
+                "inicio": "09:16",
+                "segundos": 556,
+                "assunto": "Data, horário e local do evento solidário"
+            },
+            {
+                "inicio": "11:16",
+                "segundos": 676,
+                "assunto": "Como entregar doações de fraldas geriátricas"
+            },
+            {
+                "inicio": "29:18",
+                "segundos": 1758,
+                "assunto": "OIPA busca voluntários em Itapetininga"
+            }
+        ],
+        "omitidos": [
+            "02:31 - Prisão de suspeito de furto em Itapetininga por envolver investigação de crime",
+            "39:50 - Prisão de dez pessoas suspeitas de participar de roubos a farmácias em Sorocaba e na capital"
+        ]
+    },
+    "written_by": "gemini:gemini-3.5-flash-lite static",
+    "written_at": "2026-12-17T03:00:29-03:00"
 }

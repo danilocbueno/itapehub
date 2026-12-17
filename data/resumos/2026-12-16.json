@@ -1,0 +1,240 @@
+{
+    "date": "2026-12-16",
+    "attempts": 1,
+    "kind": "ia",
+    "article": {
+        "titulo": "Engenheiro itapetiningano morre no Chile e polícia prende suspeito de roubo",
+        "linha_fina": "PAT abre 421 vagas de emprego, Câmara define nova presidência e Sebrae premia Itapetininga.",
+        "lide": "Um engenheiro de 44 anos natural de Itapetininga morreu após se engasgar em uma confraternização no Chile. Na segurança, a polícia prendeu um investigado por roubo e recuperou uma moto furtada.",
+        "blocos": [
+            {
+                "intertitulo": "Segurança Pública",
+                "paragrafos": [
+                    "A Polícia Civil prendeu em Carapicuíba um homem investigado por roubo a residência cometido em junho na Vila Mazzei, em Itapetininga. O suspeito foi identificado após a sogra reconhecê-lo em fotos do crime.",
+                    "Além disso, a Polícia Militar recuperou uma motocicleta furtada e apreendeu dois adolescentes durante patrulhamento na madrugada."
+                ],
+                "noticias": [
+                    "n10",
+                    "n11",
+                    "n15"
+                ]
+            },
+            {
+                "intertitulo": "Economia e Gestão",
+                "paragrafos": [
+                    "O Posto de Atendimento ao Trabalhador (PAT) de Itapetininga oferece 421 vagas de emprego.",
+                    "O Sebrae Aqui do município também conquistou o Selo Ouro de Referência em Atendimento 2026 pelo terceiro ano consecutivo."
+                ],
+                "noticias": [
+                    "n1",
+                    "n8"
+                ]
+            },
+            {
+                "intertitulo": "Poder Legislativo",
+                "paragrafos": [
+                    "O vereador Gê de Araújo (PP) foi eleito presidente da Câmara Municipal de Itapetininga para o biênio 2027-2028. A votação ocorreu em chapa única durante sessão legislativa."
+                ],
+                "noticias": [
+                    "n4",
+                    "n12"
+                ]
+            },
+            {
+                "intertitulo": "Geral e Solidariedade",
+                "paragrafos": [
+                    "Familiares e amigos prestaram homenagens ao engenheiro Rodrigo Vendramini Santos, de 44 anos, que morreu após se engasgar durante um churrasco em Concepción, no Chile.",
+                    "Na área social, a Polícia Rodoviária promove o segundo Natal Iluminado para arrecadar fraldas geriátricas destinadas ao Lar São Vicente de Paulo."
+                ],
+                "noticias": [
+                    "n2",
+                    "n9",
+                    "n14",
+                    "n7"
+                ]
+            }
+        ]
+    },
+    "news": [
+        {
+            "id": "n1",
+            "title": "PAT de Itapetininga tem 421 vagas de emprego nesta quinta-feira, 17 de dezembro",
+            "summary": "O Posto de Atendimento ao Trabalhador (PAT) de Itapetininga oferece nesta quinta-feira, dia 17 de dezembro, 421 vagas de emprego.",
+            "url": "https://www.itapetininga.sp.gov.br/noticia/11137/pat-de-itapetininga-tem-421-vagas-de-emprego-nesta-quinta-feira-17-de-dezembro/",
+            "image": "https://www.itapetininga.sp.gov.br/admin/globalarq/noticia/noticia/651_366/c7162e81b2fe224deb477e64f7142fbd.webp",
+            "sources": [
+                "Prefeitura",
+                "Panorâmico"
+            ],
+            "time": "16:55"
+        },
+        {
+            "id": "n2",
+            "title": "Itapetiningano de 44 anos morre após se engasgar durante confraternização no Chile",
+            "summary": "O engenheiro Rodrigo Vendramini Santos, de 44 anos, natural de Itapetininga, morreu após se engasgar durante uma confraternização com amigos em Concepción, no C...",
+            "url": "https://correiodeitapetininga.com.br/noticia/80960/itapetiningano-de-44-anos-morre-apos-se-engasgar-durante-confraternizacao-no-chile",
+            "image": "https://correiodeitapetininga.com.br/api/share-image/report/80960?v=Banner_1fdbf9b3-7124-4163-946d-2d17fe85c635_20261216134603.jpg",
+            "sources": [
+                "Correio",
+                "TVS+"
+            ],
+            "time": "10:20"
+        },
+        {
+            "id": "n3",
+            "title": "Engasgo: saiba identificar sinais de emergência e como fazer manobra de desobstrução das vias aéreas",
+            "summary": "Com a proximidade das festas de fim de ano, período marcado por confraternizações e refeições em família, conhecer as técnicas de primeiros socorros pode fazer a diferença enquanto o atendimento especializado não chega. A enfermeira…",
+            "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/16/engasgo-saiba-identificar-sinais-de-emergencia-e-como-fazer-manobra-de-desobstrucao-das-vias-aereas.ghtml",
+            "image": "https://s2-g1.glbimg.com/GX3Qvm60zXH8IGZX0Da9wabDBI0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/s/S/sUIyk3RrGRE9AkfrRwfQ/img-4791-frame-1181.jpeg",
+            "sources": [
+                "g1"
+            ],
+            "time": "19:25"
+        },
+        {
+            "id": "n4",
+            "title": "Câmara de Itapetininga elege Gê de Araújo para a presidência no biênio 2027-2028",
+            "summary": "O vereador Gê de Araújo (PP) foi eleito presidente da Câmara Municipal de Itapetininga (SP) para o biênio 2027-2028. A eleição ocorreu na segunda-feira, 14 de dezmbro, durante sessão legislativa, por meio de votação de chapa única. Além do…",
+            "url": "https://jornalpanoramico.com.br/noticias/camara-de-itapetininga-elege-ge-de-araujo-para-a-presidencia-no-bienio-2027-2028/",
+            "image": "https://jornalpanoramico.com.br/wp-content/uploads/2026/12/CAMARA-MUNICIPAL-DE-ITAPETININGA-110123.jpg",
+            "sources": [
+                "Panorâmico"
+            ],
+            "time": "17:46"
+        },
+        {
+            "id": "n5",
+            "title": "Programa Telescópio discute arte, cultura e trabalho social",
+            "summary": "Edição da TV Itapê abordou temas culturais, poesia, música e ações sociais.",
+            "url": "https://itapehub.com/programas/telescopio/2026-12-16-arte-cultura-musica-poesia-e-trabalho-social/",
+            "image": "https://i.ytimg.com/vi/mBoX5B6e15g/hqdefault.jpg",
+            "sources": [
+                "TV Itapê · Telescópio"
+            ],
+            "time": "13:12"
+        },
+        {
+            "id": "n6",
+            "title": "Nascida no Natal, itapetiningana transforma paixão pela data em coleção com mais de 700 peças",
+            "summary": "Rosana Iglésias, moradora de Itapetininga, nasceu justamente no dia 25 de dezembro e carrega desde a infância uma paixão especial pela data. Há quase 30 anos, e...",
+            "url": "https://correiodeitapetininga.com.br/noticia/80962/nascida-no-natal-itapetiningana-transforma-paixao-pela-data-em-colecao-com-mais-de-700-pecas",
+            "image": "https://correiodeitapetininga.com.br/api/share-image/report/80962?v=Banner_694a9db6-0c2b-4466-ad4c-06afcdce229f_20261216162242.jpg",
+            "sources": [
+                "Correio"
+            ],
+            "time": "13:04"
+        },
+        {
+            "id": "n7",
+            "title": "Polícia Rodoviária promove 2º Natal Iluminado em Itapetininga",
+            "summary": "Campanha solidária arrecada fraldas geriátricas para o Lar São Vicente de Paulo com evento na base da Rodovia Raposo Tavares.",
+            "url": "https://itapehub.com/programas/jornal-do-meio-dia/2026-12-16/",
+            "image": "https://i.ytimg.com/vi/w8Cf_I006IQ/hqdefault.jpg",
+            "sources": [
+                "Rádio Super Difusora · Jornal do Meio-Dia"
+            ],
+            "time": "12:58"
+        },
+        {
+            "id": "n8",
+            "title": "Itapetininga conquista Selo Ouro do Sebrae pelo 3º ano consecutivo",
+            "summary": "O Sebrae Aqui de Itapetininga - Unidade I conquistou, pelo 3º ano consecutivo, o Selo Ouro de Referência em Atendimento 2026 do Sebrae-SP. A premiação ocorreu nesta terça-feira (15), de forma online.",
+            "url": "https://www.itapetininga.sp.gov.br/noticia/11136/itapetininga-conquista-selo-ouro-do-sebrae-pelo-3-ano-consecutivo/",
+            "image": "https://www.itapetininga.sp.gov.br/admin/globalarq/noticia/noticia/651_366/1f8c7c8a93584b46c22eb0fd7b53858b.webp",
+            "sources": [
+                "Prefeitura"
+            ],
+            "time": "12:57"
+        },
+        {
+            "id": "n9",
+            "title": "'Percebemos o quão grande ele era', diz irmão de brasileiro que morreu engasgado durante churrasco com amigos no Chile",
+            "summary": "Em um discurso emocionado e levemente descontraído, Guilherme Vendramini lembrou do irmão mais novo, o engenheiro mecatrônico Rodrigo Vendramini, durante uma missa realizada nesta quarta-feira (16) em Concepción, no Chile. Ele morreu…",
+            "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/16/percebemos-o-quao-grande-ele-era-diz-irmao-de-brasileiro-que-morreu-engasgado-durante-churrasco-com-amigos-no-chile.ghtml",
+            "image": "https://s2-g1.glbimg.com/3MBaaWRjFqJraSMvCldzgGBQ7gY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/k/a/MKuSFBQVGuvIBDDJYZJQ/untitled.jpg",
+            "sources": [
+                "g1"
+            ],
+            "time": "12:39"
+        },
+        {
+            "id": "n10",
+            "title": "Sogra reconhece genro em fotos de roubo a residência em Itapetininga e ajuda Polícia Civil a prendê-lo",
+            "summary": "A sogra de um homem investigado por roubo a uma residência em Itapetininga (SP) reconheceu o genro em fotografias do crime e também identificou a calça usada por ele durante a ação. O reconhecimento contribuiu para as investigações da…",
+            "url": "https://jornalpanoramico.com.br/noticias/sogra-reconhece-genro-em-fotos-de-roubo-a-residencia-em-itapetininga-e-ajuda-policia-civil-a-prende-lo/",
+            "image": "https://jornalpanoramico.com.br/wp-content/uploads/2026/12/Sem-nome-Site-6.png",
+            "sources": [
+                "Panorâmico"
+            ],
+            "time": "11:11"
+        },
+        {
+            "id": "n11",
+            "title": "Investigado por roubo a residência em Itapetininga é preso em Carapicuíba",
+            "summary": "Homem foi identificado durante investigação da Polícia Civil sobre crime cometido em junho, na Vila Mazzei; ele confessou participação no roubo",
+            "url": "https://www.tvsmais.com.br/investigado-por-roubo-a-residencia-em-itapetininga-e-preso-em-carapicuiba/",
+            "image": "https://www.tvsmais.com.br/wp-content/uploads/2026/12/TVS-SBT-NOTICIAS-2026-12-16T093334.514.jpg",
+            "sources": [
+                "TVS+"
+            ],
+            "time": "09:53"
+        },
+        {
+            "id": "n12",
+            "title": "Itapetininga e Tatuí elegem novas Mesas Diretoras das Câmaras; veja quem são os vereadores escolhidos",
+            "summary": "As Câmaras Municipais de Itapetininga e Tatuí (SP) elegeram, nesta segunda-feira (14), os vereadores que vão compor as Mesas Diretoras das Casas Legislativas no biênio 2027-2028. As novas composições assumem oficialmente os mandatos no dia…",
+            "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/16/itapetininga-e-tatui-elegem-novas-mesas-diretoras-das-camaras-veja-quem-sao-os-vereadores-escolhidos.ghtml",
+            "image": "https://s2-g1.glbimg.com/s9EdOLxC6rNcIHPya-3SmQXz5TI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/s/T/iQQCRqTsKKUxRWNEsC2Q/camara-de-itapetininga-1-1-.jpg",
+            "sources": [
+                "g1"
+            ],
+            "time": "07:13"
+        },
+        {
+            "id": "n13",
+            "title": "Nota de falecimento: Ana Paula Brito da Mata",
+            "summary": "Ana Paula Brito da Mata, de 44 anos, faleceu na última terça-feira (15), às 12h49, em Itapetininga. Ela era divorciada e deixa três filhos. O velório está sendo realizado no Camargo - Unidade Itapetininga-Central. O sepultamento está…",
+            "url": "https://www.jornaldeitapetininga.com.br/noticias/nota-de-falecimento-ana-paula-brito-da-mata",
+            "image": "https://www.jornaldeitapetininga.com.br/arquivos_personalizados/uploads/noticias/fotos/nota-de-falecimento-ana-paula-brito-da-mata-228c135322.png",
+            "sources": [
+                "Jornal"
+            ],
+            "time": "05:06"
+        },
+        {
+            "id": "n14",
+            "title": "Brasileiro que morreu engasgado em confraternização no Chile estava em churrasco, diz família",
+            "summary": "Rodrigo tinha 44 anos e morava no Chile há dois Reprodução/Instagram O brasileiro de 44 anos que morreu engasgado durante uma confraternização em Concepción, no Chile, no sábado (12), estava em um churrasco com amigos, segundo os…",
+            "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/16/brasileiro-que-morreu-engasgado-em-confraternizacao-no-chile-estava-em-churrasco-diz-familia.ghtml",
+            "image": "https://s2-g1.glbimg.com/3MBaaWRjFqJraSMvCldzgGBQ7gY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/k/a/MKuSFBQVGuvIBDDJYZJQ/untitled.jpg",
+            "sources": [
+                "g1"
+            ],
+            "time": "05:00"
+        },
+        {
+            "id": "n15",
+            "title": "Polícia Militar recupera motocicleta furtada em Itapetininga",
+            "summary": "A Polícia Militar recuperou uma motocicleta Honda CG160 Start furtada e apreendeu dois adolescentes na madrugada desta quarta-feira (16), em Itapetininga. Durante patrulhamento, os policiais avistaram os adolescentes empurrando a…",
+            "url": "https://www.jornaldeitapetininga.com.br/noticias/policia-militar-recupera-motocicleta-furtada-em-itapetininga",
+            "image": "https://www.jornaldeitapetininga.com.br/arquivos_personalizados/uploads/noticias/fotos/policia-militar-recupera-motocicleta-furtada-em-itapetininga-d40a09c875.jpg",
+            "sources": [
+                "Jornal"
+            ],
+            "time": "03:56"
+        },
+        {
+            "id": "n16",
+            "title": "Previsão do tempo hoje para Itapetininga (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+            "summary": "A previsão do tempo para esta quarta-feira (16) para Itapetininga (SP) é de sol com muitas nuvens. Pancadas de chuva à tarde e à noite. As máximas são de 31°C e as mínimas de 22°C. Clique aqui para ver a previsão em todo o Brasil. Durante…",
+            "url": "https://g1.globo.com/sp/itapetininga-regiao/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-itapetininga-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
+            "image": "https://s2-g1.glbimg.com/4P2UQDp432WQMOwy88NysXm5kbg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/b/w/qBnaBRRyKipD9S4gaLfg/previsao-tempo-itapetininga-2026-12-16-image-today.jpeg",
+            "sources": [
+                "g1"
+            ],
+            "time": "01:59"
+        }
+    ],
+    "written_by": "gemini:gemini-3.5-flash-lite",
+    "written_at": "2026-12-17T03:01:07-03:00"
+}
