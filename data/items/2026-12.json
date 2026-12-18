@@ -1,5 +1,41 @@
 [
     {
+        "id": "aa204d696573030c",
+        "source": "prefeitura",
+        "url": "https://www.itapetininga.sp.gov.br/noticia/11149/itapetininganos-da-melhor-idade-mostraram-habilidade-na-fase-estadual-do-jomi-em-tupa/",
+        "title": "Itapetininganos da Melhor Idade mostraram habilidade na Fase Estadual do JOMI em Tupã",
+        "summary": "Representando Itapetininga, destaque para Cleide, Lúcia e Severino na Fase Estadual dos 28º Jogos da Melhor Idade (JOMI), que foi realizada em Tupã, entre os dias 11 e 16 de dezembro. O evento reuniu, ao todo, somando as modalidades…",
+        "image": "https://www.itapetininga.sp.gov.br/admin/globalarq/noticia/noticia/651_366/121d3f78ae64293c22faf1da1d8a3e3d.webp",
+        "published_at": "2026-12-18T17:36:08-03:00",
+        "collected_at": "2026-12-18T17:36:08-03:00",
+        "cluster": "aa204d696573030c",
+        "hidden": false
+    },
+    {
+        "id": "359e89a1eb34079c",
+        "source": "tvsmais",
+        "url": "https://www.tvsmais.com.br/moradores-e-trabalhadores-do-rechan-podem-solicitar-isencao-do-novo-pedagio-da-raposo-tavares/",
+        "title": "Moradores do Rechan podem solicitar isenção do novo pedágio da Raposo Tavares em Itapetininga",
+        "summary": "Mutirão de cadastramento será realizado entre 18 e 22 de dezembro, na Estação Ferroviária do distrito.",
+        "image": "https://www.tvsmais.com.br/wp-content/uploads/2026/12/imagem-capa-Site-1-6.png",
+        "published_at": "2026-12-18T15:35:49-03:00",
+        "collected_at": "2026-12-18T17:36:08-03:00",
+        "cluster": "c3ac8c5155676221",
+        "hidden": false
+    },
+    {
+        "id": "a82e110acaa7933b",
+        "source": "tvsmais",
+        "url": "https://www.tvsmais.com.br/casos-de-mpox-quase-dobram-e-chegam-a-39-na-regiao-de-sorocaba/",
+        "title": "Casos de Mpox quase dobram e chegam a 39 na região de Sorocaba",
+        "summary": "Sorocaba saltou de 14 para 25 confirmações",
+        "image": "https://www.tvsmais.com.br/wp-content/uploads/2026/12/Casos-de-Mpox-quase-dobram-e-chegam-a-39-na-regiao-de-Sorocaba.jpg",
+        "published_at": "2026-12-18T13:30:16-03:00",
+        "collected_at": "2026-12-18T17:36:08-03:00",
+        "cluster": "a82e110acaa7933b",
+        "hidden": false
+    },
+    {
         "id": "d943befab27847f4",
         "source": "prefeitura",
         "url": "https://www.itapetininga.sp.gov.br/noticia/11148/pat-de-itapetininga-inicia-novo-ano-com-mais-de-300-oportunidades-de-emprego/",
