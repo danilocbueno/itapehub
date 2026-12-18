@@ -1,0 +1,261 @@
+{
+    "date": "2026-12-17",
+    "attempts": 1,
+    "kind": "ia",
+    "article": {
+        "titulo": "Itapetininga confirma caso de mpox; Rechan tem mutirão para isenção de pedágio",
+        "linha_fina": "Cidade também registrou alta nos casos de Covid-19, multa da Cetesb à Prefeitura por descarte de lixo e novas determinações da Justiça sobre cargos comissionados.",
+        "lide": "Itapetininga confirmou nesta quinta-feira (17) o primeiro caso de mpox do ano, enquanto dados municipais apontam aumento nas contaminações por Covid-19. O dia também teve o anúncio de um mutirão para isenção de pedágio no Rechan e multa aplicada pela Cetesb ao município.",
+        "blocos": [
+            {
+                "intertitulo": "Alerta na saúde",
+                "paragrafos": [
+                    "A Secretaria Municipal de Saúde confirmou nesta quinta-feira (17) o diagnóstico de mpox em um paciente de 33 anos, marcando o primeiro registro da infecção na cidade em 2026 após dois anos sem notificações. O morador recebeu alta hospitalar e cumpre isolamento domiciliar sob acompanhamento da Vigilância Epidemiológica.",
+                    "Ainda no setor de saúde, dados da Prefeitura apontaram que os casos de Covid-19 aumentaram 174,7% no município ao longo de um período de dois meses."
+                ],
+                "noticias": [
+                    "n1",
+                    "n3",
+                    "n15"
+                ]
+            },
+            {
+                "intertitulo": "Trânsito e trabalho",
+                "paragrafos": [
+                    "Moradores e trabalhadores do distrito do Rechan poderão solicitar a isenção da tarifa do novo pedágio eletrônico Free-Flow durante um mutirão de cadastramento realizado pela Prefeitura, marcado para o período de 18 a 22 de dezembro.",
+                    "Para os trabalhadores locais, o Posto de Atendimento ao Trabalhador (PAT) de Itapetininga divulgou a oferta de 423 vagas de emprego para esta sexta-feira (18)."
+                ],
+                "noticias": [
+                    "n2",
+                    "n8",
+                    "n7"
+                ]
+            },
+            {
+                "intertitulo": "Administração e Justiça",
+                "paragrafos": [
+                    "A Companhia Ambiental do Estado de São Paulo (Cetesb) aplicou uma multa de R$ 25 mil contra a Prefeitura de Itapetininga após constatar descarte irregular de resíduos em uma área pública.",
+                    "Em decisão judicial, o Tribunal de Justiça de São Paulo (TJ-SP) determinou alterações nas regras de cargos comissionados para a função de assessor parlamentar na Câmara e de chefe de gabinete de secretário no Poder Executivo."
+                ],
+                "noticias": [
+                    "n16",
+                    "n11"
+                ]
+            }
+        ]
+    },
+    "news": [
+        {
+            "id": "n1",
+            "title": "Itapetininga confirma 1º caso de mpox em 2026; paciente segue em isolamento",
+            "summary": "Uma pessoa de 33 anos foi diagnosticada com mpox em Itapetininga (SP). A Secretaria Municipal de Saúde informou, nesta quinta-feira (17), que o resultado do exame laboratorial confirmou a doença na segunda-feira (14). O paciente recebeu…",
+            "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/17/itapetininga-confirma-1o-caso-de-mpox-em-itapetininga-paciente-segue-em-isolamento.ghtml",
+            "image": "https://s2-g1.glbimg.com/hmT7rc6wUbMn6fyUZUOezrH_D4Y=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/c/6/96RjJpQBKy7HUpIGjGog/edicao-imagens-g1-65-.jpg",
+            "sources": [
+                "g1",
+                "Panorâmico"
+            ],
+            "time": "16:26"
+        },
+        {
+            "id": "n2",
+            "title": "Prefeitura de Itapetininga realiza mutirão de cadastramento para isenção de tarifa do novo pedágio \"Free-Flow\" no Rechan",
+            "summary": "A Prefeitura de Itapetininga realizará, entre os dias 18 e 22 de dezembro, um mutirão de cadastramento voltado exclusivamente aos moradores e trabalhadores do distrito do Rechan que desejam solicitar a isenção da tarifa do novo pedágio no…",
+            "url": "https://www.itapetininga.sp.gov.br/noticia/11141/prefeitura-de-itapetininga-realiza-mutirao-de-cadastramento-para-isencao-de-tarifa-do-novo-pedagio-free-flow-no-rechan/",
+            "image": "https://www.itapetininga.sp.gov.br/admin/globalarq/noticia/noticia/651_366/9586fa1fcbb7bd782e62964684c1f626.webp",
+            "sources": [
+                "Prefeitura"
+            ],
+            "time": "21:42"
+        },
+        {
+            "id": "n3",
+            "title": "Itapetininga confirma caso de Mpox após dois anos sem registros",
+            "summary": "Paciente de 33 anos recebeu alta hospitalar e se recupera em casa, sob acompanhamento da Vigilância Epidemiológica; este é o único caso registrado até o momento.",
+            "url": "https://www.tvsmais.com.br/itapetininga-confirma-caso-de-mpox-apos-dois-anos-sem-registros/",
+            "image": "https://www.tvsmais.com.br/wp-content/uploads/2026/11/Casos-de-mpox-aumentam-75-em-menos-de-duas-semanas-em-Sorocaba.jpg",
+            "sources": [
+                "TVS+"
+            ],
+            "time": "18:22"
+        },
+        {
+            "id": "n4",
+            "title": "EMEF “Prof Dr. José Salem Neto” realiza a I Mostra de Trabalhos e celebra as conquistas da aprendizagem",
+            "summary": "No dia 09 de dezembro, a EMEF “Prof. Dr. José Salem Neto” realizou a I Mostra de Trabalhos – Portas Abertas 2026, um momento especial de valorização das aprendizagens e de aproximação entre escola e família.",
+            "url": "https://www.itapetininga.sp.gov.br/noticia/11142/emef-prof-dr-jose-salem-neto-realiza-a-i-mostra-de-trabalhos-e-celebra-as-conquistas-da-aprendizagem/",
+            "image": "https://www.itapetininga.sp.gov.br/admin/globalarq/noticia/noticia/651_366/4cd10c0d58e53dad36daa75f13bdf00b.webp",
+            "sources": [
+                "Prefeitura"
+            ],
+            "time": "18:14"
+        },
+        {
+            "id": "n5",
+            "title": "DEISA recebe pais do AEE para última reunião do ano",
+            "summary": "Na quarta-feira, dia 9 de dezembro, o DEISA (Departamento de Educação Inclusiva e Suporte ao Ensino e Aprendizagem) recebeu os pais dos alunos do AEE (Atendimento Educacional Especializado) para a última reunião de pais do ano.",
+            "url": "https://www.itapetininga.sp.gov.br/noticia/11140/deisa-recebe-pais-do-aee-para-ultima-reuniao-do-ano/",
+            "image": "https://www.itapetininga.sp.gov.br/admin/globalarq/noticia/noticia/651_366/2754f9f8e963898663430bb2840ff4c4.webp",
+            "sources": [
+                "Prefeitura"
+            ],
+            "time": "18:14"
+        },
+        {
+            "id": "n6",
+            "title": "“Natal Encantado” em Itapetininga agita público na Praça Peixoto Gomide",
+            "summary": "A reta final do “Natal Encantado” na Praça Peixoto Gomide promete animar todos os públicos uma programação diversificada, reunindo música, dança, teatro, artesanato, gastronomia e atrações para toda a família.",
+            "url": "https://www.itapetininga.sp.gov.br/noticia/11139/natal-encantado-em-itapetininga-agita-publico-na-praca-peixoto-gomide/",
+            "image": "https://www.itapetininga.sp.gov.br/admin/globalarq/noticia/noticia/651_366/28a09527a496b6131de9c955eef96d66.webp",
+            "sources": [
+                "Prefeitura"
+            ],
+            "time": "18:14"
+        },
+        {
+            "id": "n7",
+            "title": "PAT de Itapetininga tem 423 vagas de emprego nesta sexta-feira, 18 de dezembro",
+            "summary": "O Posto de Atendimento ao Trabalhador (PAT) de Itapetininga oferece nesta sexta-feira, dia 18 de dezembro, 423 vagas de emprego.",
+            "url": "https://www.itapetininga.sp.gov.br/noticia/11138/pat-de-itapetininga-tem-423-vagas-de-emprego-nesta-sexta-feira-18-de-dezembro/",
+            "image": "https://www.itapetininga.sp.gov.br/admin/globalarq/noticia/noticia/651_366/68eb149d421c96945b39440a968ec020.webp",
+            "sources": [
+                "Prefeitura"
+            ],
+            "time": "18:14"
+        },
+        {
+            "id": "n8",
+            "title": "Moradores e trabalhadores do Rechan podem solicitar isenção do pedágio Free-Flow em Itapetininga",
+            "summary": "A Prefeitura de Itapetininga realiza entre os dias 18 e 22 de dezembro um mutirão de cadastramento para moradores e trabalhadores do distrito do Rechan que desejam solicitar a isenção da tarifa do pedágio eletrônico Free-Flow, na Rodovia…",
+            "url": "https://jornalpanoramico.com.br/noticias/moradores-e-trabalhadores-do-rechan-podem-solicitar-isencao-do-pedagio-free-flow-em-itapetininga/",
+            "image": "https://jornalpanoramico.com.br/wp-content/uploads/2026/12/Sem-nome-Site-7.png",
+            "sources": [
+                "Panorâmico"
+            ],
+            "time": "17:20"
+        },
+        {
+            "id": "n9",
+            "title": "Empresas de Itapetininga reorganizam jornadas com adoção da escala 5x2",
+            "summary": "O novo modelo de jornada de trabalho, que substitui a escala 6x1 pela 5x2, entrou em vigor nesta quarta-feira, dia 16, em todo o país. Em Itapetininga, empresas...",
+            "url": "https://correiodeitapetininga.com.br/noticia/80970/empresas-de-itapetininga-reorganizam-jornadas-com-adocao-da-escala-5x2",
+            "image": "https://correiodeitapetininga.com.br/api/share-image/report/80970?v=Banner_eb4776fc-2574-4c4a-9dbb-ff788865ae97_20261217161953.jpg",
+            "sources": [
+                "Correio"
+            ],
+            "time": "14:15"
+        },
+        {
+            "id": "n10",
+            "title": "Vinda da Kopenhagen deve criar até 350 novos empregos na cidade",
+            "summary": "No Correio há 20 anos",
+            "url": "https://correiodeitapetininga.com.br/noticia/80971/vinda-da-kopenhagen-deve-criar-ate-350-novos-empregos-na-cidade",
+            "image": "https://correiodeitapetininga.com.br/api/share-image/report/80971?v=Banner_e4645b2f-e3af-4ba2-9c3a-50c306a2c6c9_20261217170623.jpg",
+            "sources": [
+                "Correio"
+            ],
+            "time": "14:05"
+        },
+        {
+            "id": "n11",
+            "title": "TJ-SP determina mudanças na regra de cargos comissionados da Prefeitura e da Câmara",
+            "summary": "O Tribunal de Justiça de São Paulo (TJ-SP) determinou que os cargos de assessor parlamentar da Câmara Municipal e de chefe de gabinete de secretário da Prefeitu...",
+            "url": "https://correiodeitapetininga.com.br/noticia/80968/tj-sp-determina-mudancas-na-regra-de-cargos-comissionados-da-prefeitura-e-da-camara",
+            "image": "https://correiodeitapetininga.com.br/api/share-image/report/80968?v=Banner_9336b87d-b434-4988-a7b6-5c73aa64393f_20261217161255.jpg",
+            "sources": [
+                "Correio"
+            ],
+            "time": "13:35"
+        },
+        {
+            "id": "n12",
+            "title": "Ginásios custarão R$ 1,8 mi",
+            "summary": "No Correio há 20 anos",
+            "url": "https://correiodeitapetininga.com.br/noticia/80969/ginasios-custarao-r-18-mi",
+            "image": "https://correiodeitapetininga.com.br/api/share-image/report/80969?v=Banner_80c8bcda-da27-42c7-99c1-2a73e58cde0e_20261217161634.jpg",
+            "sources": [
+                "Correio"
+            ],
+            "time": "13:15"
+        },
+        {
+            "id": "n13",
+            "title": "Programa Telescópio aborda o Poiésis Clube e a leitura de poesia",
+            "summary": "Edição do programa da TV Itapê exibida nesta quinta-feira destacou a iniciativa voltada à literatura e à poesia.",
+            "url": "https://itapehub.com/programas/telescopio/2026-12-17-poiesis-clube-clube-de-leitura-de-poesia/",
+            "image": "https://i.ytimg.com/vi/Id_qDSquxNg/hqdefault.jpg",
+            "sources": [
+                "TV Itapê · Telescópio"
+            ],
+            "time": "13:01"
+        },
+        {
+            "id": "n14",
+            "title": "Festa de Fim de Ano de Itapetininga muda de local e começa neste sábado",
+            "summary": "Evento tradicional terá nova praça de alimentação e shows no terreno ao lado do Corpo de Bombeiros.",
+            "url": "https://itapehub.com/programas/jornal-do-meio-dia/2026-12-17/",
+            "image": "https://i.ytimg.com/vi/9PjSRDFh5A8/hqdefault.jpg",
+            "sources": [
+                "Rádio Super Difusora · Jornal do Meio-Dia"
+            ],
+            "time": "12:59"
+        },
+        {
+            "id": "n15",
+            "title": "Casos de Covid-19 aumentam 174% em Itapetininga",
+            "summary": "O número de casos de Covid-19 em Itapetininga aumentou 174,7% em um período de dois meses, conforme dados divulgados pela Prefeitura. Até outubro, o município h...",
+            "url": "https://correiodeitapetininga.com.br/noticia/80965/casos-de-covid-19-aumentam-174-em-itapetininga",
+            "image": "https://correiodeitapetininga.com.br/api/share-image/report/80965?v=Banner_2b80926f-42f8-41d3-9d57-c8314ffdd9dd_20261217150117.jpg",
+            "sources": [
+                "Correio"
+            ],
+            "time": "11:53"
+        },
+        {
+            "id": "n16",
+            "title": "Cetesb multa Prefeitura de Itapetininga em R$ 25 mil por descarte irregular de lixo em terreno público",
+            "summary": "A Companhia Ambiental do Estado de São Paulo (Cetesb) multou a Prefeitura de Itapetininga em R$ 25 mil após constatar o descarte irregular de resíduos em um ant...",
+            "url": "https://correiodeitapetininga.com.br/noticia/80964/cetesb-multa-prefeitura-de-itapetininga-em-r-25-mil-por-descarte-irregular-de-lixo-em-terreno-publico",
+            "image": "https://correiodeitapetininga.com.br/api/share-image/report/80964?v=Banner_70805415-c093-483c-8650-f0474fbe0714_20261217130844.jpg",
+            "sources": [
+                "Correio"
+            ],
+            "time": "09:57"
+        },
+        {
+            "id": "n17",
+            "title": "Sesi Itapetininga promove oficinas gratuitas de bordado e carimbos natalinos",
+            "summary": "O Sesi Itapetininga promove duas oficinas gratuitas de artes visuais com temática natalina nos dias 18 e 19 de dezembro. As atividades propõem experiências manu...",
+            "url": "https://correiodeitapetininga.com.br/noticia/80966/sesi-itapetininga-promove-oficinas-gratuitas-de-bordado-e-carimbos-natalinos",
+            "image": "https://correiodeitapetininga.com.br/api/share-image/report/80966?v=Banner_b46d7a78-81f7-44e9-9dd8-2816f1ef0331_20261217145621.jpg",
+            "sources": [
+                "Correio"
+            ],
+            "time": "09:30"
+        },
+        {
+            "id": "n18",
+            "title": "Viajante, esportista e comunicativo: quem era o brasileiro que morreu engasgado em churrasco com amigos no Chile",
+            "summary": "Rodrigo Vendramini tinha 44 anos, era natural de Itapetininga (SP) e formado em engenharia mecatrônica. Ele havia se mudado à cidade chilena há cerca de dois anos, para trabalhar como gerente em uma em uma empresa multinacional de papel e…",
+            "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/17/viajante-esportista-e-comunicativo-quem-era-o-brasileiro-que-morreu-engasgado-em-churrasco-com-amigos-no-chile.ghtml",
+            "image": "https://s2-g1.glbimg.com/pB_vJxoCYdiWtTsKZarexMvmgoQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/X/k/BIKgQ1TOujlxqJrAKFTQ/whatsapp-image-2026-12-16-at-18.51.43.jpeg",
+            "sources": [
+                "g1"
+            ],
+            "time": "07:12"
+        },
+        {
+            "id": "n19",
+            "title": "Previsão do tempo hoje para Itapetininga (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+            "summary": "A previsão do tempo para esta quinta-feira (17) para Itapetininga (SP) é de sol com muitas nuvens. Pancadas de chuva à tarde e à noite. As máximas são de 26°C e as mínimas de 20°C. Clique aqui para ver a previsão em todo o Brasil. Durante…",
+            "url": "https://g1.globo.com/sp/itapetininga-regiao/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-itapetininga-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
+            "image": "https://s2-g1.glbimg.com/djBs6XVfokFFmhdwUABx1UgBHW8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/V/6/aPRis4RSuMCU3ZiYzJWw/previsao-tempo-itapetininga-2026-12-17-image-today.jpeg",
+            "sources": [
+                "g1"
+            ],
+            "time": "02:00"
+        }
+    ],
+    "written_by": "gemini:gemini-3.8-flash",
+    "written_at": "2026-12-18T08:16:43-03:00"
+}
