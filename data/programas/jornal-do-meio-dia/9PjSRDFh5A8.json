@@ -6,6 +6,82 @@
     "date": "2026-12-17",
     "seconds": 3560,
     "found_at": "2026-12-17T13:37:29-03:00",
-    "attempts": 0,
-    "error": "gemini-3.5-flash-lite agentic: HTTP 503: gemini-3.5-flash-lite is currently experiencing high demand, spikes in demand are usually temporary. Please try again later. | gemini-3.5-flash-lite static: HTTP 400: The YouTube video cannot be processed: no supported video format is available for it."
+    "attempts": 1,
+    "article": {
+        "titulo": "Festa de Fim de Ano de Itapetininga muda de local e começa neste sábado",
+        "linha_fina": "Evento tradicional terá nova praça de alimentação e shows no terreno ao lado do Corpo de Bombeiros.",
+        "lide": "No programa Jornal do Meio-Dia, da Rádio Super Difusora, de quinta-feira (17), o organizador Rodrigo Machado anunciou que a Festa de Fim de Ano de Itapetininga começará no dia 19 de dezembro. O evento contará com uma nova estrutura e localização no terreno ao lado do Corpo de Bombeiros.",
+        "blocos": [
+            {
+                "intertitulo": "Nova Localização",
+                "paragrafos": [
+                    "Segundo o organizador Rodrigo Machado, a mudança de endereço tem como objetivo oferecer um espaço mais amplo para o público. A festa será realizada no terreno ao lado do Corpo de Bombeiros, com acesso pela Rua Dante Orsi, nos fundos da antiga farmácia municipal.",
+                    "A programação da festa segue até 10 de janeiro de 2027, totalizando 23 dias de atrações, com praça de alimentação, shows diários e a cavalgada de abertura marcada para o dia 19, a partir das 18h."
+                ]
+            },
+            {
+                "intertitulo": "Hospital do Câncer",
+                "paragrafos": [
+                    "Durante a entrevista, a vereadora Cristiane Cardenas apresentou atualizações sobre as obras do Hospital do Câncer de Itapetininga (Coração de Deus), localizado no Bosque dos Pinheiros.",
+                    "De acordo com a vereadora, a construção da sede já conta com laje e o apoio de empresários locais que doaram materiais e recursos para viabilizar o atendimento oncológico e os exames de pré-diagnóstico na cidade."
+                ]
+            },
+            {
+                "intertitulo": "Nível do Rio",
+                "paragrafos": [
+                    "A edição também destacou os alertas da Defesa Civil sobre o nível do Rio Itapetininga, que atingiu 4 metros e 66 centímetros na medição realizada às 6h desta quinta-feira (17).",
+                    "A recomendação para moradores de áreas ribeirinhas é de atenção constante, já que a tendência é de elevação contínua do volume de água devido às chuvas registradas na região."
+                ]
+            }
+        ],
+        "fechamento": "A Festa de Fim de Ano tem entrada gratuita, com funcionamento diário a partir das 18h de segunda a sexta-feira, e a partir das 14h aos sábados e domingos.",
+        "participantes": [
+            {
+                "nome": "Antônio Rodrigo",
+                "papel": "apresentador"
+            },
+            {
+                "nome": "Juliana Fernandes",
+                "papel": "apresentadora"
+            },
+            {
+                "nome": "Rodrigo Machado",
+                "papel": "organizador da Festa de Fim de Ano"
+            },
+            {
+                "nome": "Cristiane Cardenas",
+                "papel": "vereadora"
+            }
+        ],
+        "momentos": [
+            {
+                "inicio": "03:40",
+                "segundos": 220,
+                "assunto": "Previsão do tempo e monitoramento do Rio Itapetininga"
+            },
+            {
+                "inicio": "09:25",
+                "segundos": 565,
+                "assunto": "Início da entrevista sobre a Festa de Fim de Ano de Itapetininga"
+            },
+            {
+                "inicio": "11:27",
+                "segundos": 687,
+                "assunto": "Novo endereço e estrutura da Festa de Fim de Ano"
+            },
+            {
+                "inicio": "15:49",
+                "segundos": 949,
+                "assunto": "Atualizações sobre as obras do Hospital do Câncer de Itapetininga"
+            }
+        ],
+        "omitidos": [
+            "06:48 - Menção a resgate de jovem que caiu no Rio Itapetininga (assunto sensível envolvendo risco de vida)",
+            "43:31 - Operação policial de investigação de roubo em Vila Mazzei (assunto sensível de segurança pública e denúncia policial)",
+            "49:18 - Anúncio de falecimento de William José Nozaki (assunto sensível de morte de pessoa identificada)",
+            "49:46 - Anúncio de falecimento de Augusta Cândido (assunto sensível de morte de pessoa identificada)"
+        ]
+    },
+    "written_by": "gemini:gemini-3.5-flash-lite static",
+    "written_at": "2026-12-18T02:31:32-03:00"
 }
