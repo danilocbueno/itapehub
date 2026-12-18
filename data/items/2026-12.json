@@ -1,5 +1,29 @@
 [
     {
+        "id": "43aa95a098ad403d",
+        "source": "prefeitura",
+        "url": "https://www.itapetininga.sp.gov.br/noticia/11141/prefeitura-de-itapetininga-realiza-mutirao-de-cadastramento-para-isencao-de-tarifa-do-novo-pedagio-free-flow-no-rechan/",
+        "title": "Prefeitura de Itapetininga realiza mutirão de cadastramento para isenção de tarifa do novo pedágio \"Free-Flow\" no Rechan",
+        "summary": "A Prefeitura de Itapetininga realizará, entre os dias 18 e 22 de dezembro, um mutirão de cadastramento voltado exclusivamente aos moradores e trabalhadores do distrito do Rechan que desejam solicitar a isenção da tarifa do novo pedágio no…",
+        "image": "https://www.itapetininga.sp.gov.br/admin/globalarq/noticia/noticia/651_366/9586fa1fcbb7bd782e62964684c1f626.webp",
+        "published_at": "2026-12-17T21:42:17-03:00",
+        "collected_at": "2026-12-17T21:42:17-03:00",
+        "cluster": "43aa95a098ad403d",
+        "hidden": false
+    },
+    {
+        "id": "fb3725228eef2a57",
+        "source": "tvsmais",
+        "url": "https://www.tvsmais.com.br/itapetininga-confirma-caso-de-mpox-apos-dois-anos-sem-registros/",
+        "title": "Itapetininga confirma caso de Mpox após dois anos sem registros",
+        "summary": "Paciente de 33 anos recebeu alta hospitalar e se recupera em casa, sob acompanhamento da Vigilância Epidemiológica; este é o único caso registrado até o momento.",
+        "image": "https://www.tvsmais.com.br/wp-content/uploads/2026/11/Casos-de-mpox-aumentam-75-em-menos-de-duas-semanas-em-Sorocaba.jpg",
+        "published_at": "2026-12-17T18:22:15-03:00",
+        "collected_at": "2026-12-17T21:42:17-03:00",
+        "cluster": "fb3725228eef2a57",
+        "hidden": false
+    },
+    {
         "id": "532fa7a532e5c685",
         "source": "prefeitura",
         "url": "https://www.itapetininga.sp.gov.br/noticia/11142/emef-prof-dr-jose-salem-neto-realiza-a-i-mostra-de-trabalhos-e-celebra-as-conquistas-da-aprendizagem/",
