@@ -1,0 +1,11 @@
+{
+    "program": "telescopio",
+    "video": "Zx19wP8cQq4",
+    "title": "Telescópio - 18/12/2026 - Nosso Brechó (Garimpo Especial de Natal)",
+    "topic": "Nosso Brechó (Garimpo Especial de Natal)",
+    "date": "2026-12-18",
+    "seconds": 3735,
+    "found_at": "2026-12-18T13:16:03-03:00",
+    "attempts": 0,
+    "error": "gemini-3.5-flash-lite agentic: HTTP 503: gemini-3.5-flash-lite is currently experiencing high demand, spikes in demand are usually temporary. Please try again later. | gemini-3.5-flash-lite static: HTTP 400: The YouTube video cannot be processed: no supported video format is available for it."
+}
