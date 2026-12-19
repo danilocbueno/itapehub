@@ -1,0 +1,206 @@
+{
+    "date": "2026-12-18",
+    "attempts": 1,
+    "kind": "ia",
+    "article": {
+        "titulo": "Itapetininga confirma primeiro caso de mpox e inicia isenção de pedágio no Rechã",
+        "linha_fina": "Prefeitura detalha regras para o recesso de fim de ano e serviços essenciais, enquanto o município registra o primeiro caso da doença.",
+        "lide": "Itapetininga confirmou seu primeiro caso de mpox e iniciou nesta sexta-feira (18) o cadastramento para isenção de pedágio no distrito do Rechã. A administração municipal também divulgou o funcionamento dos serviços públicos durante o recesso de fim de ano.",
+        "blocos": [
+            {
+                "intertitulo": "Serviços e Trânsito",
+                "paragrafos": [
+                    "A Prefeitura de Itapetininga iniciou nesta sexta-feira (18) o cadastramento de moradores e trabalhadores do distrito do Rechã interessados em obter a isenção do pedágio eletrônico.",
+                    "Os órgãos municipais terão o atendimento suspenso durante o recesso de Natal e Ano Novo, entre 21 de dezembro e 3 de janeiro. O transporte coletivo gratuito funcionará em horário especial nas vésperas dos feriados."
+                ],
+                "noticias": [
+                    "n1",
+                    "n5",
+                    "n10",
+                    "n13"
+                ]
+            },
+            {
+                "intertitulo": "Saúde Pública",
+                "paragrafos": [
+                    "O município confirmou o primeiro caso de mpox. A vacinação segue os critérios do Ministério da Saúde, com prioridade para pessoas que vivem com HIV/Aids e apresentam baixa imunidade.",
+                    "Na região de Sorocaba, os casos da doença também registraram alta nos levantamentos recentes."
+                ],
+                "noticias": [
+                    "n3",
+                    "n10",
+                    "n12"
+                ]
+            },
+            {
+                "intertitulo": "Previsão do Tempo",
+                "paragrafos": [
+                    "A previsão do tempo para esta sexta-feira (18) indica sol com muitas nuvens e pancadas de chuva à tarde e à noite em Itapetininga. As temperaturas variam entre as mínimas de 19°C e as máximas de 27°C."
+                ],
+                "noticias": [
+                    "n10",
+                    "n14"
+                ]
+            }
+        ]
+    },
+    "news": [
+        {
+            "id": "n1",
+            "title": "Veja o que abre e fecha em Itapetininga durante o recesso de Natal e Ano Novo",
+            "summary": "A Prefeitura de Itapetininga divulgou o funcionamento dos serviços públicos municipais durante o recesso de Natal e Ano Novo, entre os dias 21 de dezembro e 3 de janeiro. Durante o período, órgãos municipais terão o atendimento suspenso…",
+            "url": "https://jornalpanoramico.com.br/noticias/veja-o-que-abre-e-fecha-em-itapetininga-durante-o-recesso-de-natal-e-ano-novo/",
+            "image": "https://jornalpanoramico.com.br/wp-content/uploads/2025/11/Prefeitura-de-Itapetininga-3.jpeg",
+            "sources": [
+                "Panorâmico",
+                "Prefeitura"
+            ],
+            "time": "12:37"
+        },
+        {
+            "id": "n2",
+            "title": "Itapetininganos da Melhor Idade mostraram habilidade na Fase Estadual do JOMI em Tupã",
+            "summary": "Representando Itapetininga, destaque para Cleide, Lúcia e Severino na Fase Estadual dos 28º Jogos da Melhor Idade (JOMI), que foi realizada em Tupã, entre os dias 11 e 16 de dezembro. O evento reuniu, ao todo, somando as modalidades…",
+            "url": "https://www.itapetininga.sp.gov.br/noticia/11149/itapetininganos-da-melhor-idade-mostraram-habilidade-na-fase-estadual-do-jomi-em-tupa/",
+            "image": "https://www.itapetininga.sp.gov.br/admin/globalarq/noticia/noticia/651_366/121d3f78ae64293c22faf1da1d8a3e3d.webp",
+            "sources": [
+                "Prefeitura"
+            ],
+            "time": "17:36"
+        },
+        {
+            "id": "n3",
+            "title": "Casos de Mpox quase dobram e chegam a 39 na região de Sorocaba",
+            "summary": "Sorocaba saltou de 14 para 25 confirmações",
+            "url": "https://www.tvsmais.com.br/casos-de-mpox-quase-dobram-e-chegam-a-39-na-regiao-de-sorocaba/",
+            "image": "https://www.tvsmais.com.br/wp-content/uploads/2026/12/Casos-de-Mpox-quase-dobram-e-chegam-a-39-na-regiao-de-Sorocaba.jpg",
+            "sources": [
+                "TVS+"
+            ],
+            "time": "13:30"
+        },
+        {
+            "id": "n4",
+            "title": "PAT de Itapetininga inicia novo ano com mais de 300 oportunidades de emprego",
+            "summary": "O Posto de Atendimento ao Trabalhador (PAT) de Itapetininga oferece no dia 4 de janeiro, segunda-feira, 318 vagas de emprego. O serviço permanecerá fechado entre os dias 21 de dezembro e 3 de janeiro, em virtude do recesso de Natal e Ano…",
+            "url": "https://www.itapetininga.sp.gov.br/noticia/11148/pat-de-itapetininga-inicia-novo-ano-com-mais-de-300-oportunidades-de-emprego/",
+            "image": "https://www.itapetininga.sp.gov.br/admin/globalarq/noticia/noticia/651_366/1453d754dc06557cafd9170e2acf304c.webp",
+            "sources": [
+                "Prefeitura"
+            ],
+            "time": "13:15"
+        },
+        {
+            "id": "n5",
+            "title": "Transporte coletivo gratuito de Itapetininga terá horário especial nas vésperas de Natal e Ano Novo",
+            "summary": "A Prefeitura de Itapetininga, por meio da Secretaria de Trânsito, informa aos usuários do transporte público municipal que o serviço gratuito de ônibus (Tarifa Zero) funcionará em horário especial nos dias 24 e 31 de dezembro, datas que…",
+            "url": "https://www.itapetininga.sp.gov.br/noticia/11147/transporte-coletivo-gratuito-de-itapetininga-tera-horario-especial-nas-vesperas-de-natal-e-ano-novo/",
+            "image": "https://www.itapetininga.sp.gov.br/admin/globalarq/noticia/noticia/651_366/744e56117d8217bef24c93cdc98a9f25.webp",
+            "sources": [
+                "Prefeitura"
+            ],
+            "time": "13:15"
+        },
+        {
+            "id": "n6",
+            "title": "Solidariedade que transforma vidas!",
+            "summary": "A Secretaria Municipal de Educação (SME), em parceria com o Centro Médico São José, realizou a Campanha de Arrecadação de Lacres e Tampinhas de Plástico 2026, uma iniciativa que mobilizou as escolas municipais de Itapetininga em uma grande…",
+            "url": "https://www.itapetininga.sp.gov.br/noticia/11145/solidariedade-que-transforma-vidas/",
+            "image": "https://www.itapetininga.sp.gov.br/admin/globalarq/noticia/noticia/651_366/9baf58b616e3a72d55615aa3636e29d7.webp",
+            "sources": [
+                "Prefeitura"
+            ],
+            "time": "13:15"
+        },
+        {
+            "id": "n7",
+            "title": "Formatura das 2ª Etapas – EMEI “Prof.ª Angelina Turelli Vieira”",
+            "summary": "No dia 08 de dezembro, a EMEI “Prof.ª Angelina Turelli Vieira” celebrou a formatura dos alunos das 2ªs Etapas, em uma emocionante cerimônia realizada no Auditório Municipal “Alcides Rossi”, no Paço Municipal, com o tema “1º Ano, Lá Vou…",
+            "url": "https://www.itapetininga.sp.gov.br/noticia/11144/formatura-das-2-etapas-emei-prof-angelina-turelli-vieira/",
+            "image": "https://www.itapetininga.sp.gov.br/admin/globalarq/noticia/noticia/651_366/eab705892af72d6f4e8b7b1fe9bee3a8.webp",
+            "sources": [
+                "Prefeitura"
+            ],
+            "time": "13:15"
+        },
+        {
+            "id": "n8",
+            "title": "Educação e sustentabilidade: juntos por um futuro melhor!",
+            "summary": "Durante o segundo semestre de 2026, 10 escolas municipais de Ensino Fundamental, com turmas de período integral, participaram da Gincana Sabesp EcoCultural, um projeto que mobilizou estudantes, educadores e famílias em torno de uma…",
+            "url": "https://www.itapetininga.sp.gov.br/noticia/11143/educacao-e-sustentabilidade-juntos-por-um-futuro-melhor/",
+            "image": "https://www.itapetininga.sp.gov.br/admin/globalarq/noticia/noticia/651_366/54bbbb57e4b7ab5cb7e6b93abd589a4a.webp",
+            "sources": [
+                "Prefeitura"
+            ],
+            "time": "13:15"
+        },
+        {
+            "id": "n9",
+            "title": "Programa Telescópio destaca o Nosso Brechó com edição especial de Natal",
+            "summary": "Emissora apresentou detalhes sobre a iniciativa voltada para o garimpo de itens natalinos no programa de sexta-feira (18).",
+            "url": "https://itapehub.com/programas/telescopio/2026-12-18-nosso-brecho-garimpo-especial-de-natal/",
+            "image": "https://i.ytimg.com/vi/Zx19wP8cQq4/hqdefault.jpg",
+            "sources": [
+                "TV Itapê · Telescópio"
+            ],
+            "time": "13:02"
+        },
+        {
+            "id": "n10",
+            "title": "Itapetininga confirma primeiro caso de MPOX e inicia isenção de pedágio no Rechã",
+            "summary": "Programa relata também inscrições para o Super Férias do Sesi, recesso municipal e alerta para chuvas e alagamentos na região.",
+            "url": "https://itapehub.com/programas/jornal-do-meio-dia/2026-12-18/",
+            "image": "https://i.ytimg.com/vi/dgYr4H5HYiU/hqdefault.jpg",
+            "sources": [
+                "Rádio Super Difusora · Jornal do Meio-Dia"
+            ],
+            "time": "12:59"
+        },
+        {
+            "id": "n11",
+            "title": "Quina: aposta de Mairinque leva R$ 19 milhões",
+            "summary": "Pelas regras da Caixa, o vencedor tem até 90 dias corridos após a data do sorteio para solicitar o resgate do valor. Os números sorteados foram 21, 33, 38, 64 e 75. Além do prêmio máximo em Mairinque, o sorteio desta quinta-feira…",
+            "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/18/quina-aposta-de-mairinque-leva-r-19-milhoes.ghtml",
+            "image": "https://s2-g1.glbimg.com/2OfTjrFlu2iAkodGvC1Ek-R8sa0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/R/b/6FV48RSoAlhr5bkBEJDQ/g1-31-.png",
+            "sources": [
+                "g1"
+            ],
+            "time": "12:54"
+        },
+        {
+            "id": "n12",
+            "title": "Vacinação contra mpox segue critérios do Ministério da Saúde em Itapetininga",
+            "summary": "A vacinação contra a mpox em Itapetininga segue os critérios estabelecidos pelo Ministério da Saúde, com prioridade, neste momento, para pessoas que vivem com HIV/Aids e apresentam baixa imunidade. A distribuição das doses ocorre de forma…",
+            "url": "https://jornalpanoramico.com.br/noticias/vacinacao-contra-mpox-segue-criterios-do-ministerio-da-saude-em-itapetininga/",
+            "image": "https://jornalpanoramico.com.br/wp-content/uploads/2026/12/news_3b890f80ee491823782bbc87e3048253-mpox-1.jpeg",
+            "sources": [
+                "Panorâmico"
+            ],
+            "time": "12:31"
+        },
+        {
+            "id": "n13",
+            "title": "Prefeitura de Itapetininga abre cadastro para isenção de pedágio eletrônico a moradores do Rechã",
+            "summary": "A Prefeitura de Itapetininga (SP) inicia, nesta sexta-feira (18), o cadastramento de moradores e trabalhadores do distrito do Rechã interessados em obter isenção do pedágio eletrônico. Segundo a administração municipal, o benefício será…",
+            "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/18/prefeitura-de-itapetininga-abre-cadastro-para-isencao-de-pedagio-eletronico-a-moradores-do-recha.ghtml",
+            "image": "https://s2-g1.glbimg.com/fERuuxRhM3aF52KOQcQrAHzs1po=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/B/X/AfeFnAQbGMdWjhDpIdrg/whatsapp-image-2026-06-16-at-16.46.45.jpeg",
+            "sources": [
+                "g1"
+            ],
+            "time": "11:41"
+        },
+        {
+            "id": "n14",
+            "title": "Previsão do tempo hoje para Itapetininga (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+            "summary": "A previsão do tempo para esta sexta-feira (18) para Itapetininga (SP) é de sol com muitas nuvens. Pancadas de chuva à tarde e à noite. As máximas são de 27°C e as mínimas de 19°C. Clique aqui para ver a previsão em todo o Brasil. Durante a…",
+            "url": "https://g1.globo.com/sp/itapetininga-regiao/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-itapetininga-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
+            "image": "https://s2-g1.glbimg.com/aQmmDjPWueMYQGxjCtBl2tDJGp8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/p/L/DIGeSgTGyXugf1wov9Sg/previsao-tempo-itapetininga-2026-12-18-image-today.jpeg",
+            "sources": [
+                "g1"
+            ],
+            "time": "01:59"
+        }
+    ],
+    "written_by": "gemini:gemini-3.5-flash-lite",
+    "written_at": "2026-12-19T07:45:01-03:00"
+}
