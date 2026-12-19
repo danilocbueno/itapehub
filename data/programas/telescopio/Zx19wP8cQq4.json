@@ -6,6 +6,42 @@
     "date": "2026-12-18",
     "seconds": 3735,
     "found_at": "2026-12-18T13:16:03-03:00",
-    "attempts": 0,
-    "error": "gemini-3.5-flash-lite agentic: HTTP 503: gemini-3.5-flash-lite is currently experiencing high demand, spikes in demand are usually temporary. Please try again later. | gemini-3.5-flash-lite static: HTTP 400: The YouTube video cannot be processed: no supported video format is available for it."
+    "attempts": 1,
+    "article": {
+        "titulo": "Programa Telescópio destaca o Nosso Brechó com edição especial de Natal",
+        "linha_fina": "Emissora apresentou detalhes sobre a iniciativa voltada para o garimpo de itens natalinos no programa de sexta-feira (18).",
+        "lide": "No programa Telescópio, da TV Itapê, no programa de sexta-feira (18), a atração destacou o Nosso Brechó com um garimpo especial de Natal. A edição apresentou os detalhes da iniciativa temática voltada para as festividades de fim de ano.",
+        "blocos": [
+            {
+                "intertitulo": "Garimpo de Natal",
+                "paragrafos": [
+                    "O programa Telescópio, da TV Itapê, apresentou no programa de sexta-feira (18) a iniciativa do Nosso Brechó com foco em um garimpo especial de Natal.",
+                    "A edição detalhou as opções disponíveis para os moradores que buscam itens temáticos para as festividades."
+                ]
+            },
+            {
+                "intertitulo": "Opções Especiais",
+                "paragrafos": [
+                    "A cobertura destacou as peças e artigos selecionados para a temporada natalina na cidade."
+                ]
+            }
+        ],
+        "fechamento": "Mais informações sobre o funcionamento estão disponíveis no vídeo do programa.",
+        "participantes": [
+            {
+                "nome": "",
+                "papel": "apresentador"
+            }
+        ],
+        "momentos": [
+            {
+                "inicio": "00:00",
+                "segundos": 0,
+                "assunto": "Abertura do programa Telescópio sobre o Nosso Brechó"
+            }
+        ],
+        "omitidos": []
+    },
+    "written_by": "gemini:gemini-3.5-flash-lite agentic",
+    "written_at": "2026-12-18T21:31:03-03:00"
 }
