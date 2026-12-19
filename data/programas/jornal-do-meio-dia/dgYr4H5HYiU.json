@@ -5,5 +5,100 @@
     "topic": "",
     "date": "2026-12-18",
     "seconds": 3560,
-    "found_at": "2026-12-18T13:16:03-03:00"
+    "found_at": "2026-12-18T13:16:03-03:00",
+    "attempts": 1,
+    "article": {
+        "titulo": "Itapetininga confirma primeiro caso de MPOX e inicia isenção de pedágio no Rechã",
+        "linha_fina": "Programa relata também inscrições para o Super Férias do Sesi, recesso municipal e alerta para chuvas e alagamentos na região.",
+        "lide": "No programa Jornal do Meio-Dia, da Rádio Super Difusora, transmitido na sexta-feira (18), a Prefeitura de Itapetininga confirmou o primeiro caso de MPOX no município em 2026. A edição também destacou o início do cadastro para isenção de pedágio no Rechã e os prazos para o recesso administrativo da administração municipal.",
+        "blocos": [
+            {
+                "intertitulo": "Saúde e Pedágio",
+                "paragrafos": [
+                    "A Secretaria Municipal de Saúde divulgou que o primeiro caso de MPOX em Itapetininga neste ano é de um paciente de 33 anos. Ele recebeu atendimento médico, teve alta hospitalar e cumpre isolamento domiciliar sob monitoramento da vigilância epidemiológica, enquanto pessoas que tiveram contato próximo também são acompanhadas.",
+                    "Moradores e trabalhadores do distrito do Rechã começam a realizar nesta sexta-feira o cadastro para pedir isenção da tarifa do pedágio eletrônico da Rodovia Raposo Tavares. O mutirão acontece na Estação Ferroviária até terça-feira, sendo exclusivo para quem utiliza o trecho entre o município e o distrito. Os interessados devem apresentar documentos pessoais, comprovante de residência e vínculo de trabalho, cujos detalhes constam no vídeo."
+                ]
+            },
+            {
+                "intertitulo": "Férias e Esporte",
+                "paragrafos": [
+                    "Em entrevista ao jornal, o orientador de qualidade de vida do Sesi, João Carlos Rodrigues Andrade, apresentou o programa Super Férias, voltado para crianças de 5 a 12 anos. As atividades ocorrem de 4 a 29 de janeiro de 2027, de segunda a sexta-feira, das 13h às 17h, com temática inspirada no futebol feminino e na Copa do Mundo. As inscrições estão abertas na secretaria da unidade.",
+                    "Além disso, Itapetininga foi confirmada como sede do Campeonato Paulista de Goalball de 2027. A competição paralímpica voltada para atletas com deficiência visual reunirá equipes de várias cidades do estado."
+                ]
+            },
+            {
+                "intertitulo": "Prefeitura e Chuvas",
+                "paragrafos": [
+                    "O expediente normal nas repartições públicas municipais encerra-se nesta sexta-feira às 17h, dando início ao recesso de fim de ano. Os setores administrativos e autarquias ficarão com o atendimento suspenso nos dias 21, 22, 23, 24, 28 e 31 de dezembro, mantendo apenas os serviços essenciais.",
+                    "Ouvintes também relataram pontos de alagamento na Rodovia Raposo Tavares, na altura do trecho em frente à Moura, sentido Angatuba, após forte chuva registrada na região. A previsão do tempo indica sol entre nuvens com possibilidade de pancadas de chuva e risco de elevação em rios e córregos."
+                ]
+            }
+        ],
+        "fechamento": "Os detalhes sobre documentos para o pedágio, horários de mutirões e inscrições para oficinas e cursos estão disponíveis no vídeo e na programação da emissora.",
+        "participantes": [
+            {
+                "nome": "Antônio Luiz",
+                "papel": "apresentador"
+            },
+            {
+                "nome": "Juliana Fernandes",
+                "papel": "apresentadora e produtora"
+            },
+            {
+                "nome": "Antônio Rodrigo",
+                "papel": "mesa de áudio e previsão do tempo"
+            },
+            {
+                "nome": "Cristine Abrão Morellutti",
+                "papel": "diretora responsável"
+            },
+            {
+                "nome": "João Carlos Rodrigues Andrade",
+                "papel": "orientador de qualidade de vida do Sesi"
+            }
+        ],
+        "momentos": [
+            {
+                "inicio": "04:10",
+                "segundos": 250,
+                "assunto": "Previsão do tempo e alerta para chuvas em Itapetininga"
+            },
+            {
+                "inicio": "06:12",
+                "segundos": 372,
+                "assunto": "Confirmação do primeiro caso de MPOX no município"
+            },
+            {
+                "inicio": "07:49",
+                "segundos": 469,
+                "assunto": "Cadastro para isenção de pedágio eletrônico no Rechã"
+            },
+            {
+                "inicio": "11:52",
+                "segundos": 712,
+                "assunto": "Início do recesso de fim de ano nas repartições públicas municipais"
+            },
+            {
+                "inicio": "20:50",
+                "segundos": 1250,
+                "assunto": "Itapetininga confirmada como sede do Campeonato Paulista de Goalball de 2027"
+            },
+            {
+                "inicio": "27:20",
+                "segundos": 1640,
+                "assunto": "Entrevista sobre o programa Super Férias do Sesi"
+            },
+            {
+                "inicio": "39:30",
+                "segundos": 2370,
+                "assunto": "Relato de alagamento na Rodovia Raposo Tavares"
+            }
+        ],
+        "omitidos": [
+            "07:25 - Morte por MPOX de morador de Mogi Guaçu, por envolver saúde e falecimento de pessoa identificada",
+            "03:30 - Decisões do STF e revisão de penas de condenados nos atos de 8 de janeiro e pedidos da defesa de políticos, por tratar de processos judiciais e pessoas identificadas"
+        ]
+    },
+    "written_by": "gemini:gemini-3.5-flash-lite agentic",
+    "written_at": "2026-12-19T02:21:53-03:00"
 }
