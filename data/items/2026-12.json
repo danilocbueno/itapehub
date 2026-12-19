@@ -1,5 +1,29 @@
 [
     {
+        "id": "c83cfd14c3fcee09",
+        "source": "jornal",
+        "url": "https://www.jornaldeitapetininga.com.br/noticias/festa-de-fim-de-ano-itapetininga-e-adiada-devido-a-chuva",
+        "title": "Festa de Fim de Ano Itapetininga é adiada devido à chuva",
+        "summary": "A programação da Festa de Fim de Ano de Itapetininga, prevista para este sábado (19), foi adiada devido ao temporal e às condições climáticas adversas que atingiram a cidade. Segundo nota oficial da organização, as atividades terão início…",
+        "image": "https://www.jornaldeitapetininga.com.br/arquivos_personalizados/uploads/noticias/fotos/festa-de-fim-de-ano-de-itapetininga-e-adiada-devido-a-chuva-0edfcd32aa.jpg",
+        "published_at": "2026-12-19T19:38:31-03:00",
+        "collected_at": "2026-12-19T20:03:00-03:00",
+        "cluster": "c83cfd14c3fcee09",
+        "hidden": false
+    },
+    {
+        "id": "405e5f8f3fc945d1",
+        "source": "g1",
+        "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/19/prefeitura-de-itapetininga-abre-edital-para-selecionar-organizacao-responsavel-pelo-restauro-de-predio-historico-fechado-ha-dois-anos.ghtml",
+        "title": "Prefeitura de Itapetininga abre edital para selecionar organização responsável pelo restauro de prédio histórico fechado há dois anos",
+        "summary": "O investimento estimado para a obra é de aproximadamente R$ 5 milhões. Segundo a administração municipal, não haverá repasse de recursos dos cofres públicos. O custeio ficará sob responsabilidade da organização selecionada, que poderá…",
+        "image": "https://s2-g1.glbimg.com/Wp8-SkWUTCdXRX5lBjvOgsB2fpc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/t/7/esu99BQSSgBvQrsakySQ/whatsapp-image-2026-11-09-at-11.38.35.jpeg",
+        "published_at": "2026-12-19T17:11:54-03:00",
+        "collected_at": "2026-12-19T20:03:00-03:00",
+        "cluster": "405e5f8f3fc945d1",
+        "hidden": false
+    },
+    {
         "id": "0e996144ac0b4bce",
         "source": "g1",
         "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/19/aluno-de-itapetininga-arrecadam-183-toneladas-de-reciclaveis-o-equivalente-ao-peso-de-18-carros-em-gincana-ambiental-sustentabilidade-na-pratica.ghtml",
