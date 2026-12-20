@@ -1,142 +1,8 @@
 {
-    "fetched_at": "2026-12-19T20:03:00-03:00",
+    "fetched_at": "2026-12-20T02:11:21-03:00",
     "name": "Grupo Cine Itapetininga",
     "url": "https://www.grupocine.com.br/itapetininga/programacao",
     "days": [
-        {
-            "date": "2026-12-19",
-            "films": [
-                {
-                    "title": "Duna - Parte Três",
-                    "url": "https://www.grupocine.com.br/filme/16894/duna-parte-tres",
-                    "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16894_medio.jpg",
-                    "tag": "Estreia",
-                    "rating": "14",
-                    "genre": "Ficção-científica, Aventura, Ação",
-                    "minutes": 140,
-                    "sessions": [
-                        {
-                            "info": "Sala 3 · Dublado · 2D",
-                            "times": []
-                        },
-                        {
-                            "info": "Sala 3 · Legendado · 2D",
-                            "times": [
-                                {
-                                    "time": "21:00",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9kdW5hLXBhcnRlLTMtbGVnL2dydXBvLWNpbmUtaXRhcGV0aW5pbmdhLzIwMjYtMTktMTIvMTFmMWU5ZDk1ZTU5NTE0MzgwZTY5YWU5YmJiYzVhMTI"
-                                }
-                            ]
-                        }
-                    ]
-                },
-                {
-                    "title": "Vingadores: Doutor Destino",
-                    "url": "https://www.grupocine.com.br/filme/15049/vingadores-doutor-destino",
-                    "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/15049_medio.jpg",
-                    "tag": "",
-                    "rating": "14",
-                    "genre": "Aventura, Ação",
-                    "minutes": 165,
-                    "sessions": [
-                        {
-                            "info": "Sala 2 · Dublado · 3D",
-                            "times": [
-                                {
-                                    "time": "20:20",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS92aW5nYWRvcmVzLWRvdXRvci1kZXN0aW5vLTNkLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTE5LTEyLzExZjFiZGNmNDg2YTI1NGY4MGU2OWFlOWJiYmM1YTEy"
-                                }
-                            ]
-                        },
-                        {
-                            "info": "Sala 2 · Dublado · 2D",
-                            "times": [
-                                {
-                                    "time": "23:30",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS92aW5nYWRvcmVzLWRvdXRvci1kZXN0aW5vLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTE5LTEyLzExZjFmYTdmNGI1NTRhY2Q4MGU2OWFlOWJiYmM1YTEy"
-                                }
-                            ]
-                        },
-                        {
-                            "info": "Sala 1 · Dublado · 2D",
-                            "times": [
-                                {
-                                    "time": "20:50",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS92aW5nYWRvcmVzLWRvdXRvci1kZXN0aW5vLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTE5LTEyLzExZjFiZGNmNDg2YTI1NjE4MGU2OWFlOWJiYmM1YTEy"
-                                }
-                            ]
-                        },
-                        {
-                            "info": "Sala 4 · Dublado · 2D",
-                            "times": [
-                                {
-                                    "time": "21:15",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS92aW5nYWRvcmVzLWRvdXRvci1kZXN0aW5vLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTE5LTEyLzExZjFkMmZjNDU5OGNkZWY4MGU2OWFlOWJiYmM1YTEy"
-                                }
-                            ]
-                        },
-                        {
-                            "info": "Sala 5 · Dublado · 2D · PREMIUM",
-                            "times": []
-                        },
-                        {
-                            "info": "Sala 5 · Legendado · 2D · PREMIUM",
-                            "times": [
-                                {
-                                    "time": "20:35",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS92aW5nYWRvcmVzLWRvdXRvci1kZXN0aW5vLWxlZy9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTE5LTEyLzExZjFmNDk2NmEwODQyZjY4MGU2OWFlOWJiYmM1YTEy"
-                                }
-                            ]
-                        }
-                    ]
-                },
-                {
-                    "title": "Enfeitiçadas: Bem-vindos a Hexe",
-                    "url": "https://www.grupocine.com.br/filme/16921/enfeiticadas-bem-vindos-a-hexe",
-                    "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16921_medio.jpg",
-                    "tag": "",
-                    "rating": "10",
-                    "genre": "Animação",
-                    "minutes": 103,
-                    "sessions": [
-                        {
-                            "info": "Sala 5 · Dublado · 2D · PREMIUM",
-                            "times": []
-                        }
-                    ]
-                },
-                {
-                    "title": "Homem-Aranha: Um (Novo) Novo Dia (Versão Estendida)",
-                    "url": "https://www.grupocine.com.br/filme/16312/homem-aranha-um-novo-novo-dia-versao-estendida",
-                    "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16312_medio.jpg",
-                    "tag": "",
-                    "rating": "12",
-                    "genre": "Ficção-científica, Aventura, Ação",
-                    "minutes": 145,
-                    "sessions": [
-                        {
-                            "info": "Sala 3 · Dublado · 2D",
-                            "times": []
-                        }
-                    ]
-                },
-                {
-                    "title": "Shrek (25º Aniversário)",
-                    "url": "https://www.grupocine.com.br/filme/247/shrek-25o-aniversario",
-                    "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/247_medio.jpg",
-                    "tag": "",
-                    "rating": "L",
-                    "genre": "Fantasia, Ação",
-                    "minutes": 89,
-                    "sessions": [
-                        {
-                            "info": "Sala 5 · Dublado · 2D · PREMIUM",
-                            "times": []
-                        }
-                    ]
-                }
-            ]
-        },
         {
             "date": "2026-12-20",
             "films": [
@@ -852,6 +718,65 @@
                                 {
                                     "time": "17:30",
                                     "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS92aW5nYWRvcmVzLWRvdXRvci1kZXN0aW5vLTNkLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTI2LTEyLzExZjFmOTgzZTVhYTMzNDg4MGU2OWFlOWJiYmM1YTEy"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-12-27",
+            "films": [
+                {
+                    "title": "Vingadores: Doutor Destino",
+                    "url": "https://www.grupocine.com.br/filme/15049/vingadores-doutor-destino",
+                    "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/15049_medio.jpg",
+                    "tag": "",
+                    "rating": "14",
+                    "genre": "Aventura, Ação",
+                    "minutes": 165,
+                    "sessions": [
+                        {
+                            "info": "Sala 1 · Dublado · 2D",
+                            "times": [
+                                {
+                                    "time": "14:00",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS92aW5nYWRvcmVzLWRvdXRvci1kZXN0aW5vLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTI3LTEyLzExZjFmOTgzZTVhYTMzODA4MGU2OWFlOWJiYmM1YTEy"
+                                },
+                                {
+                                    "time": "17:00",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS92aW5nYWRvcmVzLWRvdXRvci1kZXN0aW5vLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTI3LTEyLzExZjFmOTgzZTVhYTMzOWM4MGU2OWFlOWJiYmM1YTEy"
+                                },
+                                {
+                                    "time": "20:00",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS92aW5nYWRvcmVzLWRvdXRvci1kZXN0aW5vLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTI3LTEyLzExZjFmOTgzZTVhYTMzY2E4MGU2OWFlOWJiYmM1YTEy"
+                                }
+                            ]
+                        },
+                        {
+                            "info": "Sala 4 · Dublado · 2D",
+                            "times": [
+                                {
+                                    "time": "15:00",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS92aW5nYWRvcmVzLWRvdXRvci1kZXN0aW5vLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTI3LTEyLzExZjFmOTgzZTVhYTMzOTI4MGU2OWFlOWJiYmM1YTEy"
+                                },
+                                {
+                                    "time": "18:00",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS92aW5nYWRvcmVzLWRvdXRvci1kZXN0aW5vLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTI3LTEyLzExZjFmOTgzZTVhYTMzYzA4MGU2OWFlOWJiYmM1YTEy"
+                                },
+                                {
+                                    "time": "21:00",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS92aW5nYWRvcmVzLWRvdXRvci1kZXN0aW5vLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTI3LTEyLzExZjFmOTgzZTVhYTMzZGM4MGU2OWFlOWJiYmM1YTEy"
+                                }
+                            ]
+                        },
+                        {
+                            "info": "Sala 2 · Dublado · 3D",
+                            "times": [
+                                {
+                                    "time": "17:30",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS92aW5nYWRvcmVzLWRvdXRvci1kZXN0aW5vLTNkLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTI3LTEyLzExZjFmOTgzZTVhYTMzYWU4MGU2OWFlOWJiYmM1YTEy"
                                 }
                             ]
                         }
