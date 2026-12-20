@@ -1,0 +1,95 @@
+{
+    "date": "2026-12-19",
+    "attempts": 1,
+    "kind": "ia",
+    "article": {
+        "titulo": "Festa de Fim de Ano é adiada devido à chuva e Prefeitura abre edital",
+        "linha_fina": "Alunos arrecadam recicláveis em gincana, filhotes ganham lar no SESI e previsão indica chuva.",
+        "lide": "A programação da Festa de Fim de Ano em Itapetininga foi adiada neste sábado (19) por causa de um temporal. Enquanto isso, a Prefeitura abriu edital para o restauro de um prédio histórico fechado.",
+        "blocos": [
+            {
+                "intertitulo": "Cidade e Clima",
+                "paragrafos": [
+                    "A programação da Festa de Fim de Ano de Itapetininga, prevista para este sábado (19), foi adiada devido ao temporal e às condições climáticas adversas que atingiram a cidade.",
+                    "A previsão do tempo indicou sol com muitas nuvens e pancadas de chuva à tarde e à noite, com temperaturas variando entre 20°C e 29°C.",
+                    "A Prefeitura abriu um edital para selecionar uma organização responsável pelo restauro de um prédio histórico fechado há dois anos. O investimento estimado é de cerca de R$ 5 milhões, sem repasse de recursos públicos."
+                ],
+                "noticias": [
+                    "n1",
+                    "n5",
+                    "n2"
+                ]
+            },
+            {
+                "intertitulo": "Educação e Sociedade",
+                "paragrafos": [
+                    "Estudantes de dez escolas da rede pública arrecadaram 18,3 toneladas de materiais recicláveis durante a 3ª edição da Gincana Sabesp EcoCultural, realizada entre agosto e novembro.",
+                    "Além disso, filhotes de cães resgatadas passaram a morar no SESI Itapetininga. A mãe delas havia sido resgatada por uma ONG e deu à luz em um lar temporário até as filhotes serem escolhidas."
+                ],
+                "noticias": [
+                    "n3",
+                    "n4"
+                ]
+            }
+        ]
+    },
+    "news": [
+        {
+            "id": "n1",
+            "title": "Festa de Fim de Ano Itapetininga é adiada devido à chuva",
+            "summary": "A programação da Festa de Fim de Ano de Itapetininga, prevista para este sábado (19), foi adiada devido ao temporal e às condições climáticas adversas que atingiram a cidade. Segundo nota oficial da organização, as atividades terão início…",
+            "url": "https://www.jornaldeitapetininga.com.br/noticias/festa-de-fim-de-ano-itapetininga-e-adiada-devido-a-chuva",
+            "image": "https://www.jornaldeitapetininga.com.br/arquivos_personalizados/uploads/noticias/fotos/festa-de-fim-de-ano-de-itapetininga-e-adiada-devido-a-chuva-0edfcd32aa.jpg",
+            "sources": [
+                "Jornal"
+            ],
+            "time": "19:38"
+        },
+        {
+            "id": "n2",
+            "title": "Prefeitura de Itapetininga abre edital para selecionar organização responsável pelo restauro de prédio histórico fechado há dois anos",
+            "summary": "O investimento estimado para a obra é de aproximadamente R$ 5 milhões. Segundo a administração municipal, não haverá repasse de recursos dos cofres públicos. O custeio ficará sob responsabilidade da organização selecionada, que poderá…",
+            "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/19/prefeitura-de-itapetininga-abre-edital-para-selecionar-organizacao-responsavel-pelo-restauro-de-predio-historico-fechado-ha-dois-anos.ghtml",
+            "image": "https://s2-g1.glbimg.com/Wp8-SkWUTCdXRX5lBjvOgsB2fpc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/t/7/esu99BQSSgBvQrsakySQ/whatsapp-image-2026-11-09-at-11.38.35.jpeg",
+            "sources": [
+                "g1"
+            ],
+            "time": "17:11"
+        },
+        {
+            "id": "n3",
+            "title": "Aluno de Itapetininga arrecadam 18,3 toneladas de recicláveis, o equivalente ao peso de 18 carros, em gincana ambiental: 'Sustentabilidade na prática'",
+            "summary": "Estudantes de dez escolas da rede pública de Itapetininga (SP) arrecadaram 18,3 toneladas de materiais recicláveis durante a 3ª edição da Gincana Sabesp EcoCultural. A iniciativa, que ocorreu entre agosto e novembro deste ano, uniu…",
+            "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/19/aluno-de-itapetininga-arrecadam-183-toneladas-de-reciclaveis-o-equivalente-ao-peso-de-18-carros-em-gincana-ambiental-sustentabilidade-na-pratica.ghtml",
+            "image": "https://s2-g1.glbimg.com/tSvYuRxQ1TWteKsKm0-0RH6-axU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/C/a/FG2EiGTCqUd5A5DlQ4eQ/9a7b0c762a4d21003beb2c767984c73b-1-.jpg",
+            "sources": [
+                "g1"
+            ],
+            "time": "11:05"
+        },
+        {
+            "id": "n4",
+            "title": "Com direito a casinha própria e carteira de vacinação, filhotes resgatadas passam a morar no SESI Itapetininga",
+            "summary": "A história da dupla começou quando a mãe delas, que vivia nas ruas, foi resgatada por uma ONG de proteção animal. Acolhida em um lar temporário, ela deu à luz as filhotes, que receberam os primeiros cuidados até serem escolhidas durante…",
+            "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/19/com-direito-a-casinha-propria-e-carteira-de-vacinacao-filhotes-resgatadas-passam-a-morar-no-sesi-itapetininga.ghtml",
+            "image": "https://s2-g1.glbimg.com/f2T9nbrg4slEwoE89cPR5LScrUg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/L/T/J2PJ24QEArIbPBsNo6ig/whatsapp-image-2026-12-18-at-10.32.06.jpeg",
+            "sources": [
+                "g1"
+            ],
+            "time": "08:00"
+        },
+        {
+            "id": "n5",
+            "title": "Previsão do tempo hoje para Itapetininga (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+            "summary": "A previsão do tempo para este sábado (19) para Itapetininga (SP) é de sol com muitas nuvens. Pancadas de chuva à tarde e à noite. As máximas são de 29°C e as mínimas de 20°C. Clique aqui para ver a previsão em todo o Brasil. Durante a…",
+            "url": "https://g1.globo.com/sp/itapetininga-regiao/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-itapetininga-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
+            "image": "https://s2-g1.glbimg.com/piEz4nJwGsT4_s9r-TvXywmKtss=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/z/y/SGWtYoTK6rUhIq2vjynA/previsao-tempo-itapetininga-2026-12-19-image-today.jpeg",
+            "sources": [
+                "g1"
+            ],
+            "time": "02:00"
+        }
+    ],
+    "written_by": "gemini:gemini-3.5-flash-lite",
+    "written_at": "2026-12-20T07:47:57-03:00"
+}
