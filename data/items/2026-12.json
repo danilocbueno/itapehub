@@ -1,5 +1,41 @@
 [
     {
+        "id": "98f2bc087d90c719",
+        "source": "g1",
+        "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/20/corpo-de-brasileiro-que-morreu-engasgado-durante-confraternizacao-no-chile-e-sepultado-no-interior-de-sp.ghtml",
+        "title": "Corpo de brasileiro que morreu engasgado durante confraternização no Chile é sepultado no interior de SP",
+        "summary": "Rodrigo tinha 44 anos, era natural de Itapetininga e havia se mudado para a cidade chilena há dois anos. Ele trabalhava como gerente em uma empresa multinacional do setor de papel e celulose. O velório começou às 7h deste domingo, no…",
+        "image": "https://s2-g1.glbimg.com/3MBaaWRjFqJraSMvCldzgGBQ7gY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/k/a/MKuSFBQVGuvIBDDJYZJQ/untitled.jpg",
+        "published_at": "2026-12-20T12:15:44-03:00",
+        "collected_at": "2026-12-20T12:41:54-03:00",
+        "cluster": "98f2bc087d90c719",
+        "hidden": false
+    },
+    {
+        "id": "d5d6a274a6a173d3",
+        "source": "tvsmais",
+        "url": "https://www.tvsmais.com.br/onibus-gratuitos-de-itapetininga-terao-horario-reduzido-nas-vesperas-de-natal-e-ano-novo/",
+        "title": "Ônibus gratuitos de Itapetininga terão horário reduzido nas vésperas de Natal e Ano Novo",
+        "summary": "Todas as linhas vão encerrar as viagens às 18h30 nos dias 24 e 31 de dezembro. Nos demais dias, os horários seguem normalmente.",
+        "image": "https://www.tvsmais.com.br/wp-content/uploads/2026/12/imagem-capa-Site-2-2.png",
+        "published_at": "2026-12-20T10:00:00-03:00",
+        "collected_at": "2026-12-20T12:41:54-03:00",
+        "cluster": "aca6b428acf49b5e",
+        "hidden": false
+    },
+    {
+        "id": "82695e3b6a6974f0",
+        "source": "g1",
+        "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/20/professor-de-matematica-e-eleito-um-dos-20-melhores-do-brasil-em-olimpiada-honra-gigantesca.ghtml",
+        "title": "Professor de matemática é eleito um dos 20 melhores do Brasil em olimpíada: 'Honra gigantesca'",
+        "summary": "É exatamente assim que o professor de matemática Raphael Felipe dos Santos, de Itapetininga (SP), pensa em ensinar os alunos da Escola Estadual \"Peixoto Gomide\". O profissional, de 30 anos, foi considerado um dos 20 melhores do Brasil…",
+        "image": "https://s2-g1.glbimg.com/DNsXn57rEkcF8tBiCRX1QV794mU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/u/e/POfgrVTEyiGIpRqmlWcQ/whatsapp-image-2026-12-18-at-18.51.18.jpeg",
+        "published_at": "2026-12-20T08:00:00-03:00",
+        "collected_at": "2026-12-20T12:41:54-03:00",
+        "cluster": "82695e3b6a6974f0",
+        "hidden": false
+    },
+    {
         "id": "de61bd38bd9569f2",
         "source": "g1",
         "url": "https://g1.globo.com/sp/itapetininga-regiao/previsao-do-tempo/noticia/2026/12/20/previsao-do-tempo-hoje-para-itapetininga-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
