@@ -1,0 +1,89 @@
+{
+    "date": "2026-12-20",
+    "attempts": 1,
+    "kind": "ia",
+    "article": {
+        "titulo": "Professor é destaque nacional e cidade registra sepultamento e campanha de adoção",
+        "linha_fina": "Confira os destaques deste domingo (20) em Itapetininga, incluindo o reconhecimento na educação, previsão de chuvas e ações sociais.",
+        "lide": "Neste domingo (20), Itapetininga destaca o reconhecimento a um professor de matemática na rede estadual e o sepultamento de um morador falecido no Chile. O dia também tem previsão de chuva e campanha de adoção de animais.",
+        "blocos": [
+            {
+                "intertitulo": "Educação em Destaque",
+                "paragrafos": [
+                    "O professor de matemática Raphael Felipe dos Santos, de 30 anos, da Escola Estadual Peixoto Gomide, foi eleito um dos 20 melhores do Brasil em uma olimpíada."
+                ],
+                "noticias": [
+                    "n3"
+                ]
+            },
+            {
+                "intertitulo": "Luto e Solidariedade",
+                "paragrafos": [
+                    "Foi sepultado neste domingo (20) o corpo de Rodrigo, de 44 anos, morador de Itapetininga que morreu engasgado durante uma confraternização no Chile, onde morava e trabalhava.",
+                    "Em outra iniciativa, um lar temporário transformou cães resgatados em personagens do universo Vingadores para buscar novos tutores na cidade."
+                ],
+                "noticias": [
+                    "n2",
+                    "n1"
+                ]
+            },
+            {
+                "intertitulo": "Previsão do Tempo",
+                "paragrafos": [
+                    "A previsão do tempo para este domingo (20) em Itapetininga é de sol com muitas nuvens, com pancadas de chuva à tarde e à noite. As temperaturas variam entre 21°C e 30°C."
+                ],
+                "noticias": [
+                    "n4"
+                ]
+            }
+        ]
+    },
+    "news": [
+        {
+            "id": "n1",
+            "title": "'Vingadores de quatro patas': campanha inspirada em filme busca novos tutores para animais resgatados no interior de SP",
+            "summary": "Homem de Ferro, Thor e Pantera Negra são alguns dos super-heróis conhecidos mundialmente. Em Itapetininga (SP), um lar temporário transformou cães resgatados em \"personagens\" do universo Vingadores em uma iniciativa que busca atrair…",
+            "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/20/vingadores-de-quatro-patas-campanha-inspirada-em-filme-busca-novos-tutores-para-animais-resgatados-no-interior-de-sp.ghtml",
+            "image": "https://s2-g1.glbimg.com/R0CFvdwNNxfbrXc9JQS3hzbpGek=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/L/U/2SjK7jRCK1UcDiuuVmow/whatsapp-image-2026-12-18-at-12.32.39.jpeg",
+            "sources": [
+                "g1"
+            ],
+            "time": "17:18"
+        },
+        {
+            "id": "n2",
+            "title": "Corpo de brasileiro que morreu engasgado durante confraternização no Chile é sepultado no interior de SP",
+            "summary": "Rodrigo tinha 44 anos, era natural de Itapetininga e havia se mudado para a cidade chilena há dois anos. Ele trabalhava como gerente em uma empresa multinacional do setor de papel e celulose. O velório começou às 7h deste domingo, no…",
+            "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/20/corpo-de-brasileiro-que-morreu-engasgado-durante-confraternizacao-no-chile-e-sepultado-no-interior-de-sp.ghtml",
+            "image": "https://s2-g1.glbimg.com/3MBaaWRjFqJraSMvCldzgGBQ7gY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/k/a/MKuSFBQVGuvIBDDJYZJQ/untitled.jpg",
+            "sources": [
+                "g1"
+            ],
+            "time": "12:15"
+        },
+        {
+            "id": "n3",
+            "title": "Professor de matemática é eleito um dos 20 melhores do Brasil em olimpíada: 'Honra gigantesca'",
+            "summary": "É exatamente assim que o professor de matemática Raphael Felipe dos Santos, de Itapetininga (SP), pensa em ensinar os alunos da Escola Estadual \"Peixoto Gomide\". O profissional, de 30 anos, foi considerado um dos 20 melhores do Brasil…",
+            "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/20/professor-de-matematica-e-eleito-um-dos-20-melhores-do-brasil-em-olimpiada-honra-gigantesca.ghtml",
+            "image": "https://s2-g1.glbimg.com/DNsXn57rEkcF8tBiCRX1QV794mU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/u/e/POfgrVTEyiGIpRqmlWcQ/whatsapp-image-2026-12-18-at-18.51.18.jpeg",
+            "sources": [
+                "g1"
+            ],
+            "time": "08:00"
+        },
+        {
+            "id": "n4",
+            "title": "Previsão do tempo hoje para Itapetininga (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+            "summary": "A previsão do tempo para este domingo (20) para Itapetininga (SP) é de sol com muitas nuvens. Pancadas de chuva à tarde e à noite. As máximas são de 30°C e as mínimas de 21°C. Clique aqui para ver a previsão em todo o Brasil. Durante a…",
+            "url": "https://g1.globo.com/sp/itapetininga-regiao/previsao-do-tempo/noticia/2026/12/20/previsao-do-tempo-hoje-para-itapetininga-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
+            "image": "https://s2-g1.glbimg.com/XC49oaWZk6WZDjv3YkrACGF2CtM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/f/s/f12jGXSkuvqKnLwez9BQ/previsao-tempo-itapetininga-2026-12-20-image-today.jpeg",
+            "sources": [
+                "g1"
+            ],
+            "time": "02:00"
+        }
+    ],
+    "written_by": "gemini:gemini-3.5-flash-lite",
+    "written_at": "2026-12-21T09:57:33-03:00"
+}
