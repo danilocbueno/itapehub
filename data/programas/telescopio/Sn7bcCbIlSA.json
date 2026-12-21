@@ -1,0 +1,73 @@
+{
+    "program": "telescopio",
+    "video": "Sn7bcCbIlSA",
+    "title": "Telescópio - 21/12/2026 - Edson Giriboni, Deputado Estadual",
+    "topic": "Edson Giriboni, Deputado Estadual",
+    "date": "2026-12-21",
+    "seconds": 3026,
+    "found_at": "2026-12-21T16:50:30-03:00",
+    "attempts": 1,
+    "article": {
+        "titulo": "Deputado estadual Edson Giriboni destaca obras e desafios da região",
+        "linha_fina": "Em entrevista ao programa Telescópio, parlamentar avalia o ano de 2026 e aponta a importância de investimentos em infraestrutura e saúde para a região.",
+        "lide": "No programa de segunda-feira (21), o deputado estadual Edson Giriboni participou do Telescópio, da TV Itapê, para fazer um balanço do ano de 2026. Na entrevista, ele destacou o andamento de obras importantes para a região, como a duplicação de rodovias e melhorias na saúde pública.",
+        "blocos": [
+            {
+                "intertitulo": "Obras nas estradas",
+                "paragrafos": [
+                    "Segundo o deputado estadual Edson Giriboni, o ano de 2026 foi marcado por avanços importantes em obras rodoviárias na região, destacando o processo de duplicação da rodovia SP-258, que liga Itapetininga a Capão Bonito e Itararé. O parlamentar afirmou que a melhoria na infraestrutura e na logística das estradas é fundamental para atrair empresas e impulsionar o desenvolvimento econômico local.",
+                    "Giriboni ressaltou que as obras contam com a responsabilidade do governo estadual e exigem monitoramento constante para garantir o cumprimento dos cronogramas e o repasse adequado de recursos."
+                ]
+            },
+            {
+                "intertitulo": "Desafios na saúde",
+                "paragrafos": [
+                    "Durante a entrevista, o deputado apontou as dificuldades financeiras enfrentadas pelos municípios da região, que destinam grande parte de seus orçamentos para áreas como saúde e educação. De acordo com ele, a instalação de novos serviços e melhorias no Hospital Regional de Itapetininga representam avanços viabilizados em parceria com o governo do Estado.",
+                    "O parlamentar destacou que a atuação dos deputados estaduais é essencial para intermediar verbas e garantir suporte aos municípios que possuem arrecadação própria reduzida."
+                ]
+            },
+            {
+                "intertitulo": "Representação regional",
+                "paragrafos": [
+                    "Giriboni também comentou sobre o cenário político estadual e a importância de manter uma articulação forte entre prefeitos, deputados e o governo paulista. Para o deputado, a presença de representantes políticos da região é fundamental para assegurar a atenção governamental e a destinação de investimentos para os municípios do sudoeste paulista."
+                ]
+            }
+        ],
+        "fechamento": "A entrevista completa com o deputado estadual Edson Giriboni está disponível no canal oficial da emissora no YouTube.",
+        "participantes": [
+            {
+                "nome": "Fábio Miranda",
+                "papel": "Apresentador"
+            },
+            {
+                "nome": "Edson Giriboni",
+                "papel": "Deputado Estadual"
+            }
+        ],
+        "momentos": [
+            {
+                "inicio": "02:25",
+                "segundos": 145,
+                "assunto": "Abertura da entrevista e balanço do ano"
+            },
+            {
+                "inicio": "04:12",
+                "segundos": 252,
+                "assunto": "Duplicação da rodovia SP-258"
+            },
+            {
+                "inicio": "05:40",
+                "segundos": 340,
+                "assunto": "Avanços no Hospital Regional de Itapetininga"
+            },
+            {
+                "inicio": "13:48",
+                "segundos": 828,
+                "assunto": "Orçamento dos municípios e saúde pública"
+            }
+        ],
+        "omitidos": []
+    },
+    "written_by": "gemini:gemini-3.5-flash-lite static",
+    "written_at": "2026-12-21T16:50:30-03:00"
+}

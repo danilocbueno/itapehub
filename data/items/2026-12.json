@@ -1,5 +1,65 @@
 [
     {
+        "id": "d4e5c3a1005929f3",
+        "source": "correio",
+        "url": "https://correiodeitapetininga.com.br/noticia/80981/prefeitura-quer-que-ong-capte-recursos-para-custear-restauro-do-centro-cultural-valor-e-estimado-em-r-5-milhoes",
+        "title": "Prefeitura quer que ONG capte recursos para custear restauro do Centro Cultural; valor é estimado em R$ 5 milhões",
+        "summary": "A Prefeitura de Itapetininga pretende que uma organização da sociedade civil (OSC) capte os recursos necessários para custear a restauração do Centro Cultural e...",
+        "image": "https://correiodeitapetininga.com.br/api/share-image/report/80981?v=Banner_65b0877b-76e1-47b1-b3b0-80f818a25517_20261221173957.jpg",
+        "published_at": "2026-12-21T15:14:00-03:00",
+        "collected_at": "2026-12-21T16:49:58-03:00",
+        "cluster": "d4e5c3a1005929f3",
+        "hidden": false
+    },
+    {
+        "id": "7da428f69a30bd3b",
+        "source": "correio",
+        "url": "https://correiodeitapetininga.com.br/noticia/80980/orcamento-municipal-para-2027-nao-preve-verba-para-restauracao-do-centro-cultural",
+        "title": "Orçamento municipal para 2027 não prevê verba para restauração do Centro Cultural",
+        "summary": "O orçamento da Prefeitura de Itapetininga para 2027 não prevê verba para a reforma e restauração do Centro Cultural e Histórico “Brazílio Ayres de Aguirre”, loc...",
+        "image": "https://correiodeitapetininga.com.br/api/share-image/report/80980?v=Banner_d315f7aa-40fb-495e-8b28-89de78bc46e6_20261221173509.jpg",
+        "published_at": "2026-12-21T15:10:00-03:00",
+        "collected_at": "2026-12-21T16:49:58-03:00",
+        "cluster": "7da428f69a30bd3b",
+        "hidden": false
+    },
+    {
+        "id": "96dd30efe5c2c5aa",
+        "source": "correio",
+        "url": "https://correiodeitapetininga.com.br/noticia/80979/frutas-tradicionais-do-natal-ficam-mais-caras-e-comerciantes-projetam-queda-nas-vendas",
+        "title": "Frutas tradicionais do Natal ficam mais caras e comerciantes projetam queda nas vendas",
+        "summary": "Com a proximidade do Natal, frutas tradicionalmente presentes nas ceias voltam a ganhar espaço nas quitandas e nas mesas das famílias. Em Itapetininga, uvas Niá...",
+        "image": "https://correiodeitapetininga.com.br/api/share-image/report/80979?v=Banner_16d5d8ca-e8d6-4062-acf0-3b1873c0433c_20261221165637.jpg",
+        "published_at": "2026-12-21T13:54:10-03:00",
+        "collected_at": "2026-12-21T16:49:58-03:00",
+        "cluster": "96dd30efe5c2c5aa",
+        "hidden": false
+    },
+    {
+        "id": "8b2ff60c750f8719",
+        "source": "correio",
+        "url": "https://correiodeitapetininga.com.br/noticia/80978/recesso-de-fim-de-ano-altera-funcionamento-de-servicos-publicos-de-itapetininga",
+        "title": "Recesso de fim de ano altera funcionamento de serviços públicos de Itapetininga",
+        "summary": "Em razão das comemorações de Natal e Ano Novo, alguns serviços públicos municipais de Itapetininga terão alterações no horário de funcionamento entre os dias 21...",
+        "image": "https://correiodeitapetininga.com.br/api/share-image/report/80978?v=Banner_ec92d80d-c1d4-4325-a932-9276f6f86e6f_20261221144613.jpg",
+        "published_at": "2026-12-21T11:44:53-03:00",
+        "collected_at": "2026-12-21T16:49:58-03:00",
+        "cluster": "8b2ff60c750f8719",
+        "hidden": false
+    },
+    {
+        "id": "b643df03d4a209db",
+        "source": "correio",
+        "url": "https://correiodeitapetininga.com.br/noticia/80976/sao-miguel-arcanjo-abre-processo-seletivo-com-salarios-de-ate-r-45-mil",
+        "title": "São Miguel Arcanjo abre processo seletivo com salários de até R$ 4,5 mil",
+        "summary": "A Prefeitura de São Miguel Arcanjo está com inscrições abertas para o processo seletivo nº 04/2026, com o objetivo de formar cadastro reserva de profissionais d...",
+        "image": "https://correiodeitapetininga.com.br/api/share-image/report/80976?v=Banner_3e7792d9-c19c-40f7-934a-4ec2fafae7ca_20261221133959.jpg",
+        "published_at": "2026-12-21T10:37:33-03:00",
+        "collected_at": "2026-12-21T16:49:58-03:00",
+        "cluster": "b643df03d4a209db",
+        "hidden": false
+    },
+    {
         "id": "26777f1fa5fc3e80",
         "source": "g1",
         "url": "https://g1.globo.com/sp/itapetininga-regiao/previsao-do-tempo/noticia/2026/12/21/previsao-do-tempo-hoje-para-itapetininga-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
