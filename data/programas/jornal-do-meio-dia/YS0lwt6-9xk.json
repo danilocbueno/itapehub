@@ -6,6 +6,76 @@
     "date": "2026-12-21",
     "seconds": 3615,
     "found_at": "2026-12-21T16:50:30-03:00",
-    "attempts": 0,
-    "error": "gemini-3.5-flash-lite agentic: HTTP 503: gemini-3.5-flash-lite is currently experiencing high demand, spikes in demand are usually temporary. Please try again later. | gemini-3.5-flash-lite static: HTTP 400: The YouTube video cannot be processed: no supported video format is available for it."
+    "attempts": 1,
+    "article": {
+        "titulo": "Prefeitura de Itapetininga abre edital de R$ 5 milhões para restauro cultural",
+        "linha_fina": "Jornal do Meio-Dia detalhou regras da Mega da Virada, mudanças no transporte público e previsão do tempo para a região.",
+        "lide": "No programa de segunda-feira (21), do Jornal do Meio-Dia, da Rádio Super Difusora, a Prefeitura de Itapetininga anunciou a abertura de edital para selecionar a organização responsável pelo restauro do Centro Cultural Brasilio Ayres de Aguirre. A edição também trouxe informações sobre a Mega da Virada, alterações nos horários de ônibus e alerta de tempestades.",
+        "blocos": [
+            {
+                "intertitulo": "Restauro Cultural",
+                "paragrafos": [
+                    "A Prefeitura de Itapetininga abriu edital para selecionar a organização que ficará responsável pelo restauro do Centro Cultural Brasilio Ayres de Aguirre. A estimativa é de que a recuperação do prédio custe aproximadamente R$ 5 milhões, sem utilização de cofres públicos, sendo necessário que a entidade busque recursos por meio de leis de incentivo, patrocínios e doações.",
+                    "As propostas podem ser apresentadas até o dia 15 de janeiro de 2027, às 10h. O imóvel está fechado há mais de dois anos após interdição judicial e danos causados por fortes chuvas."
+                ]
+            },
+            {
+                "intertitulo": "Mega da Virada",
+                "paragrafos": [
+                    "Em entrevista ao programa, a superintendente de rede da Caixa, Danielle Ducci, explicou as regras e prazos da Mega da Virada 2026, que tem prêmio inicial estimado em R$ 1 bilhão. A aposta simples custa R$ 6 e consiste na escolha de seis números entre 1 e 60.",
+                    "O sorteio será realizado no dia 1 de janeiro de 2027, às 11h, em São Paulo. As apostas podem ser feitas até as 22h do dia 31 de dezembro nas loterias ou pelos canais digitais da instituição."
+                ]
+            },
+            {
+                "intertitulo": "Transporte e Clima",
+                "paragrafos": [
+                    "A administração municipal informou que os ônibus do programa Tarifa Zero encerrarão as atividades mais cedo nos dias 24 e 31 de dezembro, às 18h30, abrangendo as linhas urbanas e rurais de Itapetininga.",
+                    "Além disso, o Instituto Nacional de Meteorologia (Inmet) emitiu alerta amarelo para tempestades na cidade, válido até as 23h59 de segunda-feira (21), com previsão de chuva de até 50 milímetros e ventos de 40 a 60 km/h. Nesta segunda-feira também marca o início do verão no hemisfério sul."
+                ]
+            }
+        ],
+        "fechamento": "O edital completo do centro cultural está disponível no site oficial da Prefeitura de Itapetininga, e os detalhes de funcionamento dos serviços públicos para o fim de ano podem ser consultados nos canais da administração.",
+        "participantes": [
+            {
+                "nome": "Antônio Rodrigues",
+                "papel": "apresentador"
+            },
+            {
+                "nome": "Juliana Fernandes",
+                "papel": "apresentadora"
+            },
+            {
+                "nome": "Danielle Ducci",
+                "papel": "superintendente de rede da Caixa"
+            }
+        ],
+        "momentos": [
+            {
+                "inicio": "02:22",
+                "segundos": 142,
+                "assunto": "Prefeitura abre edital para restauro do Centro Cultural"
+            },
+            {
+                "inicio": "02:34",
+                "segundos": 154,
+                "assunto": "Horário especial do Tarifa Zero nos dias 24 e 31"
+            },
+            {
+                "inicio": "03:15",
+                "segundos": 195,
+                "assunto": "Previsão do tempo e alerta de tempestades em Itapetininga"
+            },
+            {
+                "inicio": "21:40",
+                "segundos": 1300,
+                "assunto": "Entrevista sobre regras e prêmio da Mega da Virada"
+            }
+        ],
+        "omitidos": [
+            "42:24 - Ocorrência policial sobre motociclista detido na Vila Belo Horizonte",
+            "44:14 - Anúncio de falecimentos e obituários na região"
+        ]
+    },
+    "written_by": "gemini:gemini-3.5-flash-lite static",
+    "written_at": "2026-12-22T03:48:48-03:00"
 }

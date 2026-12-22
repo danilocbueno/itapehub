@@ -1,0 +1,163 @@
+{
+    "date": "2026-12-21",
+    "attempts": 1,
+    "kind": "ia",
+    "article": {
+        "titulo": "Prefeitura altera serviços no recesso e edital busca recursos para Centro Cultural",
+        "linha_fina": "Itapetininga define alteração em serviços públicos para o fim de ano e lança edital de R$ 5 milhões para restauração cultural nesta segunda-feira (21).",
+        "lide": "Nesta segunda-feira (21), o funcionamento de serviços públicos municipais sofre alterações por conta do recesso de fim de ano em Itapetininga. A Prefeitura abriu edital de R$ 5 milhões para que uma organização ajude a custear o restauro do Centro Cultural. Além disso, a estação mais quente do ano começa com previsão de calor e chuvas na região.",
+        "blocos": [
+            {
+                "intertitulo": "Serviços e Administração",
+                "paragrafos": [
+                    "Em razão das festas de Natal e Ano Novo, alguns serviços públicos municipais de Itapetininga têm alterações no horário de funcionamento a partir desta segunda-feira (21).",
+                    "A Prefeitura também abriu edital no valor de R$ 5 milhões para a restauração do Centro Cultural e Histórico Brazílio Ayres de Aguirre, buscando uma organização da sociedade civil para captar os recursos necessários, visto que o orçamento municipal de 2027 não prevê verba para a reforma."
+                ],
+                "noticias": [
+                    "n2",
+                    "n3",
+                    "n6",
+                    "n8"
+                ]
+            },
+            {
+                "intertitulo": "Clima e Comércio",
+                "paragrafos": [
+                    "O verão tem início com previsão de calor acima da média e chuvas nas regiões de Sorocaba, Jundiaí e Itapetininga, estendendo-se até 20 de março de 2027. Para esta segunda-feira (21), a previsão na cidade é de sol com muitas nuvens e pancadas de chuva à tarde e à noite, com temperaturas entre 20°C e 30°C.",
+                    "Com a proximidade do Natal, frutas tradicionais como as uvas Niágara ficam mais caras e comerciantes projetam queda nas vendas. Em 2026, Helena e Miguel foram os nomes mais escolhidos pelas famílias para o registro de recém-nascidos no município."
+                ],
+                "noticias": [
+                    "n1",
+                    "n4",
+                    "n5",
+                    "n10"
+                ]
+            },
+            {
+                "intertitulo": "Região e Entrevistas",
+                "paragrafos": [
+                    "A Prefeitura de São Miguel Arcanjo abriu processo seletivo com inscrições para a formação de cadastro reserva e salários de até R$ 4,5 mil.",
+                    "Em entrevista, o deputado estadual Edson Giriboni avaliou o ano de 2026 e destacou a importância de investimentos em infraestrutura e saúde para a região."
+                ],
+                "noticias": [
+                    "n7",
+                    "n9"
+                ]
+            }
+        ]
+    },
+    "news": [
+        {
+            "id": "n1",
+            "title": "Calor acima da média e chuvas: veja como começa o verão nas regiões de Sorocaba, Jundiaí e Itapetininga",
+            "summary": "Conforme apurado pela TV TEM, a média do verão em Jundiaí é de 28 °C a 29 °C, mas em 2027, a previsão é que o município atinja médias de 30 °C e 31 °C. O verão vai até o dia 20 de março de 2027 e deve ser uma estação chuvosa, com chance de…",
+            "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/21/calor-acima-da-media-e-chuvas-veja-como-comeca-o-verao-nas-regioes-de-sorocaba-jundiai-e-itapetininga.ghtml",
+            "image": "https://s2-g1.glbimg.com/TnZnvd1r2BpcHIrpz-gURp9nyBg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/W/z/jBH51KQOqBjKLh8KuBNQ/ceu-jundiai.jpg",
+            "sources": [
+                "g1"
+            ],
+            "time": "19:41"
+        },
+        {
+            "id": "n2",
+            "title": "Prefeitura quer que ONG capte recursos para custear restauro do Centro Cultural; valor é estimado em R$ 5 milhões",
+            "summary": "A Prefeitura de Itapetininga pretende que uma organização da sociedade civil (OSC) capte os recursos necessários para custear a restauração do Centro Cultural e...",
+            "url": "https://correiodeitapetininga.com.br/noticia/80981/prefeitura-quer-que-ong-capte-recursos-para-custear-restauro-do-centro-cultural-valor-e-estimado-em-r-5-milhoes",
+            "image": "https://correiodeitapetininga.com.br/api/share-image/report/80981?v=Banner_65b0877b-76e1-47b1-b3b0-80f818a25517_20261221173957.jpg",
+            "sources": [
+                "Correio"
+            ],
+            "time": "15:14"
+        },
+        {
+            "id": "n3",
+            "title": "Orçamento municipal para 2027 não prevê verba para restauração do Centro Cultural",
+            "summary": "O orçamento da Prefeitura de Itapetininga para 2027 não prevê verba para a reforma e restauração do Centro Cultural e Histórico “Brazílio Ayres de Aguirre”, loc...",
+            "url": "https://correiodeitapetininga.com.br/noticia/80980/orcamento-municipal-para-2027-nao-preve-verba-para-restauracao-do-centro-cultural",
+            "image": "https://correiodeitapetininga.com.br/api/share-image/report/80980?v=Banner_d315f7aa-40fb-495e-8b28-89de78bc46e6_20261221173509.jpg",
+            "sources": [
+                "Correio"
+            ],
+            "time": "15:10"
+        },
+        {
+            "id": "n4",
+            "title": "Helena e Miguel foram os nomes mais registrados em Itapetininga em 2026",
+            "summary": "Helena foi o nome mais escolhido pelas famílias de Itapetininga para registrar crianças em 2026. Ao todo, 37 bebês receberam o nome ao longo do ano, segundo dad...",
+            "url": "https://correiodeitapetininga.com.br/noticia/80982/helena-e-miguel-foram-os-nomes-mais-registrados-em-itapetininga-em-2026",
+            "image": "https://correiodeitapetininga.com.br/api/share-image/report/80982?v=Banner_5895cc4d-cbc8-4105-8954-c944df37fb55_20261221185931.jpg",
+            "sources": [
+                "Correio"
+            ],
+            "time": "14:15"
+        },
+        {
+            "id": "n5",
+            "title": "Frutas tradicionais do Natal ficam mais caras e comerciantes projetam queda nas vendas",
+            "summary": "Com a proximidade do Natal, frutas tradicionalmente presentes nas ceias voltam a ganhar espaço nas quitandas e nas mesas das famílias. Em Itapetininga, uvas Niá...",
+            "url": "https://correiodeitapetininga.com.br/noticia/80979/frutas-tradicionais-do-natal-ficam-mais-caras-e-comerciantes-projetam-queda-nas-vendas",
+            "image": "https://correiodeitapetininga.com.br/api/share-image/report/80979?v=Banner_16d5d8ca-e8d6-4062-acf0-3b1873c0433c_20261221165637.jpg",
+            "sources": [
+                "Correio"
+            ],
+            "time": "13:54"
+        },
+        {
+            "id": "n6",
+            "title": "Prefeitura de Itapetininga abre edital de R$ 5 milhões para restauro cultural",
+            "summary": "Jornal do Meio-Dia detalhou regras da Mega da Virada, mudanças no transporte público e previsão do tempo para a região.",
+            "url": "https://itapehub.com/programas/jornal-do-meio-dia/2026-12-21/",
+            "image": "https://i.ytimg.com/vi/YS0lwt6-9xk/hqdefault.jpg",
+            "sources": [
+                "Rádio Super Difusora · Jornal do Meio-Dia"
+            ],
+            "time": "13:00"
+        },
+        {
+            "id": "n7",
+            "title": "Deputado estadual Edson Giriboni destaca obras e desafios da região",
+            "summary": "Em entrevista ao programa Telescópio, parlamentar avalia o ano de 2026 e aponta a importância de investimentos em infraestrutura e saúde para a região.",
+            "url": "https://itapehub.com/programas/telescopio/2026-12-21-edson-giriboni-deputado-estadual/",
+            "image": "https://i.ytimg.com/vi/Sn7bcCbIlSA/hqdefault.jpg",
+            "sources": [
+                "TV Itapê · Telescópio"
+            ],
+            "time": "12:50"
+        },
+        {
+            "id": "n8",
+            "title": "Recesso de fim de ano altera funcionamento de serviços públicos de Itapetininga",
+            "summary": "Em razão das comemorações de Natal e Ano Novo, alguns serviços públicos municipais de Itapetininga terão alterações no horário de funcionamento entre os dias 21...",
+            "url": "https://correiodeitapetininga.com.br/noticia/80978/recesso-de-fim-de-ano-altera-funcionamento-de-servicos-publicos-de-itapetininga",
+            "image": "https://correiodeitapetininga.com.br/api/share-image/report/80978?v=Banner_ec92d80d-c1d4-4325-a932-9276f6f86e6f_20261221144613.jpg",
+            "sources": [
+                "Correio"
+            ],
+            "time": "11:44"
+        },
+        {
+            "id": "n9",
+            "title": "São Miguel Arcanjo abre processo seletivo com salários de até R$ 4,5 mil",
+            "summary": "A Prefeitura de São Miguel Arcanjo está com inscrições abertas para o processo seletivo nº 04/2026, com o objetivo de formar cadastro reserva de profissionais d...",
+            "url": "https://correiodeitapetininga.com.br/noticia/80976/sao-miguel-arcanjo-abre-processo-seletivo-com-salarios-de-ate-r-45-mil",
+            "image": "https://correiodeitapetininga.com.br/api/share-image/report/80976?v=Banner_3e7792d9-c19c-40f7-934a-4ec2fafae7ca_20261221133959.jpg",
+            "sources": [
+                "Correio"
+            ],
+            "time": "10:37"
+        },
+        {
+            "id": "n10",
+            "title": "Previsão do tempo hoje para Itapetininga (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+            "summary": "A previsão do tempo para esta segunda-feira (21) para Itapetininga (SP) é de sol com muitas nuvens. Pancadas de chuva à tarde e à noite. As máximas são de 30°C e as mínimas de 20°C. Clique aqui para ver a previsão em todo o Brasil. Durante…",
+            "url": "https://g1.globo.com/sp/itapetininga-regiao/previsao-do-tempo/noticia/2026/12/21/previsao-do-tempo-hoje-para-itapetininga-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
+            "image": "https://s2-g1.glbimg.com/u0BcrrhP7Gk3Gza2asPaJywnbCU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/Z/M6ZssjQnuDKgsAtpSiuA/previsao-tempo-itapetininga-2026-12-21-image-today.jpeg",
+            "sources": [
+                "g1"
+            ],
+            "time": "01:59"
+        }
+    ],
+    "written_by": "gemini:gemini-3.5-flash-lite",
+    "written_at": "2026-12-22T03:53:23-03:00"
+}
