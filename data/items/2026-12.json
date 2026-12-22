@@ -1,5 +1,29 @@
 [
     {
+        "id": "5a2d58431465b1bb",
+        "source": "correio",
+        "url": "https://correiodeitapetininga.com.br/noticia/80986/otorrinolaringologista-relaciona-alta-da-covid-19-a-nova-variante-e-a-baixa-vacinacao-em-itapetininga",
+        "title": "Otorrinolaringologista relaciona alta da Covid-19 à nova variante e à baixa vacinação em Itapetininga",
+        "summary": "Os casos de Covid-19 em Itapetininga aumentaram desde outubro deste ano. Os últimos dados divulgados pela Prefeitura apontam 131 notificações a mais em dois mes...",
+        "image": "https://correiodeitapetininga.com.br/api/share-image/report/80986?v=Banner_7a2ebda4-6962-4d62-b949-78f16a4b64a0_20261222170206.jpg",
+        "published_at": "2026-12-22T14:00:52-03:00",
+        "collected_at": "2026-12-22T14:33:58-03:00",
+        "cluster": "5a2d58431465b1bb",
+        "hidden": false
+    },
+    {
+        "id": "b738c98a50422036",
+        "source": "correio",
+        "url": "https://correiodeitapetininga.com.br/noticia/80983/transporte-publico-gratuito-de-itapetininga-tera-horario-reduzido-nas-vesperas-de-natal-e-ano-novo",
+        "title": "Transporte público gratuito de Itapetininga terá horário reduzido nas vésperas de Natal e Ano Novo",
+        "summary": "A Prefeitura de Itapetininga, por meio da Secretaria Municipal de Trânsito, informou que o transporte público municipal gratuito (Tarifa Zero) terá horário de f...",
+        "image": "https://correiodeitapetininga.com.br/api/share-image/report/80983?v=Banner_92842a0e-ccf8-4030-afb4-0def72bd821d_20261222132406.jpg",
+        "published_at": "2026-12-22T10:23:20-03:00",
+        "collected_at": "2026-12-22T14:33:58-03:00",
+        "cluster": "b738c98a50422036",
+        "hidden": false
+    },
+    {
         "id": "aff78948b2f1f207",
         "source": "g1",
         "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/22/natal-e-ano-novo-confira-o-funcionamento-de-postos-de-saude-farmacias-e-outros-servicos-em-itapetininga.ghtml",
