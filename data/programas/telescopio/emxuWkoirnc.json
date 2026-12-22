@@ -6,6 +6,67 @@
     "date": "2026-12-22",
     "seconds": 4019,
     "found_at": "2026-12-22T14:34:25-03:00",
-    "attempts": 0,
-    "error": "gemini-3.5-flash-lite agentic: HTTP 503: gemini-3.5-flash-lite is currently experiencing high demand, spikes in demand are usually temporary. Please try again later. | gemini-3.5-flash-lite static: HTTP 503: gemini-3.5-flash-lite is currently experiencing high demand, spikes in demand are usually temporary. Please try again later."
+    "attempts": 1,
+    "article": {
+        "titulo": "Psicóloga alerta sobre importância da saúde mental masculina na TV Itapê",
+        "linha_fina": "Especialista destaca pressões sociais, tabus e a necessidade de buscar ajuda profissional e apoio emocional para evitar o esgotamento.",
+        "lide": "No programa Telescópio, da TV Itapê, de terça-feira (22), a psicóloga Ticiane Fernanda discutiu os impactos da saúde mental masculina e as pressões sociais impostas aos homens. A especialista destacou que a cultura de rigidez emocional e a exigência de ser o provedor exclusivo dificultam a busca por atendimento psicológico.",
+        "blocos": [
+            {
+                "intertitulo": "Pressões sociais",
+                "paragrafos": [
+                    "Segundo a psicóloga, desde a infância, a sociedade constrói um modelo em que o homem é criado para ser forte, reprimir o choro e evitar demonstrar vulnerabilidade. Essa exigência cultural de rigidez emocional faz com que muitos guardem sentimentos e sofram em silêncio para não fragilizar a masculinidade.",
+                    "Ela apontou que mudanças na dinâmica econômica, como mulheres que conquistam maior espaço no mercado de trabalho e ganham mais que os companheiros, geram insegurança e frustração em alguns homens devido à cobrança histórica de serem os únicos provedores da família."
+                ]
+            },
+            {
+                "intertitulo": "Busca por ajuda",
+                "paragrafos": [
+                    "De acordo com dados citados no programa, a maioria das pessoas que buscam atendimento médico e psicológico preventivo é composta por mulheres, enquanto os homens costumam procurar ajuda apenas quando a saúde física ou mental chega ao limite. A especialista ressaltou que sintomas como pensamentos recorrentes de esgotamento e desvalia não devem ser ignorados.",
+                    "A convidada enfatizou que a psicoterapia e o apoio de amigos são fundamentais para aprender a nomear e lidar com as emoções. Ela reforçou que pedir ajuda é um ato de coragem e amor próprio, e que sentimentos de tristeza persistente ou ansiedade exigem acompanhamento profissional adequado."
+                ]
+            }
+        ],
+        "fechamento": "Informações de contato e canais de apoio emocional foram divulgados ao longo da transmissão.",
+        "participantes": [
+            {
+                "nome": "Fábio",
+                "papel": "apresentador"
+            },
+            {
+                "nome": "Ticiane Fernanda",
+                "papel": "psicóloga"
+            }
+        ],
+        "momentos": [
+            {
+                "inicio": "00:44",
+                "segundos": 44,
+                "assunto": "Apresentação da psicóloga convidada"
+            },
+            {
+                "inicio": "12:15",
+                "segundos": 735,
+                "assunto": "Discussão sobre as pressões sociais e o papel do homem como provedor"
+            },
+            {
+                "inicio": "27:10",
+                "segundos": 1630,
+                "assunto": "Dados sobre a negligência masculina em relação à saúde"
+            },
+            {
+                "inicio": "35:50",
+                "segundos": 2150,
+                "assunto": "Como identificar sinais de sofrimento mental e oferecer acolhimento"
+            },
+            {
+                "inicio": "61:00",
+                "segundos": 3660,
+                "assunto": "Divulgação de canal de atendimento e apoio emocional"
+            }
+        ],
+        "omitidos": []
+    },
+    "written_by": "gemini:gemini-3.5-flash-lite agentic",
+    "written_at": "2026-12-22T20:09:26-03:00"
 }
