@@ -1,5 +1,29 @@
 [
     {
+        "id": "d665e26576742b1a",
+        "source": "g1",
+        "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/21/calor-acima-da-media-e-chuvas-veja-como-comeca-o-verao-nas-regioes-de-sorocaba-jundiai-e-itapetininga.ghtml",
+        "title": "Calor acima da média e chuvas: veja como começa o verão nas regiões de Sorocaba, Jundiaí e Itapetininga",
+        "summary": "Conforme apurado pela TV TEM, a média do verão em Jundiaí é de 28 °C a 29 °C, mas em 2027, a previsão é que o município atinja médias de 30 °C e 31 °C. O verão vai até o dia 20 de março de 2027 e deve ser uma estação chuvosa, com chance de…",
+        "image": "https://s2-g1.glbimg.com/TnZnvd1r2BpcHIrpz-gURp9nyBg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/W/z/jBH51KQOqBjKLh8KuBNQ/ceu-jundiai.jpg",
+        "published_at": "2026-12-21T19:41:04-03:00",
+        "collected_at": "2026-12-21T23:09:46-03:00",
+        "cluster": "d665e26576742b1a",
+        "hidden": false
+    },
+    {
+        "id": "9531e6640588fed2",
+        "source": "g1",
+        "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/21/onibus-de-itapetininga-terao-horario-especial-nas-vesperas-de-natal-e-ano-novo-veja-itinerarios.ghtml",
+        "title": "Ônibus de Itapetininga terão horário especial nas vésperas de Natal e Ano Novo; veja itinerários",
+        "summary": "As linhas de ônibus de Itapetininga (SP) funcionarão em horário especial nas vésperas de Natal e Ano Novo. A informação foi divulgada pela prefeitura nesta segunda-feira (21). Segundo a gestão, todas as linhas urbanas e rurais encerrarão…",
+        "image": "https://s2-g1.glbimg.com/4_Xi7C6dokvj5jVYOGuOuqPODE8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/I/8/xT8APMSpOMXjkxBvZ0hA/66b7101449d1e3fb6fd52411267c0eb1.jpg",
+        "published_at": "2026-12-21T18:58:12-03:00",
+        "collected_at": "2026-12-21T23:09:46-03:00",
+        "cluster": "aca6b428acf49b5e",
+        "hidden": false
+    },
+    {
         "id": "d4e5c3a1005929f3",
         "source": "correio",
         "url": "https://correiodeitapetininga.com.br/noticia/80981/prefeitura-quer-que-ong-capte-recursos-para-custear-restauro-do-centro-cultural-valor-e-estimado-em-r-5-milhoes",
@@ -21,6 +45,18 @@
         "published_at": "2026-12-21T15:10:00-03:00",
         "collected_at": "2026-12-21T16:49:58-03:00",
         "cluster": "7da428f69a30bd3b",
+        "hidden": false
+    },
+    {
+        "id": "76a343b4564b054a",
+        "source": "correio",
+        "url": "https://correiodeitapetininga.com.br/noticia/80982/helena-e-miguel-foram-os-nomes-mais-registrados-em-itapetininga-em-2026",
+        "title": "Helena e Miguel foram os nomes mais registrados em Itapetininga em 2026",
+        "summary": "Helena foi o nome mais escolhido pelas famílias de Itapetininga para registrar crianças em 2026. Ao todo, 37 bebês receberam o nome ao longo do ano, segundo dad...",
+        "image": "https://correiodeitapetininga.com.br/api/share-image/report/80982?v=Banner_5895cc4d-cbc8-4105-8954-c944df37fb55_20261221185931.jpg",
+        "published_at": "2026-12-21T14:15:00-03:00",
+        "collected_at": "2026-12-21T23:09:46-03:00",
+        "cluster": "76a343b4564b054a",
         "hidden": false
     },
     {
