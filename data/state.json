@@ -1,16 +1,16 @@
 {
     "sources": {
         "camara": {
-            "last_success": "2026-12-22T03:48:36-03:00",
+            "last_success": "2026-12-22T09:40:02-03:00",
             "last_count": 10,
             "etag": null,
-            "last_modified": "Tue, 22 Dec 2026 06:48:37 GMT",
+            "last_modified": "Tue, 22 Dec 2026 12:40:03 GMT",
             "errors": 0,
             "last_error": null,
             "last_new_at": "2026-11-27T16:29:18-03:00"
         },
         "correio": {
-            "last_success": "2026-12-22T03:48:36-03:00",
+            "last_success": "2026-12-22T09:40:02-03:00",
             "last_count": 25,
             "etag": null,
             "last_modified": null,
@@ -20,7 +20,7 @@
             "last_error_at": "2026-12-21T09:56:38-03:00"
         },
         "folha": {
-            "last_success": "2026-12-22T03:48:36-03:00",
+            "last_success": "2026-12-22T09:40:02-03:00",
             "last_count": 3,
             "etag": null,
             "last_modified": null,
@@ -29,17 +29,17 @@
             "last_error_at": "2026-12-21T16:49:58-03:00"
         },
         "g1": {
-            "last_success": "2026-12-22T03:48:36-03:00",
+            "last_success": "2026-12-22T09:40:02-03:00",
             "last_count": 100,
-            "etag": "\"bde2f79d095b0d603d596f57da2a68e0dce72812\"",
+            "etag": "\"40ce3f6fdd122e953cf4ae3da32223fdf54c3d71\"",
             "last_modified": null,
             "errors": 0,
             "last_error": null,
-            "last_new_at": "2026-12-22T03:48:36-03:00",
+            "last_new_at": "2026-12-22T09:40:02-03:00",
             "last_error_at": "2026-12-04T02:56:01-03:00"
         },
         "jornal": {
-            "last_success": "2026-12-22T03:48:36-03:00",
+            "last_success": "2026-12-22T09:40:02-03:00",
             "last_count": 50,
             "etag": null,
             "last_modified": null,
@@ -49,7 +49,7 @@
             "last_error_at": "2026-12-20T12:41:54-03:00"
         },
         "ola": {
-            "last_success": "2026-12-22T03:48:36-03:00",
+            "last_success": "2026-12-22T09:40:02-03:00",
             "last_count": 50,
             "etag": "W/\"e94da16100f4dace5514fc2b8027f773\"",
             "last_modified": null,
@@ -59,7 +59,7 @@
             "last_error_at": "2026-12-21T09:56:38-03:00"
         },
         "panoramico": {
-            "last_success": "2026-12-22T03:48:36-03:00",
+            "last_success": "2026-12-22T09:40:02-03:00",
             "last_count": 10,
             "etag": "W/\"774a5e65f0a66c679b4624c69d3ae830\"",
             "last_modified": "Fri, 18 Dec 2026 15:37:02 GMT",
@@ -69,7 +69,7 @@
             "last_error_at": "2026-12-21T09:56:38-03:00"
         },
         "prefeitura": {
-            "last_success": "2026-12-22T03:48:36-03:00",
+            "last_success": "2026-12-22T09:40:02-03:00",
             "last_count": 7,
             "etag": null,
             "last_modified": null,
@@ -79,17 +79,17 @@
             "last_error_at": "2026-12-04T16:05:03-03:00"
         },
         "tvsmais": {
-            "last_success": "2026-12-22T03:48:36-03:00",
+            "last_success": "2026-12-22T09:40:02-03:00",
             "last_count": 10,
             "etag": null,
-            "last_modified": "Mon, 21 Dec 2026 22:19:07 GMT",
+            "last_modified": "Tue, 22 Dec 2026 12:32:02 GMT",
             "errors": 0,
             "last_error": null,
             "last_new_at": "2026-12-20T12:41:54-03:00",
             "last_error_at": "2026-12-21T09:56:38-03:00"
         },
         "xeh": {
-            "last_success": "2026-12-22T03:48:36-03:00",
+            "last_success": "2026-12-22T09:40:02-03:00",
             "last_count": 10,
             "etag": null,
             "last_modified": "Tue, 03 Nov 2026 20:55:17 GMT",
