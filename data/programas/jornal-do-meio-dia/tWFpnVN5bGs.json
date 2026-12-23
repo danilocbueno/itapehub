@@ -5,5 +5,7 @@
     "topic": "",
     "date": "2026-12-23",
     "seconds": 3599,
-    "found_at": "2026-12-23T14:19:53-03:00"
+    "found_at": "2026-12-23T14:19:53-03:00",
+    "attempts": 1,
+    "error": "A notícia precisa ter de um a doze momentos válidos."
 }

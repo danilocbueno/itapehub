@@ -1,5 +1,53 @@
 [
     {
+        "id": "7f539a31858dcdea",
+        "source": "jornal",
+        "url": "https://www.jornaldeitapetininga.com.br/noticias/festa-de-fim-de-ano-itapetininga-reune-shows-gastronomia-e-parque",
+        "title": "Festa de Fim de Ano Itapetininga reúne shows, gastronomia e parque",
+        "summary": "A Festa de Fim de Ano Itapetininga está com uma programação que reúne música, gastronomia e opções de lazer para diferentes públicos. O evento tem entrada franca e segue até o dia 10 de janeiro de 2027. Entre as atrações estão…",
+        "image": "https://www.jornaldeitapetininga.com.br/arquivos_personalizados/uploads/noticias/fotos/festa-de-fim-de-ano-itapetininga-reune-shows-gastronomia-e-lazer-d43295e1f3.jpg",
+        "published_at": "2026-12-23T19:58:02-03:00",
+        "collected_at": "2026-12-23T19:58:02-03:00",
+        "cluster": "7f539a31858dcdea",
+        "hidden": false
+    },
+    {
+        "id": "526677bb5306e03b",
+        "source": "folha",
+        "url": "https://www.folhadeitapetininga.com.br/noticias/default.asp?id=1891",
+        "title": "-> Folha de Itapetininga",
+        "summary": "",
+        "image": null,
+        "published_at": "2026-12-23T19:58:02-03:00",
+        "collected_at": "2026-12-23T19:58:02-03:00",
+        "cluster": "526677bb5306e03b",
+        "hidden": false
+    },
+    {
+        "id": "f3236f37dc7f0305",
+        "source": "jornal",
+        "url": "https://www.jornaldeitapetininga.com.br/noticias/2-corrida-e-caminhada-da-prevencao-e-classificada-como-otimo-pela-fpa",
+        "title": "2ª Corrida e Caminhada da Prevenção é classificada como ÓTIMO pela FPA",
+        "summary": "A 2ª Corrida e Caminhada da Prevenção, realizada em Itapetininga no dia 8 de novembro de 2026, recebeu classificação geral ÓTIMO na avaliação técnica da Federação Paulista de Atletismo (FPA). De acordo com o Relatório Técnico de Arbitragem…",
+        "image": "https://www.jornaldeitapetininga.com.br/arquivos_personalizados/uploads/noticias/fotos/2a-corrida-da-prevencao-e-classificada-como-otimo-pela-fpa-a76704cfcb.jpg",
+        "published_at": "2026-12-23T19:42:35-03:00",
+        "collected_at": "2026-12-23T19:58:02-03:00",
+        "cluster": "f3236f37dc7f0305",
+        "hidden": false
+    },
+    {
+        "id": "cf1787925c9f0fa8",
+        "source": "g1",
+        "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/23/voluntarios-preparam-almoco-de-natal-para-pessoas-em-situacao-de-vulnerabilidade-em-itapetininga-cardapio-especial.ghtml",
+        "title": "Voluntários preparam almoço de Natal para pessoas em situação de vulnerabilidade em Itapetininga: 'Cardápio especial'",
+        "summary": "Feita por voluntários há cerca de 15 anos, a distribuição de alimentos é considerado uma tradição na comunidade. O cardápio conta com café da manhã e almoço. Na quarta-feira (23), o cardápio do almoço foi arroz com frango e refrigerante…",
+        "image": "https://s2-g1.glbimg.com/r7-ZGHy8Eoa5d-_1p7-_YCtT9mE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/y/S/oQG3W0TXKh7ABVghgBfQ/sor-tn1-link-doacao-marmitas-231226-frame-4030.jpeg",
+        "published_at": "2026-12-23T16:44:58-03:00",
+        "collected_at": "2026-12-23T19:58:02-03:00",
+        "cluster": "cf1787925c9f0fa8",
+        "hidden": false
+    },
+    {
         "id": "c6c76a105f50ae65",
         "source": "panoramico",
         "url": "https://jornalpanoramico.com.br/noticias/rodovias-da-regiao-de-itapetininga-devem-receber-mais-de-811-mil-veiculos-durante-operacao-de-fim-de-ano/",
