@@ -1,5 +1,65 @@
 [
     {
+        "id": "c6c76a105f50ae65",
+        "source": "panoramico",
+        "url": "https://jornalpanoramico.com.br/noticias/rodovias-da-regiao-de-itapetininga-devem-receber-mais-de-811-mil-veiculos-durante-operacao-de-fim-de-ano/",
+        "title": "Rodovias da região de Itapetininga devem receber mais de 811 mil veículos durante operação de fim de ano",
+        "summary": "Estimativa considera o movimento entre quarta-feira, 23 de dezembro, e segunda-feira, 4 de janeiro; obras que exigem interdição de faixas serão suspensas durante o período. Mais de 811 mil veículos devem circular pelas rodovias da região…",
+        "image": "https://jornalpanoramico.com.br/wp-content/uploads/2026/12/944e5c93-745e-4419-9048-ad8d8ac3adeb.png",
+        "published_at": "2026-12-23T12:15:18-03:00",
+        "collected_at": "2026-12-23T14:19:39-03:00",
+        "cluster": "c6c76a105f50ae65",
+        "hidden": false
+    },
+    {
+        "id": "0d13140db05835dd",
+        "source": "panoramico",
+        "url": "https://jornalpanoramico.com.br/noticias/onibus-do-tarifa-zero-terao-horario-especial-nas-vesperas-de-natal-e-ano-novo-em-itapetininga/",
+        "title": "Ônibus do Tarifa Zero terão horário especial nas vésperas de Natal e Ano Novo em Itapetininga",
+        "summary": "O transporte coletivo gratuito de Itapetininga terá horário especial nos dias 24 e 31 de dezembro, vésperas de Natal e Ano Novo. Segundo a Prefeitura, por meio da Secretaria de Trânsito, todas as linhas urbanas e rurais do sistema Tarifa…",
+        "image": "https://jornalpanoramico.com.br/wp-content/uploads/2025/02/original_Onibus-de-Graca-completa-um-ano-e-sera-mantido-em-Itapetininga.jpg",
+        "published_at": "2026-12-23T11:59:09-03:00",
+        "collected_at": "2026-12-23T14:19:39-03:00",
+        "cluster": "aca6b428acf49b5e",
+        "hidden": false
+    },
+    {
+        "id": "ae165adfe0d2a9f0",
+        "source": "correio",
+        "url": "https://correiodeitapetininga.com.br/noticia/80990/prefeitura-de-itapetininga-preve-ate-r-12-milhao-em-compra-de-materiais-para-semaforos",
+        "title": "Prefeitura de Itapetininga prevê até R$ 1,2 milhão em compra de materiais para semáforos",
+        "summary": "A Prefeitura de Itapetininga abriu uma licitação com valor estimado de até R$ 1,2 milhão para a compra de materiais utilizados na manutenção e instalação de sem...",
+        "image": "https://correiodeitapetininga.com.br/api/share-image/report/80990?v=Banner_ff3662d7-22ba-42db-bc94-efcda31babbf_20261223142624.jpg",
+        "published_at": "2026-12-23T11:08:59-03:00",
+        "collected_at": "2026-12-23T14:19:39-03:00",
+        "cluster": "ae165adfe0d2a9f0",
+        "hidden": false
+    },
+    {
+        "id": "f619cc1161f07a63",
+        "source": "correio",
+        "url": "https://correiodeitapetininga.com.br/noticia/80989/calcadas-e-tapumes-trazem-problemas-aos-pedestres",
+        "title": "Calçadas e tapumes trazem problemas aos pedestres",
+        "summary": "No Correio há 20 anos",
+        "image": "https://correiodeitapetininga.com.br/api/share-image/report/80989?v=Banner_4031c953-cd24-48eb-97c5-baa84525fe1a_20261223135801.jpg",
+        "published_at": "2026-12-23T10:56:00-03:00",
+        "collected_at": "2026-12-23T14:19:39-03:00",
+        "cluster": "f619cc1161f07a63",
+        "hidden": false
+    },
+    {
+        "id": "72d00ba9fda62b2c",
+        "source": "g1",
+        "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/23/pontos-de-pedagio-eletronico-na-regiao-de-itapetininga-devem-comecar-a-cobrar-em-2027.ghtml",
+        "title": "Cinco pontos de pedágio eletrônico na região de Itapetininga devem começar a cobrar em 2027",
+        "summary": "Os novos pedágios eletrônicos, também conhecidos como free flow, estão sendo instalados em diferentes trechos da Rodovia Raposo Tavares (SP-270), em cidades da região de Itapetininga (SP). O início da cobrança está previsto para 2027, mas…",
+        "image": "https://s2-g1.glbimg.com/BtmT-xYmmpYW-gh0896Y1NRFz98=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/3/E/nFqvPtRtWuA6re7G6OPQ/whatsapp-image-2024-11-18-at-14.24.55.jpeg",
+        "published_at": "2026-12-23T09:35:55-03:00",
+        "collected_at": "2026-12-23T14:19:39-03:00",
+        "cluster": "72d00ba9fda62b2c",
+        "hidden": false
+    },
+    {
         "id": "0c77d53828266e37",
         "source": "correio",
         "url": "https://correiodeitapetininga.com.br/noticia/80985/confira-os-horarios-de-maior-movimento-nas-rodovias-durante-o-feriado-de-natal",

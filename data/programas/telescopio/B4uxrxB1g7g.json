@@ -1,0 +1,84 @@
+{
+    "program": "telescopio",
+    "video": "B4uxrxB1g7g",
+    "title": "Telescópio - 23/12/2026 - (Balanço do ano da APAE - Nova rota turística e religiosa em Sarapuí)",
+    "topic": "(Balanço do ano da APAE - Nova rota turística e religiosa em Sarapuí)",
+    "date": "2026-12-23",
+    "seconds": 4448,
+    "found_at": "2026-12-23T14:19:53-03:00",
+    "attempts": 1,
+    "article": {
+        "titulo": "APAE de Itapetininga faz balanço anual e detalha atendimento a famílias",
+        "linha_fina": "Programa também apresentou projeto de rota turística e religiosa em Sarapuí com sete oratórios dedicados às dores de Maria.",
+        "lide": "No programa Telescópio, da TV Itapê, exibido no programa de quarta-feira (23), dirigentes da APAE de Itapetininga detalharam o balanço de atendimento a centenas de famílias na cidade. Na mesma edição, convidados apresentaram o projeto da nova rota turística e religiosa em Sarapuí.",
+        "blocos": [
+            {
+                "intertitulo": "Balanço da APAE",
+                "paragrafos": [
+                    "No programa de quarta-feira (23), a presidente da APAE de Itapetininga, Patrícia Collaço, e o diretor social, Alexandre Leme, apresentaram um balanço das atividades da instituição. Segundo os dirigentes, a entidade atende atualmente 250 alunos, além de 80 pessoas na assistência social e 170 no Centro Teia, impactando mais de 500 famílias na cidade.",
+                    "Alexandre Leme afirmou que a diretoria é participativa e se reúne todas as sextas-feiras para debater as demandas. A instituição conta com apoio da Prefeitura e do governo estadual, mas os dirigentes apontam desafios financeiros na manutenção de convênios e na ampliação de vagas devido à alta demanda por atendimento especializado."
+                ]
+            },
+            {
+                "intertitulo": "Rota em Sarapuí",
+                "paragrafos": [
+                    "O programa também abordou a criação de um novo percurso turístico e religioso no município de Sarapuí, denominado Caminho das Sete Dores de Maria. O padre Leandro de Almeida Fogaça e o ativista cultural Caio Bava explicaram que o trajeto de 20 quilômetros passará por comunidades rurais e contará com sete oratórios construídos por artesãos locais.",
+                    "Segundo os convidados, a rota busca unir fé, turismo e valorização da paisagem rural da região. A inauguração do primeiro trecho está prevista para setembro de 2027, durante as festividades da padroeira."
+                ]
+            }
+        ],
+        "fechamento": "As missas na Paróquia Nossa Senhora das Dores, em Sarapuí, acontecem aos sábados, às 19h30, e aos domingos, às 10h e às 19h.",
+        "participantes": [
+            {
+                "nome": "Fábio Miranda",
+                "papel": "apresentador"
+            },
+            {
+                "nome": "Patrícia Collaço",
+                "papel": "presidente da APAE"
+            },
+            {
+                "nome": "Alexandre Leme",
+                "papel": "diretor social da APAE"
+            },
+            {
+                "nome": "Pe. Leandro de Almeida Fogaça",
+                "papel": "pároco da Paróquia Nossa Senhora das Dores"
+            },
+            {
+                "nome": "Caio Bava",
+                "papel": "ativista cultural"
+            }
+        ],
+        "momentos": [
+            {
+                "inicio": "00:54",
+                "segundos": 54,
+                "assunto": "Balanço anual da APAE de Itapetininga"
+            },
+            {
+                "inicio": "01:20",
+                "segundos": 80,
+                "assunto": "Atuação da diretoria social e apoio institucional da APAE"
+            },
+            {
+                "inicio": "33:02",
+                "segundos": 1982,
+                "assunto": "Apresentação do projeto da rota turística e religiosa em Sarapuí"
+            },
+            {
+                "inicio": "45:21",
+                "segundos": 2721,
+                "assunto": "Detalhes sobre os oratórios do Caminho das Sete Dores de Maria"
+            },
+            {
+                "inicio": "1:02:37",
+                "segundos": 3757,
+                "assunto": "Previsão de inauguração da rota em setembro de 2027"
+            }
+        ],
+        "omitidos": []
+    },
+    "written_by": "gemini:gemini-3.5-flash-lite static",
+    "written_at": "2026-12-23T14:19:53-03:00"
+}
