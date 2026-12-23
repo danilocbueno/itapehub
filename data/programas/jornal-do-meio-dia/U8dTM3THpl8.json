@@ -5,5 +5,7 @@
     "topic": "",
     "date": "2026-12-22",
     "seconds": 3785,
-    "found_at": "2026-12-22T14:34:25-03:00"
+    "found_at": "2026-12-22T14:34:25-03:00",
+    "attempts": 1,
+    "error": "Campo titulo vazio ou longo demais."
 }
