@@ -6,6 +6,68 @@
     "date": "2026-12-22",
     "seconds": 3785,
     "found_at": "2026-12-22T14:34:25-03:00",
-    "attempts": 1,
-    "error": "Campo titulo vazio ou longo demais."
+    "attempts": 2,
+    "article": {
+        "titulo": "Bombeiros alertam para riscos de afogamento no verão na região",
+        "linha_fina": "Tenente orienta sobre cuidados em piscinas e rios, e mutirão municipal realiza cadastramento para pedágio no Rechã.",
+        "lide": "No Jornal do Meio-Dia da Rádio Super Difusora, na terça-feira (22), o tenente Zap alertou para o aumento de riscos de afogamento durante o verão e deu orientações de prevenção. O programa também noticiou o mutirão para isenção de pedágio no distrito do Rechã.",
+        "blocos": [
+            {
+                "intertitulo": "Cuidados no Verão",
+                "paragrafos": [
+                    "De acordo com o tenente Zap, comandante do pelotão de bombeiros, o período de férias e dias quentes eleva os riscos de afogamento em piscinas, rios e represas. O oficial afirmou que a maioria dos casos ocorre com pessoas que sabem nadar, gerando uma falsa sensação de segurança.",
+                    "O militar recomendou que banhistas evitem o consumo de álcool antes de entrar na água, mantenham vigilância constante sobre crianças e evitem locais desconhecidos. Em caso de emergência, orientou acionar o 193 e procurar objetos flutuantes para auxiliar a vítima."
+                ]
+            },
+            {
+                "intertitulo": "Pedágio no Rechã",
+                "paragrafos": [
+                    "A emissora informou que termina nesta terça-feira (22) o mutirão de cadastramento para a isenção do novo pedágio eletrônico no distrito do Rechã.",
+                    "O atendimento ocorre até as 17h na estação ferroviária do Rechã, na praça Oscar Leonel, sendo necessária a apresentação de documentos pessoais, comprovante de residência e do documento do veículo."
+                ]
+            }
+        ],
+        "fechamento": "Moradores interessados na isenção do pedágio devem comparecer ao posto de atendimento no Rechã com a documentação exigida até o encerramento do prazo.",
+        "participantes": [
+            {
+                "nome": "Tenente Zap",
+                "papel": "comandante do pelotão de bombeiros"
+            },
+            {
+                "nome": "Abel Pereira",
+                "papel": "cardiologista"
+            },
+            {
+                "nome": "Antônio Rodrigues",
+                "papel": "apresentador"
+            },
+            {
+                "nome": "Juliana Fernandes",
+                "papel": "apresentadora"
+            }
+        ],
+        "momentos": [
+            {
+                "inicio": "07:31",
+                "segundos": 451,
+                "assunto": "Início da entrevista sobre prevenção de afogamentos no verão"
+            },
+            {
+                "inicio": "09:35",
+                "segundos": 575,
+                "assunto": "Orientações do Corpo de Bombeiros sobre segurança na água"
+            },
+            {
+                "inicio": "41:10",
+                "segundos": 2470,
+                "assunto": "Mutirão de cadastramento para isenção de pedágio no Rechã"
+            }
+        ],
+        "omitidos": [
+            "52:11 - Anúncio de falecimento e velório de Benedita de Morais Branco, omitido por assunto sensível (morte).",
+            "52:35 - Anúncio de falecimento e velório de Conceição Lopes Soares, omitido por assunto sensível (morte)."
+        ]
+    },
+    "written_by": "gemini:gemini-3.5-flash-lite static",
+    "written_at": "2026-12-23T03:09:07-03:00"
 }

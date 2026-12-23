@@ -1,0 +1,135 @@
+{
+    "date": "2026-12-22",
+    "attempts": 1,
+    "kind": "ia",
+    "article": {
+        "titulo": "Prefeitura altera horários no recesso e saúde registra alta de Covid-19",
+        "linha_fina": "Confira o funcionamento dos serviços públicos, a previsão do tempo para esta terça-feira (22) e os alertas de segurança na cidade.",
+        "lide": "A Prefeitura de Itapetininga divulgou o funcionamento dos serviços municipais e do transporte gratuito durante o recesso de fim de ano. Além disso, autoridades registraram alta nos casos de Covid-19 e emitiram alertas de segurança para a temporada de verão.",
+        "blocos": [
+            {
+                "intertitulo": "Serviços e Transporte",
+                "paragrafos": [
+                    "A Prefeitura de Itapetininga divulgou o esquema de funcionamento dos serviços públicos municipais, como postos de saúde e farmácias, durante o recesso de Natal e Ano Novo, válido desta terça-feira (22) até o dia 3 de janeiro de 2027.",
+                    "O transporte público gratuito (Tarifa Zero) também terá horário reduzido nas vésperas de Natal e Ano Novo, conforme informou a Secretaria Municipal de Trânsito."
+                ],
+                "noticias": [
+                    "n5",
+                    "n6"
+                ]
+            },
+            {
+                "intertitulo": "Saúde e Bem-Estar",
+                "paragrafos": [
+                    "Os casos de Covid-19 em Itapetininga aumentaram desde outubro, segundo dados recentes divulgados pela Prefeitura que apontam 131 notificações a mais em dois meses. Um otorrinolaringologista relacionou a alta à nova variante e à baixa vacinação.",
+                    "Em outra frente, uma psicóloga destacou em entrevista a importância da saúde mental masculina, alertando sobre pressões sociais e a necessidade de buscar ajuda profissional."
+                ],
+                "noticias": [
+                    "n2",
+                    "n3"
+                ]
+            },
+            {
+                "intertitulo": "Clima e Alertas",
+                "paragrafos": [
+                    "Para esta terça-feira (22), a previsão do tempo indica sol e muitas nuvens à tarde, com pancadas de chuva à noite, com máximas de 32°C e mínimas de 21°C.",
+                    "O Corpo de Bombeiros emitiu alertas para os riscos de afogamento no verão na região, orientando sobre cuidados em piscinas e rios. A programação também inclui um mutirão municipal para cadastramento do pedágio no Rechã."
+                ],
+                "noticias": [
+                    "n4",
+                    "n7"
+                ]
+            },
+            {
+                "intertitulo": "Superlua de Natal",
+                "paragrafos": [
+                    "Nas noites dos dias 23, 24 e 25 de dezembro, os moradores poderão observar uma Superlua em Itapetininga, apontada como a maior dos últimos sete anos durante as celebrações natalinas."
+                ],
+                "noticias": [
+                    "n1"
+                ]
+            }
+        ]
+    },
+    "news": [
+        {
+            "id": "n1",
+            "title": "Superlua de Natal será a maior dos últimos sete anos; saiba como observar",
+            "summary": "Nas noites do dia 23, 24 e 25 de dezembro, em plenas celebrações natalinas, uma ‘Superlua’ poderá ser observada em Itapetininga. Conforme Rodrigo Raffa, profess...",
+            "url": "https://correiodeitapetininga.com.br/noticia/80987/superlua-de-natal-sera-a-maior-dos-ultimos-sete-anos-saiba-como-observar",
+            "image": "https://correiodeitapetininga.com.br/api/share-image/report/80987?v=Banner_061072c0-ee86-400c-8ff1-41b0cce21b3f_20261222174527.jpg",
+            "sources": [
+                "Correio"
+            ],
+            "time": "14:39"
+        },
+        {
+            "id": "n2",
+            "title": "Otorrinolaringologista relaciona alta da Covid-19 à nova variante e à baixa vacinação em Itapetininga",
+            "summary": "Os casos de Covid-19 em Itapetininga aumentaram desde outubro deste ano. Os últimos dados divulgados pela Prefeitura apontam 131 notificações a mais em dois mes...",
+            "url": "https://correiodeitapetininga.com.br/noticia/80986/otorrinolaringologista-relaciona-alta-da-covid-19-a-nova-variante-e-a-baixa-vacinacao-em-itapetininga",
+            "image": "https://correiodeitapetininga.com.br/api/share-image/report/80986?v=Banner_7a2ebda4-6962-4d62-b949-78f16a4b64a0_20261222170206.jpg",
+            "sources": [
+                "Correio"
+            ],
+            "time": "14:00"
+        },
+        {
+            "id": "n3",
+            "title": "Psicóloga alerta sobre importância da saúde mental masculina na TV Itapê",
+            "summary": "Especialista destaca pressões sociais, tabus e a necessidade de buscar ajuda profissional e apoio emocional para evitar o esgotamento.",
+            "url": "https://itapehub.com/programas/telescopio/2026-12-22-saude-mental-masculina/",
+            "image": "https://i.ytimg.com/vi/emxuWkoirnc/hqdefault.jpg",
+            "sources": [
+                "TV Itapê · Telescópio"
+            ],
+            "time": "13:06"
+        },
+        {
+            "id": "n4",
+            "title": "Bombeiros alertam para riscos de afogamento no verão na região",
+            "summary": "Tenente orienta sobre cuidados em piscinas e rios, e mutirão municipal realiza cadastramento para pedágio no Rechã.",
+            "url": "https://itapehub.com/programas/jornal-do-meio-dia/2026-12-22/",
+            "image": "https://i.ytimg.com/vi/U8dTM3THpl8/hqdefault.jpg",
+            "sources": [
+                "Rádio Super Difusora · Jornal do Meio-Dia"
+            ],
+            "time": "13:03"
+        },
+        {
+            "id": "n5",
+            "title": "Transporte público gratuito de Itapetininga terá horário reduzido nas vésperas de Natal e Ano Novo",
+            "summary": "A Prefeitura de Itapetininga, por meio da Secretaria Municipal de Trânsito, informou que o transporte público municipal gratuito (Tarifa Zero) terá horário de f...",
+            "url": "https://correiodeitapetininga.com.br/noticia/80983/transporte-publico-gratuito-de-itapetininga-tera-horario-reduzido-nas-vesperas-de-natal-e-ano-novo",
+            "image": "https://correiodeitapetininga.com.br/api/share-image/report/80983?v=Banner_92842a0e-ccf8-4030-afb4-0def72bd821d_20261222132406.jpg",
+            "sources": [
+                "Correio"
+            ],
+            "time": "10:23"
+        },
+        {
+            "id": "n6",
+            "title": "Natal e Ano Novo: confira o funcionamento de postos de saúde, farmácias e outros serviços em Itapetininga",
+            "summary": "A Prefeitura de Itapetininga (SP) divulgou o esquema de funcionamento dos serviços públicos municipais durante o recesso de Natal e Ano Novo, entre terça-feira (22) e o dia 3 de janeiro de 2027. Os serviços de emergência, como Corpo de…",
+            "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/22/natal-e-ano-novo-confira-o-funcionamento-de-postos-de-saude-farmacias-e-outros-servicos-em-itapetininga.ghtml",
+            "image": "https://s2-g1.glbimg.com/sEc9PTyZEEkQi7kh8bcZpk3WBPg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/a/p/WCxd4YQDqZuZ4PcLYkpw/whatsapp-image-2026-07-17-at-11.57.49-1-.jpeg",
+            "sources": [
+                "g1"
+            ],
+            "time": "09:23"
+        },
+        {
+            "id": "n7",
+            "title": "Previsão do tempo hoje para Itapetininga (SP): Sol e muitas nuvens à tarde; à noite ocorrem pancadas de chuva",
+            "summary": "A previsão do tempo para esta terça-feira (22) para Itapetininga (SP) é de sol e muitas nuvens à tarde. À noite ocorrem pancadas de chuva. As máximas são de 32°C e as mínimas de 21°C. Clique aqui para ver a previsão em todo o Brasil…",
+            "url": "https://g1.globo.com/sp/itapetininga-regiao/previsao-do-tempo/noticia/2026/12/22/previsao-do-tempo-hoje-para-itapetininga-sp-sol-e-muitas-nuvens-a-tarde-a-noite-ocorrem-pancadas-de-chuva.ghtml",
+            "image": "https://s2-g1.glbimg.com/b7l5XHMh4UHOkJRobuy11W74hL4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/N/f/G3oAgBQMWAlicJBPJQgw/previsao-tempo-itapetininga-2026-12-22-image-today.jpeg",
+            "sources": [
+                "g1"
+            ],
+            "time": "02:00"
+        }
+    ],
+    "written_by": "gemini:gemini-3.5-flash-lite",
+    "written_at": "2026-12-23T03:10:05-03:00"
+}
