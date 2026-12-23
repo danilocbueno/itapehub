@@ -1,5 +1,41 @@
 [
     {
+        "id": "0c77d53828266e37",
+        "source": "correio",
+        "url": "https://correiodeitapetininga.com.br/noticia/80985/confira-os-horarios-de-maior-movimento-nas-rodovias-durante-o-feriado-de-natal",
+        "title": "Confira os horários de maior movimento nas rodovias durante o feriado de Natal",
+        "summary": "A SPVias estima que mais de 730 mil veículos circulem pelas rodovias do sudoeste paulista entre os dias 23 e 27 de dezembro, durante a Operação Especial de Nata...",
+        "image": "https://correiodeitapetininga.com.br/api/share-image/report/80985?v=Banner_03c3d6cd-af68-44ca-bab5-0306b47b593d_20261222163810.jpg",
+        "published_at": "2026-12-23T09:00:00-03:00",
+        "collected_at": "2026-12-23T09:16:54-03:00",
+        "cluster": "0c77d53828266e37",
+        "hidden": false
+    },
+    {
+        "id": "10fdea421a16c65b",
+        "source": "correio",
+        "url": "https://correiodeitapetininga.com.br/noticia/80988/interrupcao-de-energia-afeta-abastecimento-de-agua-em-itapetininga",
+        "title": "Interrupção de energia afeta abastecimento de água em Itapetininga",
+        "summary": "Moradores de Itapetininga enfrentam falta de água desde terça-feira, dia 22. Segundo a Sabesp, a situação foi causada por uma falha no fornecimento de energia e...",
+        "image": "https://correiodeitapetininga.com.br/api/share-image/report/80988?v=Banner_33b49009-e940-40e1-ab6b-e5b1a1bdd3eb_20261223112705.jpg",
+        "published_at": "2026-12-23T08:22:00-03:00",
+        "collected_at": "2026-12-23T09:16:54-03:00",
+        "cluster": "10fdea421a16c65b",
+        "hidden": false
+    },
+    {
+        "id": "fc1e2ad7a7ff3fba",
+        "source": "g1",
+        "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/23/qual-o-seu-nome-helena-lidera-registros-nos-cartorios-de-tatui-e-miguel-e-destaque-em-itapetininga.ghtml",
+        "title": "'Qual o seu nome?' Helena lidera registros nos cartórios de Tatuí e Miguel é destaque em Itapetininga",
+        "summary": "Um levantamento divulgado pela Associação Nacional dos Registradores de Pessoas Naturais de São Paulo (Arpen-SP) apontou que Helena foi o nome mais registrado nos cartórios de Tatuí e Miguel se destacou em Itapetininga (SP) durante o ano…",
+        "image": "https://s2-g1.glbimg.com/CAVClxHIoV_MZ-e44EOsiWv764o=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/c/o/sJId62Rpy8BBsaacllDA/registro-civil.jpg",
+        "published_at": "2026-12-23T07:14:06-03:00",
+        "collected_at": "2026-12-23T09:16:54-03:00",
+        "cluster": "fc1e2ad7a7ff3fba",
+        "hidden": false
+    },
+    {
         "id": "651ecd6fb1919b30",
         "source": "g1",
         "url": "https://g1.globo.com/sp/itapetininga-regiao/previsao-do-tempo/noticia/2026/12/23/previsao-do-tempo-hoje-para-itapetininga-sp-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
