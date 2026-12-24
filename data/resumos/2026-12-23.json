@@ -1,0 +1,215 @@
+{
+    "date": "2026-12-23",
+    "attempts": 1,
+    "kind": "ia",
+    "article": {
+        "titulo": "Rodovias preparam operação de fim de ano e cidade registra falta de água",
+        "linha_fina": "Confira os destaques desta quarta-feira (23), incluindo tráfego nas rodovias, falhas no abastecimento, ações de Natal e programação festiva na cidade.",
+        "lide": "As rodovias da região estimam alta circulação de veículos para as festas de fim de ano. Enquanto isso, moradores enfrentam interrupções no abastecimento de água nesta quarta-feira (23). A cidade também registra ações solidárias e eventos festivos.",
+        "blocos": [
+            {
+                "intertitulo": "Rodovias e Trânsito",
+                "paragrafos": [
+                    "As rodovias da região de Itapetininga devem receber mais de 811 mil veículos durante a operação de fim de ano, entre esta quarta-feira (23) e 4 de janeiro, com a suspensão de obras que exigem interdição de faixas. A SPVias também estima a circulação de mais de 730 mil veículos para o feriado de Natal.",
+                    "Além disso, cinco pontos de pedágio eletrônico, o sistema free flow, estão sendo instalados na Rodovia Raposo Tavares com previsão de início da cobrança em 2027."
+                ],
+                "noticias": [
+                    "n7",
+                    "n10",
+                    "n11"
+                ]
+            },
+            {
+                "intertitulo": "Cidade e Serviços",
+                "paragrafos": [
+                    "Moradores de Itapetininga enfrentam falta de água desde terça-feira (22). Segundo a Sabesp, a situação foi causada por uma falha no fornecimento de energia.",
+                    "A Prefeitura abriu uma licitação com valor estimado de até R$ 1,2 milhão para a compra de materiais voltados à manutenção e instalação de semáforos."
+                ],
+                "noticias": [
+                    "n12",
+                    "n8"
+                ]
+            },
+            {
+                "intertitulo": "Solidariedade e Lazer",
+                "paragrafos": [
+                    "Voluntários preparam tradicional almoço de Natal para pessoas em situação de vulnerabilidade, oferecendo cardápio especial com arroz, frango e refrigerante nesta quarta-feira (23).",
+                    "A Festa de Fim de Ano de Itapetininga segue com programação gratuita de música, gastronomia e lazer até o dia 10 de janeiro de 2027."
+                ],
+                "noticias": [
+                    "n4",
+                    "n1"
+                ]
+            },
+            {
+                "intertitulo": "Comportamento e Clima",
+                "paragrafos": [
+                    "Um levantamento divulgado pela Arpen-SP apontou que Miguel foi o nome mais registrado nos cartórios de Itapetininga durante o ano.",
+                    "Para esta quarta-feira (23), a previsão do tempo indica sol com muitas nuvens, períodos de céu nublado e pancadas de chuva à noite, com temperaturas variando entre 22°C e 33°C."
+                ],
+                "noticias": [
+                    "n13",
+                    "n14"
+                ]
+            }
+        ]
+    },
+    "news": [
+        {
+            "id": "n1",
+            "title": "Festa de Fim de Ano Itapetininga reúne shows, gastronomia e parque",
+            "summary": "A Festa de Fim de Ano Itapetininga está com uma programação que reúne música, gastronomia e opções de lazer para diferentes públicos. O evento tem entrada franca e segue até o dia 10 de janeiro de 2027. Entre as atrações estão…",
+            "url": "https://www.jornaldeitapetininga.com.br/noticias/festa-de-fim-de-ano-itapetininga-reune-shows-gastronomia-e-parque",
+            "image": "https://www.jornaldeitapetininga.com.br/arquivos_personalizados/uploads/noticias/fotos/festa-de-fim-de-ano-itapetininga-reune-shows-gastronomia-e-lazer-d43295e1f3.jpg",
+            "sources": [
+                "Jornal"
+            ],
+            "time": "19:58"
+        },
+        {
+            "id": "n2",
+            "title": "-> Folha de Itapetininga",
+            "summary": "",
+            "url": "https://www.folhadeitapetininga.com.br/noticias/default.asp?id=1891",
+            "image": null,
+            "sources": [
+                "Folha"
+            ],
+            "time": "19:58"
+        },
+        {
+            "id": "n3",
+            "title": "2ª Corrida e Caminhada da Prevenção é classificada como ÓTIMO pela FPA",
+            "summary": "A 2ª Corrida e Caminhada da Prevenção, realizada em Itapetininga no dia 8 de novembro de 2026, recebeu classificação geral ÓTIMO na avaliação técnica da Federação Paulista de Atletismo (FPA). De acordo com o Relatório Técnico de Arbitragem…",
+            "url": "https://www.jornaldeitapetininga.com.br/noticias/2-corrida-e-caminhada-da-prevencao-e-classificada-como-otimo-pela-fpa",
+            "image": "https://www.jornaldeitapetininga.com.br/arquivos_personalizados/uploads/noticias/fotos/2a-corrida-da-prevencao-e-classificada-como-otimo-pela-fpa-a76704cfcb.jpg",
+            "sources": [
+                "Jornal"
+            ],
+            "time": "19:42"
+        },
+        {
+            "id": "n4",
+            "title": "Voluntários preparam almoço de Natal para pessoas em situação de vulnerabilidade em Itapetininga: 'Cardápio especial'",
+            "summary": "Feita por voluntários há cerca de 15 anos, a distribuição de alimentos é considerado uma tradição na comunidade. O cardápio conta com café da manhã e almoço. Na quarta-feira (23), o cardápio do almoço foi arroz com frango e refrigerante…",
+            "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/23/voluntarios-preparam-almoco-de-natal-para-pessoas-em-situacao-de-vulnerabilidade-em-itapetininga-cardapio-especial.ghtml",
+            "image": "https://s2-g1.glbimg.com/r7-ZGHy8Eoa5d-_1p7-_YCtT9mE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/y/S/oQG3W0TXKh7ABVghgBfQ/sor-tn1-link-doacao-marmitas-231226-frame-4030.jpeg",
+            "sources": [
+                "g1"
+            ],
+            "time": "16:44"
+        },
+        {
+            "id": "n5",
+            "title": "APAE de Itapetininga faz balanço anual e detalha atendimento a famílias",
+            "summary": "Programa também apresentou projeto de rota turística e religiosa em Sarapuí com sete oratórios dedicados às dores de Maria.",
+            "url": "https://itapehub.com/programas/telescopio/2026-12-23-balanco-do-ano-da-apae-nova-rota-turistica-e-religiosa-em-sarapui/",
+            "image": "https://i.ytimg.com/vi/B4uxrxB1g7g/hqdefault.jpg",
+            "sources": [
+                "TV Itapê · Telescópio"
+            ],
+            "time": "13:14"
+        },
+        {
+            "id": "n6",
+            "title": "Rádio Super Difusora transmite edição do Jornal do Meio-Dia",
+            "summary": "Programa foi levado ao ar pela emissora na quarta-feira (23).",
+            "url": "https://itapehub.com/programas/jornal-do-meio-dia/2026-12-23/",
+            "image": "https://i.ytimg.com/vi/tWFpnVN5bGs/hqdefault.jpg",
+            "sources": [
+                "Rádio Super Difusora · Jornal do Meio-Dia"
+            ],
+            "time": "12:59"
+        },
+        {
+            "id": "n7",
+            "title": "Rodovias da região de Itapetininga devem receber mais de 811 mil veículos durante operação de fim de ano",
+            "summary": "Estimativa considera o movimento entre quarta-feira, 23 de dezembro, e segunda-feira, 4 de janeiro; obras que exigem interdição de faixas serão suspensas durante o período. Mais de 811 mil veículos devem circular pelas rodovias da região…",
+            "url": "https://jornalpanoramico.com.br/noticias/rodovias-da-regiao-de-itapetininga-devem-receber-mais-de-811-mil-veiculos-durante-operacao-de-fim-de-ano/",
+            "image": "https://jornalpanoramico.com.br/wp-content/uploads/2026/12/944e5c93-745e-4419-9048-ad8d8ac3adeb.png",
+            "sources": [
+                "Panorâmico"
+            ],
+            "time": "12:15"
+        },
+        {
+            "id": "n8",
+            "title": "Prefeitura de Itapetininga prevê até R$ 1,2 milhão em compra de materiais para semáforos",
+            "summary": "A Prefeitura de Itapetininga abriu uma licitação com valor estimado de até R$ 1,2 milhão para a compra de materiais utilizados na manutenção e instalação de sem...",
+            "url": "https://correiodeitapetininga.com.br/noticia/80990/prefeitura-de-itapetininga-preve-ate-r-12-milhao-em-compra-de-materiais-para-semaforos",
+            "image": "https://correiodeitapetininga.com.br/api/share-image/report/80990?v=Banner_ff3662d7-22ba-42db-bc94-efcda31babbf_20261223142624.jpg",
+            "sources": [
+                "Correio"
+            ],
+            "time": "11:08"
+        },
+        {
+            "id": "n9",
+            "title": "Calçadas e tapumes trazem problemas aos pedestres",
+            "summary": "No Correio há 20 anos",
+            "url": "https://correiodeitapetininga.com.br/noticia/80989/calcadas-e-tapumes-trazem-problemas-aos-pedestres",
+            "image": "https://correiodeitapetininga.com.br/api/share-image/report/80989?v=Banner_4031c953-cd24-48eb-97c5-baa84525fe1a_20261223135801.jpg",
+            "sources": [
+                "Correio"
+            ],
+            "time": "10:56"
+        },
+        {
+            "id": "n10",
+            "title": "Cinco pontos de pedágio eletrônico na região de Itapetininga devem começar a cobrar em 2027",
+            "summary": "Os novos pedágios eletrônicos, também conhecidos como free flow, estão sendo instalados em diferentes trechos da Rodovia Raposo Tavares (SP-270), em cidades da região de Itapetininga (SP). O início da cobrança está previsto para 2027, mas…",
+            "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/23/pontos-de-pedagio-eletronico-na-regiao-de-itapetininga-devem-comecar-a-cobrar-em-2027.ghtml",
+            "image": "https://s2-g1.glbimg.com/BtmT-xYmmpYW-gh0896Y1NRFz98=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/3/E/nFqvPtRtWuA6re7G6OPQ/whatsapp-image-2024-11-18-at-14.24.55.jpeg",
+            "sources": [
+                "g1"
+            ],
+            "time": "09:35"
+        },
+        {
+            "id": "n11",
+            "title": "Confira os horários de maior movimento nas rodovias durante o feriado de Natal",
+            "summary": "A SPVias estima que mais de 730 mil veículos circulem pelas rodovias do sudoeste paulista entre os dias 23 e 27 de dezembro, durante a Operação Especial de Nata...",
+            "url": "https://correiodeitapetininga.com.br/noticia/80985/confira-os-horarios-de-maior-movimento-nas-rodovias-durante-o-feriado-de-natal",
+            "image": "https://correiodeitapetininga.com.br/api/share-image/report/80985?v=Banner_03c3d6cd-af68-44ca-bab5-0306b47b593d_20261222163810.jpg",
+            "sources": [
+                "Correio"
+            ],
+            "time": "09:00"
+        },
+        {
+            "id": "n12",
+            "title": "Interrupção de energia afeta abastecimento de água em Itapetininga",
+            "summary": "Moradores de Itapetininga enfrentam falta de água desde terça-feira, dia 22. Segundo a Sabesp, a situação foi causada por uma falha no fornecimento de energia e...",
+            "url": "https://correiodeitapetininga.com.br/noticia/80988/interrupcao-de-energia-afeta-abastecimento-de-agua-em-itapetininga",
+            "image": "https://correiodeitapetininga.com.br/api/share-image/report/80988?v=Banner_33b49009-e940-40e1-ab6b-e5b1a1bdd3eb_20261223112705.jpg",
+            "sources": [
+                "Correio"
+            ],
+            "time": "08:22"
+        },
+        {
+            "id": "n13",
+            "title": "'Qual o seu nome?' Helena lidera registros nos cartórios de Tatuí e Miguel é destaque em Itapetininga",
+            "summary": "Um levantamento divulgado pela Associação Nacional dos Registradores de Pessoas Naturais de São Paulo (Arpen-SP) apontou que Helena foi o nome mais registrado nos cartórios de Tatuí e Miguel se destacou em Itapetininga (SP) durante o ano…",
+            "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/23/qual-o-seu-nome-helena-lidera-registros-nos-cartorios-de-tatui-e-miguel-e-destaque-em-itapetininga.ghtml",
+            "image": "https://s2-g1.glbimg.com/CAVClxHIoV_MZ-e44EOsiWv764o=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/c/o/sJId62Rpy8BBsaacllDA/registro-civil.jpg",
+            "sources": [
+                "g1"
+            ],
+            "time": "07:14"
+        },
+        {
+            "id": "n14",
+            "title": "Previsão do tempo hoje para Itapetininga (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+            "summary": "A previsão do tempo para esta quarta-feira (23) para Itapetininga (SP) é de sol com muitas nuvens e períodos de céu nublado. Noite com pancadas de chuva. As máximas são de 33°C e as mínimas de 22°C. Clique aqui para ver a previsão em todo…",
+            "url": "https://g1.globo.com/sp/itapetininga-regiao/previsao-do-tempo/noticia/2026/12/23/previsao-do-tempo-hoje-para-itapetininga-sp-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
+            "image": "https://s2-g1.glbimg.com/VFUK4zOiZofD0bfKrxuBu4bk90I=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/5/d/45oaaTSvqekpfwA3LiOg/previsao-tempo-itapetininga-2026-12-23-image-today.jpeg",
+            "sources": [
+                "g1"
+            ],
+            "time": "02:00"
+        }
+    ],
+    "written_by": "gemini:gemini-3.5-flash-lite",
+    "written_at": "2026-12-24T03:16:05-03:00"
+}
