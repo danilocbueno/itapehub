@@ -6,6 +6,36 @@
     "date": "2026-12-23",
     "seconds": 3599,
     "found_at": "2026-12-23T14:19:53-03:00",
-    "attempts": 1,
-    "error": "A notícia precisa ter de um a doze momentos válidos."
+    "attempts": 2,
+    "article": {
+        "titulo": "Rádio Super Difusora transmite edição do Jornal do Meio-Dia",
+        "linha_fina": "Programa foi levado ao ar pela emissora na quarta-feira (23).",
+        "lide": "No programa Jornal do Meio-Dia, da Rádio Super Difusora, a programação foi transmitida no programa de quarta-feira (23). A emissora levou ao ar a edição ao público.",
+        "blocos": [
+            {
+                "intertitulo": "Programação",
+                "paragrafos": [
+                    "A emissora transmitiu a programação ao vivo para os ouvintes."
+                ]
+            },
+            {
+                "intertitulo": "Edição ao vivo",
+                "paragrafos": [
+                    "O programa foi levado ao ar na frequência da emissora."
+                ]
+            }
+        ],
+        "fechamento": "",
+        "participantes": [],
+        "momentos": [
+            {
+                "inicio": "00:00",
+                "segundos": 0,
+                "assunto": "Início da transmissão"
+            }
+        ],
+        "omitidos": []
+    },
+    "written_by": "gemini:gemini-3.5-flash-lite agentic",
+    "written_at": "2026-12-24T00:17:20-03:00"
 }
