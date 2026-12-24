@@ -1,5 +1,17 @@
 [
     {
+        "id": "67595adb0a1bd0c6",
+        "source": "tvsmais",
+        "url": "https://www.tvsmais.com.br/confira-os-horarios-das-missas-de-natal-em-sorocaba-e-outras-cidades-da-regiao/",
+        "title": "Confira os horários das missas de Natal em Sorocaba e outras cidades da região",
+        "summary": "Celebrações serão realizadas nos dias 24 e 25 de dezembro em igrejas e catedrais de Sorocaba, Itu, Itapetininga e Jundiaí",
+        "image": "https://www.tvsmais.com.br/wp-content/uploads/2025/04/Programacao-da-Semana-Santa-em-Sorocaba.jpg",
+        "published_at": "2026-12-24T18:37:55-03:00",
+        "collected_at": "2026-12-24T19:01:52-03:00",
+        "cluster": "67595adb0a1bd0c6",
+        "hidden": false
+    },
+    {
         "id": "2656f275c3fbe052",
         "source": "g1",
         "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/24/com-temperatura-acima-de-36-c-itapetininga-registra-dia-mais-quente-do-ano-na-vespera-de-natal.ghtml",
@@ -9,6 +21,18 @@
         "published_at": "2026-12-24T13:18:03-03:00",
         "collected_at": "2026-12-24T14:16:36-03:00",
         "cluster": "2656f275c3fbe052",
+        "hidden": false
+    },
+    {
+        "id": "dacde1f5c7419269",
+        "source": "correio",
+        "url": "https://correiodeitapetininga.com.br/noticia/80991/moradores-relatam-mais-de-50-horas-sem-agua-em-diversos-bairros-de-itapetininga",
+        "title": "Moradores relatam mais de 50 horas sem água em diversos bairros de Itapetininga",
+        "summary": "Moradores de diferentes bairros de Itapetininga relatam falta de abastecimento de água durante a véspera de Natal, nesta quinta-feira, dia 24. Há reclamações de...",
+        "image": "https://correiodeitapetininga.com.br/api/share-image/report/80991?v=Banner_3bd75a6d-83ce-46d3-b12e-0e545873c3f0_20261224155056.jpg",
+        "published_at": "2026-12-24T12:35:00-03:00",
+        "collected_at": "2026-12-24T19:01:52-03:00",
+        "cluster": "dacde1f5c7419269",
         "hidden": false
     },
     {
