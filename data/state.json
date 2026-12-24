@@ -1,76 +1,76 @@
 {
     "sources": {
         "camara": {
-            "last_success": "2026-12-24T03:15:45-03:00",
+            "last_success": "2026-12-24T14:16:36-03:00",
             "last_count": 10,
             "etag": null,
-            "last_modified": "Thu, 24 Dec 2026 06:15:43 GMT",
+            "last_modified": "Thu, 24 Dec 2026 17:16:51 GMT",
             "errors": 0,
             "last_error": null,
             "last_new_at": "2026-11-27T16:29:18-03:00"
         },
         "correio": {
-            "last_success": "2026-12-24T03:15:45-03:00",
+            "last_success": "2026-12-24T09:25:07-03:00",
             "last_count": 25,
+            "etag": null,
+            "last_modified": null,
+            "errors": 1,
+            "last_error": "Connection refused for URI https://correiodeitapetininga.com.br/sitemap.xml",
+            "last_new_at": "2026-12-23T14:19:39-03:00",
+            "last_error_at": "2026-12-24T14:16:36-03:00"
+        },
+        "folha": {
+            "last_success": "2026-12-24T14:16:36-03:00",
+            "last_count": 3,
             "etag": null,
             "last_modified": null,
             "errors": 0,
             "last_error": null,
-            "last_new_at": "2026-12-23T14:19:39-03:00",
-            "last_error_at": "2026-12-24T00:16:34-03:00"
-        },
-        "folha": {
-            "last_success": "2026-12-23T19:58:02-03:00",
-            "last_count": 3,
-            "etag": null,
-            "last_modified": null,
-            "errors": 2,
-            "last_error": "HTTP 500",
             "last_error_at": "2026-12-24T03:15:45-03:00",
             "last_new_at": "2026-12-23T19:58:02-03:00"
         },
         "g1": {
-            "last_success": "2026-12-24T03:15:45-03:00",
+            "last_success": "2026-12-24T14:16:36-03:00",
             "last_count": 100,
-            "etag": "\"f03177156d372b180a9211989c4203b21acb0323\"",
+            "etag": "\"9a8be05658f301c6a3ec14e7d853a530c96a744b\"",
             "last_modified": null,
             "errors": 0,
             "last_error": null,
-            "last_new_at": "2026-12-24T03:15:45-03:00",
+            "last_new_at": "2026-12-24T14:16:36-03:00",
             "last_error_at": "2026-12-04T02:56:01-03:00"
         },
         "jornal": {
-            "last_success": "2026-12-24T00:16:34-03:00",
+            "last_success": "2026-12-24T14:16:36-03:00",
             "last_count": 50,
             "etag": null,
             "last_modified": null,
-            "errors": 1,
-            "last_error": "cURL error 28: Connection timed out after 10002 milliseconds (see https://curl.se/libcurl/c/libcurl-errors.html) for https://www.jornaldeitapetininga.com.br/feed",
+            "errors": 0,
+            "last_error": null,
             "last_new_at": "2026-12-23T19:58:02-03:00",
-            "last_error_at": "2026-12-24T03:15:45-03:00"
+            "last_error_at": "2026-12-24T09:25:07-03:00"
         },
         "ola": {
-            "last_success": "2026-12-24T03:15:45-03:00",
+            "last_success": "2026-12-24T09:25:07-03:00",
             "last_count": 50,
             "etag": "W/\"e94da16100f4dace5514fc2b8027f773\"",
             "last_modified": null,
-            "errors": 0,
-            "last_error": null,
+            "errors": 1,
+            "last_error": "cURL error 28: Connection timed out after 10001 milliseconds (see https://curl.se/libcurl/c/libcurl-errors.html) for https://olaitapetininga.com.br/feed",
             "last_new_at": "2026-12-11T00:30:50-03:00",
-            "last_error_at": "2026-12-24T00:16:34-03:00"
+            "last_error_at": "2026-12-24T14:16:36-03:00"
         },
         "panoramico": {
-            "last_success": "2026-12-24T03:15:45-03:00",
+            "last_success": "2026-12-24T09:25:07-03:00",
             "last_count": 10,
             "etag": "W/\"ec6a0a58b89ba124fa475a73ac973485\"",
             "last_modified": "Wed, 23 Dec 2026 15:15:19 GMT",
-            "errors": 0,
-            "last_error": null,
+            "errors": 1,
+            "last_error": "cURL error 28: Connection timed out after 10001 milliseconds (see https://curl.se/libcurl/c/libcurl-errors.html) for https://jornalpanoramico.com.br/feed/",
             "last_new_at": "2026-12-23T14:19:39-03:00",
-            "last_error_at": "2026-12-24T00:16:34-03:00"
+            "last_error_at": "2026-12-24T14:16:36-03:00"
         },
         "prefeitura": {
-            "last_success": "2026-12-24T03:15:45-03:00",
+            "last_success": "2026-12-24T14:16:36-03:00",
             "last_count": 7,
             "etag": null,
             "last_modified": null,
@@ -80,17 +80,17 @@
             "last_error_at": "2026-12-04T16:05:03-03:00"
         },
         "tvsmais": {
-            "last_success": "2026-12-24T03:15:45-03:00",
+            "last_success": "2026-12-24T09:25:07-03:00",
             "last_count": 10,
             "etag": null,
-            "last_modified": "Wed, 23 Dec 2026 22:23:43 GMT",
-            "errors": 0,
-            "last_error": null,
+            "last_modified": "Thu, 24 Dec 2026 11:46:37 GMT",
+            "errors": 1,
+            "last_error": "Formato: Feed inválido:  is invalid XML, likely due to invalid characters. XML error: Mismatched tag at line 92, column 8",
             "last_new_at": "2026-12-20T12:41:54-03:00",
-            "last_error_at": "2026-12-24T00:16:34-03:00"
+            "last_error_at": "2026-12-24T14:16:36-03:00"
         },
         "xeh": {
-            "last_success": "2026-12-24T03:15:45-03:00",
+            "last_success": "2026-12-24T14:16:36-03:00",
             "last_count": 10,
             "etag": null,
             "last_modified": "Tue, 03 Nov 2026 20:55:17 GMT",

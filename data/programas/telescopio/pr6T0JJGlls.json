@@ -1,0 +1,71 @@
+{
+    "program": "telescopio",
+    "video": "pr6T0JJGlls",
+    "title": "Telescópio - 24/12/2026 - (Nêta Bueno, o ano das Boazinhas)",
+    "topic": "(Nêta Bueno, o ano das Boazinhas)",
+    "date": "2026-12-24",
+    "seconds": 4443,
+    "found_at": "2026-12-24T14:17:25-03:00",
+    "attempts": 1,
+    "article": {
+        "titulo": "Grupo Boazinhas completa 26 anos de solidariedade",
+        "linha_fina": "Iniciativa voluntária em Itapetininga atua na arrecadação de mantimentos e empréstimo de equipamentos para famílias necessitadas.",
+        "lide": "No programa Telescópio, da TV Itapê, de quinta-feira (24), Nêta Bueno celebrou os 26 anos de atuação do grupo Boazinhas. A fundadora detalhou o trabalho voluntário de assistência em Itapetininga por meio de doações e empréstimo de equipamentos.",
+        "blocos": [
+            {
+                "intertitulo": "Trabalho Voluntário",
+                "paragrafos": [
+                    "Fundado há 26 anos, o grupo Boazinhas atua em Itapetininga sem CNPJ ou movimentação direta de dinheiro, contando com a colaboração de voluntários. Segundo Nêta Bueno, o lema do grupo é fazer o bem sem olhar a quem, prestando contas de todas as doações recebidas.",
+                    "A iniciativa realiza arrecadações mensais de mantimentos como óleo, leite e macarrão, além de manter um serviço de empréstimo de cadeiras de rodas, cadeiras de banho e camas hospitalares para pessoas que precisam."
+                ]
+            },
+            {
+                "intertitulo": "Apoio e Parcerias",
+                "paragrafos": [
+                    "Durante a entrevista, Nêta Bueno destacou o suporte da Prefeitura de Itapetininga e do Fundo Social de Solidariedade na ampliação das ações de atendimento.",
+                    "O comentarista Igor de Maria, da Aliança de Misericórdia, também participou da edição e ressaltou a importância da união de esforços e da solidariedade para amparar os moradores mais necessitados do município."
+                ]
+            }
+        ],
+        "fechamento": "As informações sobre como participar e os dados para doações ao grupo Boazinhas estão disponíveis ao longo da transmissão.",
+        "participantes": [
+            {
+                "nome": "Fábio Miranda",
+                "papel": "Apresentador"
+            },
+            {
+                "nome": "Nêta Bueno",
+                "papel": "Fundadora do grupo Boazinhas"
+            },
+            {
+                "nome": "Igor de Maria",
+                "papel": "Comentarista"
+            }
+        ],
+        "momentos": [
+            {
+                "inicio": "00:15",
+                "segundos": 15,
+                "assunto": "Abertura do programa e recepção dos convidados"
+            },
+            {
+                "inicio": "03:20",
+                "segundos": 200,
+                "assunto": "História e atuação do grupo Boazinhas em Itapetininga"
+            },
+            {
+                "inicio": "18:25",
+                "segundos": 1105,
+                "assunto": "Participação de Igor de Maria e ações sociais"
+            },
+            {
+                "inicio": "45:00",
+                "segundos": 2700,
+                "assunto": "Parceria com o Fundo Social e doações de equipamentos"
+            }
+        ],
+        "omitidos": []
+    },
+    "written_by": "gemini:gemini-3.5-flash-lite static",
+    "written_at": "2026-12-24T14:17:25-03:00"
+}
