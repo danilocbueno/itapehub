@@ -1,0 +1,104 @@
+{
+    "date": "2026-12-24",
+    "attempts": 1,
+    "kind": "ia",
+    "article": {
+        "titulo": "Itapetininga registra dia mais quente do ano e moradores relatam falta de água",
+        "linha_fina": "Véspera de Natal tem termômetros a 36,9 °C, queixas sobre abastecimento e comemorações solidárias e religiosas.",
+        "lide": "Itapetininga registrou o dia mais quente do ano nesta quinta-feira (24), véspera de Natal, com temperatura de 36,9 °C. O feriado também foi marcado por relatos de falta de água e por ações solidárias e religiosas na cidade.",
+        "blocos": [
+            {
+                "intertitulo": "Calor e Água",
+                "paragrafos": [
+                    "Itapetininga registrou o dia mais quente do ano nesta quinta-feira (24), véspera de Natal, de acordo com dados do Centro Integrado de Informações Agrometeorológicas (Ciiagro). Os termômetros chegaram a 36,9 °C.",
+                    "Moradores de diferentes bairros de Itapetininga relataram falta de abastecimento de água durante a véspera de Natal, com reclamações de mais de 50 horas sem água."
+                ],
+                "noticias": [
+                    "n2",
+                    "n5"
+                ]
+            },
+            {
+                "intertitulo": "Solidariedade e Fé",
+                "paragrafos": [
+                    "O Grupo Boazinhas completou 26 anos de solidariedade em Itapetininga. A iniciativa voluntária atua na arrecadação de mantimentos e empréstimo de equipamentos para famílias necessitadas.",
+                    "Igrejas e catedrais de Itapetininga, Sorocaba, Itu e Jundiaí programaram celebrações de missas de Natal para os dias 24 e 25 de dezembro."
+                ],
+                "noticias": [
+                    "n3",
+                    "n1"
+                ]
+            }
+        ]
+    },
+    "news": [
+        {
+            "id": "n1",
+            "title": "Confira os horários das missas de Natal em Sorocaba e outras cidades da região",
+            "summary": "Celebrações serão realizadas nos dias 24 e 25 de dezembro em igrejas e catedrais de Sorocaba, Itu, Itapetininga e Jundiaí",
+            "url": "https://www.tvsmais.com.br/confira-os-horarios-das-missas-de-natal-em-sorocaba-e-outras-cidades-da-regiao/",
+            "image": "https://www.tvsmais.com.br/wp-content/uploads/2025/04/Programacao-da-Semana-Santa-em-Sorocaba.jpg",
+            "sources": [
+                "TVS+"
+            ],
+            "time": "18:37"
+        },
+        {
+            "id": "n2",
+            "title": "Com temperatura acima de 36 °C, Itapetininga registra dia mais quente do ano na véspera de Natal",
+            "summary": "Itapetininga (SP) registrou o dia mais quente do ano nesta quinta-feira (24), véspera de Natal, de acordo com os dados do Centro Integrado de Informações Agrometeorológicas (Ciiagro). Os termômetros chegaram a 36,9 °C. Até então, o recorde…",
+            "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/24/com-temperatura-acima-de-36-c-itapetininga-registra-dia-mais-quente-do-ano-na-vespera-de-natal.ghtml",
+            "image": "https://s2-g1.glbimg.com/30PIRa3Q5xf7UUNKO271OrcLYUo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/h/28yi2ZQbmTAmzzD1fNEw/calor-itape.gif",
+            "sources": [
+                "g1"
+            ],
+            "time": "13:18"
+        },
+        {
+            "id": "n3",
+            "title": "Grupo Boazinhas completa 26 anos de solidariedade",
+            "summary": "Iniciativa voluntária em Itapetininga atua na arrecadação de mantimentos e empréstimo de equipamentos para famílias necessitadas.",
+            "url": "https://itapehub.com/programas/telescopio/2026-12-24-neta-bueno-o-ano-das-boazinhas/",
+            "image": "https://i.ytimg.com/vi/pr6T0JJGlls/hqdefault.jpg",
+            "sources": [
+                "TV Itapê · Telescópio"
+            ],
+            "time": "13:14"
+        },
+        {
+            "id": "n4",
+            "title": "Rádio Super Difusora transmite edição do Jornal do Meio-Dia",
+            "summary": "Programa foi ao ar nesta quinta-feira com destaques locais para os ouvintes.",
+            "url": "https://itapehub.com/programas/jornal-do-meio-dia/2026-12-24/",
+            "image": "https://i.ytimg.com/vi/fsgF3BYvjnE/hqdefault.jpg",
+            "sources": [
+                "Rádio Super Difusora · Jornal do Meio-Dia"
+            ],
+            "time": "12:58"
+        },
+        {
+            "id": "n5",
+            "title": "Moradores relatam mais de 50 horas sem água em diversos bairros de Itapetininga",
+            "summary": "Moradores de diferentes bairros de Itapetininga relatam falta de abastecimento de água durante a véspera de Natal, nesta quinta-feira, dia 24. Há reclamações de...",
+            "url": "https://correiodeitapetininga.com.br/noticia/80991/moradores-relatam-mais-de-50-horas-sem-agua-em-diversos-bairros-de-itapetininga",
+            "image": "https://correiodeitapetininga.com.br/api/share-image/report/80991?v=Banner_3bd75a6d-83ce-46d3-b12e-0e545873c3f0_20261224155056.jpg",
+            "sources": [
+                "Correio"
+            ],
+            "time": "12:35"
+        },
+        {
+            "id": "n6",
+            "title": "Previsão do tempo hoje para Itapetininga (SP): Muitas nuvens o dia todo, com aberturas de sol",
+            "summary": "A previsão do tempo para esta quinta-feira (24) para Itapetininga (SP) é de muitas nuvens o dia todo, com aberturas de sol. As máximas são de 35°C e as mínimas de 23°C. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol…",
+            "url": "https://g1.globo.com/sp/itapetininga-regiao/previsao-do-tempo/noticia/2026/12/24/previsao-do-tempo-hoje-para-itapetininga-sp-muitas-nuvens-o-dia-todo-com-aberturas-de-sol.ghtml",
+            "image": "https://s2-g1.glbimg.com/CFDF9-4ZPmsq8zhNioAIjbZjqy4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/9/5/79gHE2T5qmuYNG1mOMtw/previsao-tempo-itapetininga-2026-12-24-image-today.jpeg",
+            "sources": [
+                "g1"
+            ],
+            "time": "01:59"
+        }
+    ],
+    "written_by": "gemini:gemini-3.5-flash-lite",
+    "written_at": "2026-12-25T03:14:58-03:00"
+}
