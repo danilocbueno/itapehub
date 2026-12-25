@@ -1,0 +1,78 @@
+{
+    "program": "telescopio",
+    "video": "479tyXbdqPA",
+    "title": "Telescópio - 25/12/2026 - (Dom Luiz Ricci, Bsipo da Diocese de Itapetininga)",
+    "topic": "(Dom Luiz Ricci, Bsipo da Diocese de Itapetininga)",
+    "date": "2026-12-25",
+    "seconds": 3082,
+    "found_at": "2026-12-25T14:14:59-03:00",
+    "attempts": 1,
+    "article": {
+        "titulo": "Bispo de Itapetininga destaca o verdadeiro sentido do Natal e tradições locais",
+        "linha_fina": "Em entrevista ao programa Telescópio, Dom Luís Antônio Lopes Ricci falou sobre a comunidade, bioética e o significado das festas de fim de ano.",
+        "lide": "Em entrevista ao programa Telescópio, da TV Itapê, no programa de sexta-feira (25), o bispo da Diocese de Itapetininga, Dom Luís Antônio Lopes Ricci, comentou sua experiência na cidade. Ele destacou a importância das tradições comunitárias, como o bolinho de frango, e refletiu sobre o verdadeiro sentido do Natal.",
+        "blocos": [
+            {
+                "intertitulo": "Tradições e Comunidade",
+                "paragrafos": [
+                    "O bispo afirmou que a produção comunitária do tradicional bolinho de frango nas festas locais representa a união e a dedicação da comunidade. Segundo ele, as celebrações vão muito além do aspecto econômico, unindo pessoas que trabalham juntas e compartilham histórias.",
+                    "Dom Luís Antônio Lopes Ricci também comentou sua adaptação à cidade e destacou que a gestão na diocese ocorre de forma colegiada e sinodal, com o apoio de conselhos e sacerdotes."
+                ]
+            },
+            {
+                "intertitulo": "Ciência e Bioética",
+                "paragrafos": [
+                    "Doutor em teologia moral e com pós-doutorado em bioética, o bispo pontuou que a bioética atua como uma ponte entre ciência e ética. Ele ressaltou que nem tudo o que é tecnicamente possível deve ser feito, defendendo o diálogo constante para proteger a dignidade humana."
+                ]
+            },
+            {
+                "intertitulo": "O Sentido do Natal",
+                "paragrafos": [
+                    "Sobre as festividades de fim de ano, Dom Luís Antônio Lopes Ricci alertou para o risco de o consumo excessivo e a figura do Papai Noel eclipsarem o verdadeiro significado da data. Ele defendeu que o presépio e o nascimento de Jesus devem ocupar o centro das celebrações.",
+                    "O bispo também mencionou sua visita à associação Novo Tempo, liderada por Milton Nery, onde teve a oportunidade de escutar os atendidos em uma roda de conversa, reforçando a importância do acolhimento."
+                ]
+            }
+        ],
+        "fechamento": "",
+        "participantes": [
+            {
+                "nome": "Fábio",
+                "papel": "apresentador"
+            },
+            {
+                "nome": "Dom Luís Antônio Lopes Ricci",
+                "papel": "Bispo da Diocese de Itapetininga"
+            }
+        ],
+        "momentos": [
+            {
+                "inicio": "00:45",
+                "segundos": 45,
+                "assunto": "Abertura do programa e apresentação do bispo Dom Luís Antônio Lopes Ricci"
+            },
+            {
+                "inicio": "02:45",
+                "segundos": 165,
+                "assunto": "A tradição comunitária do bolinho de frango em Itapetininga"
+            },
+            {
+                "inicio": "09:30",
+                "segundos": 570,
+                "assunto": "A relação entre ciência, ética e bioética"
+            },
+            {
+                "inicio": "17:00",
+                "segundos": 1020,
+                "assunto": "A visita pastoral à associação Novo Tempo"
+            },
+            {
+                "inicio": "27:30",
+                "segundos": 1650,
+                "assunto": "O verdadeiro sentido do Natal e a valorização do presépio"
+            }
+        ],
+        "omitidos": []
+    },
+    "written_by": "gemini:gemini-3.5-flash-lite agentic",
+    "written_at": "2026-12-25T14:14:59-03:00"
+}
