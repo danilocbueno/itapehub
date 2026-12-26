@@ -1,0 +1,69 @@
+{
+    "date": "2026-12-25",
+    "attempts": 1,
+    "kind": "ia",
+    "article": {
+        "titulo": "Moradores ficam sem água no Natal; previsão indica calor de 35°C",
+        "linha_fina": "Cidade registra falta de abastecimento em bairros na véspera de Natal e termômetros chegam a 35°C nesta sexta-feira (25).",
+        "lide": "Pelo menos 13 bairros de Itapetininga enfrentaram falta de água e abastecimento comprometido na véspera de Natal. A sexta-feira (25) registra máximas de 35°C com sol e muitas nuvens.",
+        "blocos": [
+            {
+                "intertitulo": "Abastecimento e Clima",
+                "paragrafos": [
+                    "Moradores de pelo menos 13 bairros de Itapetininga ficaram sem água na véspera de Natal. Segundo a Sabesp, o motivo do corte de abastecimento seria devido ao alto consumo na região.",
+                    "Nesta sexta-feira (25), a previsão do tempo aponta sol e muitas nuvens, com temperaturas que variam entre 23°C e 35°C e sem previsão de chuva à noite."
+                ],
+                "noticias": [
+                    "n1",
+                    "n3"
+                ]
+            },
+            {
+                "intertitulo": "Tradições de Natal",
+                "paragrafos": [
+                    "Em entrevista ao programa Telescópio, o bispo de Itapetininga, Dom Luís Antônio Lopes Ricci, comentou sobre a comunidade, bioética e o verdadeiro significado das festas de fim de ano."
+                ],
+                "noticias": [
+                    "n2"
+                ]
+            }
+        ]
+    },
+    "news": [
+        {
+            "id": "n1",
+            "title": "Natal sem água: moradores de Itapetininga ficam sem abastecimento e recebem água suja",
+            "summary": "Ao menos 13 bairros da cidade ficaram sem abastecimento na véspera de Natal. Segundo a Companhia de Saneamento Básico do Estado de São Paulo (Sabesp) o motivo seria \"devido ao alto consumo\" na região. Moradores de Itapetininga enfrentam…",
+            "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/25/natal-sem-agua-moradores-de-itapetininga-ficam-sem-abastecimento-e-recebem-agua-suja.ghtml",
+            "image": "https://s2-g1.glbimg.com/jhmuhKDQHwWNFbwOJJaakvYlI0o=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/X/N/KSp00VQqm3isA9pjgQUw/14589804-2-.jpg",
+            "sources": [
+                "g1"
+            ],
+            "time": "19:49"
+        },
+        {
+            "id": "n2",
+            "title": "Bispo de Itapetininga destaca o verdadeiro sentido do Natal e tradições locais",
+            "summary": "Em entrevista ao programa Telescópio, Dom Luís Antônio Lopes Ricci falou sobre a comunidade, bioética e o significado das festas de fim de ano.",
+            "url": "https://itapehub.com/programas/telescopio/2026-12-25-dom-luiz-ricci-bsipo-da-diocese-de-itapetininga/",
+            "image": "https://i.ytimg.com/vi/479tyXbdqPA/hqdefault.jpg",
+            "sources": [
+                "TV Itapê · Telescópio"
+            ],
+            "time": "12:51"
+        },
+        {
+            "id": "n3",
+            "title": "Previsão do tempo hoje para Itapetininga (SP): Sol e muitas nuvens à tarde; à noite o céu ainda fica com muita nebulosidade, mas não chove",
+            "summary": "A previsão do tempo para esta sexta-feira (25) para Itapetininga (SP) é de sol e muitas nuvens à tarde. À noite o céu ainda fica com muita nebulosidade, mas não chove. As máximas são de 35°C e as mínimas de 23°C. Clique aqui para ver a…",
+            "url": "https://g1.globo.com/sp/itapetininga-regiao/previsao-do-tempo/noticia/2026/12/25/previsao-do-tempo-hoje-para-itapetininga-sp-sol-e-muitas-nuvens-a-tarde-a-noite-o-ceu-ainda-fica-com-muita-nebulosidade-mas-nao-chove.ghtml",
+            "image": "https://s2-g1.glbimg.com/yqT5CGSm--UN2YM4fbrolKOZgAE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/B/f/PdWrrAQwG3PAzIV8CwaQ/previsao-tempo-itapetininga-2026-12-25-image-today.jpeg",
+            "sources": [
+                "g1"
+            ],
+            "time": "02:00"
+        }
+    ],
+    "written_by": "gemini:gemini-3.5-flash-lite",
+    "written_at": "2026-12-26T03:02:21-03:00"
+}
