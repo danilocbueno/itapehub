@@ -1,0 +1,37 @@
+{
+    "date": "2026-12-26",
+    "attempts": 1,
+    "kind": "ia",
+    "article": {
+        "titulo": "Previsão indica sol e pancadas de chuva neste sábado",
+        "linha_fina": "Itapetininga tem máximas de 35°C e previsão de pancadas de chuva para a noite deste sábado.",
+        "lide": "Neste sábado (26), Itapetininga registra previsão de sol com aumento de nuvens ao longo do dia. À noite, são esperadas pancadas de chuva na cidade.",
+        "blocos": [
+            {
+                "intertitulo": "Previsão do Tempo",
+                "paragrafos": [
+                    "O sábado (26) em Itapetininga deve ser de sol com aumento de nuvens ao longo do dia. À noite, a previsão aponta ocorrência de pancadas de chuva.",
+                    "As temperaturas para este sábado contam com máxima de 35°C e mínima de 22°C na cidade."
+                ],
+                "noticias": [
+                    "n1"
+                ]
+            }
+        ]
+    },
+    "news": [
+        {
+            "id": "n1",
+            "title": "Previsão do tempo hoje para Itapetininga (SP): Sol com aumento de nuvens ao longo do dia; à noite ocorrem pancadas de chuva",
+            "summary": "A previsão do tempo para este sábado (26) para Itapetininga (SP) é de sol com aumento de nuvens ao longo do dia. À noite ocorrem pancadas de chuva. As máximas são de 35°C e as mínimas de 22°C. Clique aqui para ver a previsão em todo o…",
+            "url": "https://g1.globo.com/sp/itapetininga-regiao/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-itapetininga-sp-sol-com-aumento-de-nuvens-ao-longo-do-dia-a-noite-ocorrem-pancadas-de-chuva.ghtml",
+            "image": "https://s2-g1.glbimg.com/lxTPsZci-9X0krJp6gVYR5TAo84=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/7/B/ePQVgmSYqMT6AxAS6xJw/previsao-tempo-itapetininga-2026-12-26-image-today.jpeg",
+            "sources": [
+                "g1"
+            ],
+            "time": "02:00"
+        }
+    ],
+    "written_by": "gemini:gemini-3.5-flash-lite",
+    "written_at": "2026-12-27T08:46:33-03:00"
+}
