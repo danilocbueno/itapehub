@@ -1,5 +1,5 @@
 {
-    "fetched_at": "2026-12-28T11:12:48-03:00",
+    "fetched_at": "2026-12-28T17:50:25-03:00",
     "name": "Grupo Cine Itapetininga",
     "url": "https://www.grupocine.com.br/itapetininga/programacao",
     "days": [
@@ -19,14 +19,6 @@
                             "info": "Sala 1 · Dublado · 2D",
                             "times": [
                                 {
-                                    "time": "14:00",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS92aW5nYWRvcmVzLWRvdXRvci1kZXN0aW5vLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTI4LTEyLzExZjFmOTgzZTVhYTMzZTY4MGU2OWFlOWJiYmM1YTEy"
-                                },
-                                {
-                                    "time": "17:00",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS92aW5nYWRvcmVzLWRvdXRvci1kZXN0aW5vLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTI4LTEyLzExZjFmOTgzZTVhYTM0MGU4MGU2OWFlOWJiYmM1YTEy"
-                                },
-                                {
                                     "time": "20:00",
                                     "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS92aW5nYWRvcmVzLWRvdXRvci1kZXN0aW5vLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTI4LTEyLzExZjFmOTgzZTVhYTM0MzY4MGU2OWFlOWJiYmM1YTEy"
                                 }
@@ -34,33 +26,16 @@
                         },
                         {
                             "info": "Sala 2 · Dublado · 2D",
-                            "times": [
-                                {
-                                    "time": "14:30",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS92aW5nYWRvcmVzLWRvdXRvci1kZXN0aW5vLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTI4LTEyLzExZjFmZTJlOTU2NTYzOTU4MGU2OWFlOWJiYmM1YTEy"
-                                }
-                            ]
+                            "times": []
                         },
                         {
                             "info": "Sala 2 · Dublado · 3D",
                             "times": [
                                 {
-                                    "time": "17:30",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS92aW5nYWRvcmVzLWRvdXRvci1kZXN0aW5vLTNkLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTI4LTEyLzExZjFmZTJlOTU2NTYzY2I4MGU2OWFlOWJiYmM1YTEy"
-                                },
-                                {
                                     "time": "20:30",
                                     "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS92aW5nYWRvcmVzLWRvdXRvci1kZXN0aW5vLTNkLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTI4LTEyLzExZjFmOTgzZTVhYTM0NTA4MGU2OWFlOWJiYmM1YTEy"
                                 }
                             ]
-                        },
-                        {
-                            "info": "Sala 5 · Dublado · 2D · PREMIUM",
-                            "times": []
-                        },
-                        {
-                            "info": "Sala 4 · Dublado · 2D",
-                            "times": []
                         },
                         {
                             "info": "Sala 3 · Legendado · 2D",
@@ -84,16 +59,7 @@
                     "sessions": [
                         {
                             "info": "Sala 3 · Dublado · 2D",
-                            "times": [
-                                {
-                                    "time": "13:50",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9kdW5hLXBhcnRlLTMtZHViL2dydXBvLWNpbmUtaXRhcGV0aW5pbmdhLzIwMjYtMjgtMTIvMTFmMWZlMmU5NTY1NjM3OTgwZTY5YWU5YmJiYzVhMTI"
-                                },
-                                {
-                                    "time": "17:15",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9kdW5hLXBhcnRlLTMtZHViL2dydXBvLWNpbmUtaXRhcGV0aW5pbmdhLzIwMjYtMjgtMTIvMTFmMWZlMmU5NTY1NjNiZDgwZTY5YWU5YmJiYzVhMTI"
-                                }
-                            ]
+                            "times": []
                         }
                     ]
                 },
@@ -166,14 +132,6 @@
                             ]
                         },
                         {
-                            "info": "Sala 4 · Dublado · 2D",
-                            "times": []
-                        },
-                        {
-                            "info": "Sala 5 · Dublado · 2D · PREMIUM",
-                            "times": []
-                        },
-                        {
                             "info": "Sala 3 · Legendado · 2D",
                             "times": [
                                 {
@@ -205,21 +163,6 @@
                                     "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9kdW5hLXBhcnRlLTMtZHViL2dydXBvLWNpbmUtaXRhcGV0aW5pbmdhLzIwMjYtMjktMTIvMTFmMWZlMmU5NTY1NjQ0ZjgwZTY5YWU5YmJiYzVhMTI"
                                 }
                             ]
-                        }
-                    ]
-                },
-                {
-                    "title": "Enfeitiçadas: Bem-vindos a Hexe",
-                    "url": "https://www.grupocine.com.br/filme/16921/enfeiticadas-bem-vindos-a-hexe",
-                    "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16921_medio.jpg",
-                    "tag": "",
-                    "rating": "10",
-                    "genre": "Animação",
-                    "minutes": 103,
-                    "sessions": [
-                        {
-                            "info": "Sala 5 · Dublado · 2D · PREMIUM",
-                            "times": []
                         }
                     ]
                 }
@@ -277,19 +220,31 @@
                             ]
                         },
                         {
-                            "info": "Sala 4 · Dublado · 2D",
-                            "times": []
-                        },
-                        {
-                            "info": "Sala 5 · Dublado · 2D · PREMIUM",
-                            "times": []
-                        },
-                        {
                             "info": "Sala 3 · Legendado · 2D",
                             "times": [
                                 {
                                     "time": "20:45",
                                     "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS92aW5nYWRvcmVzLWRvdXRvci1kZXN0aW5vLWxlZy9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTMwLTEyLzExZjFmZTJlOTU2NTY1MTc4MGU2OWFlOWJiYmM1YTEy"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "title": "Angry Birds 3: O Filme",
+                    "url": "https://www.grupocine.com.br/filme/16501/angry-birds-3-o-filme",
+                    "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16501_medio.jpg",
+                    "tag": "Pré-Estreia",
+                    "rating": "6",
+                    "genre": "Animação",
+                    "minutes": 98,
+                    "sessions": [
+                        {
+                            "info": "Sala 5 · Dublado · 2D · PREMIUM",
+                            "times": [
+                                {
+                                    "time": "14:20",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9hbmdyeS1iaXJkcy0zLW8tZmlsbWUtZHViL2dydXBvLWNpbmUtaXRhcGV0aW5pbmdhLzIwMjYtMzAtMTIvMTFmMWZlMmU5NTY1NjRhYjgwZTY5YWU5YmJiYzVhMTI"
                                 }
                             ]
                         }
@@ -308,29 +263,10 @@
                             "info": "Sala 3 · Dublado · 2D",
                             "times": [
                                 {
-                                    "time": "13:50",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9kdW5hLXBhcnRlLTMtZHViL2dydXBvLWNpbmUtaXRhcGV0aW5pbmdhLzIwMjYtMzAtMTIvMTFmMWZlMmU5NTY1NjQ5ZDgwZTY5YWU5YmJiYzVhMTI"
-                                },
-                                {
                                     "time": "17:15",
                                     "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9kdW5hLXBhcnRlLTMtZHViL2dydXBvLWNpbmUtaXRhcGV0aW5pbmdhLzIwMjYtMzAtMTIvMTFmMWZlMmU5NTY1NjRlMTgwZTY5YWU5YmJiYzVhMTI"
                                 }
                             ]
-                        }
-                    ]
-                },
-                {
-                    "title": "Angry Birds 3: O Filme",
-                    "url": "https://www.grupocine.com.br/filme/16501/angry-birds-3-o-filme",
-                    "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16501_medio.jpg",
-                    "tag": "Pré-Estreia",
-                    "rating": "6",
-                    "genre": "Animação",
-                    "minutes": 98,
-                    "sessions": [
-                        {
-                            "info": "Sala 5 · Dublado · 2D · PREMIUM",
-                            "times": []
                         }
                     ]
                 }

@@ -1,0 +1,81 @@
+{
+    "program": "telescopio",
+    "video": "4fAizpgBBjg",
+    "title": "Telescópio - 28/12/2026 - (Hiram Jr., Ex-prefeito de Itapetininga)",
+    "topic": "(Hiram Jr., Ex-prefeito de Itapetininga)",
+    "date": "2026-12-28",
+    "seconds": 4078,
+    "found_at": "2026-12-28T17:50:37-03:00",
+    "attempts": 1,
+    "article": {
+        "titulo": "Ex-prefeito Hiram Jr. aponta má gestão no fechamento da FKB",
+        "linha_fina": "Em entrevista ao programa Telescópio, ex-prefeito também cobrou melhorias na zeladoria urbana, saúde e comentou sobre o cenário político regional.",
+        "lide": "Em entrevista ao programa Telescópio, da TV Itapê, no programa de segunda-feira (28), o ex-prefeito Hiram Jr. atribuiu o fechamento da FKB a problemas de gestão e criticou áreas como zeladoria e saúde em Itapetininga.",
+        "blocos": [
+            {
+                "intertitulo": "Fechamento da FKB",
+                "paragrafos": [
+                    "Segundo o ex-prefeito Hiram Jr., o encerramento das atividades da FKB (Faculdades de Itapetininga) ocorreu devido a problemas de má administração financeira e à falta de acompanhamento da evolução tecnológica de ensino a distância.",
+                    "Ele afirmou que os conselheiros e a direção executiva da fundação precisam prestar contas e dar explicações transparentes à sociedade itapetiningana sobre o fim do complexo educacional."
+                ]
+            },
+            {
+                "intertitulo": "Zeladoria e Saúde",
+                "paragrafos": [
+                    "Hiram Jr. criticou a atual gestão municipal em relação à zeladoria urbana, citando problemas como buracos e mato, além da falta de manutenção básica em escolas municipais e dificuldades no atendimento em postos de saúde e na UPA.",
+                    "O ex-prefeito também destacou o aumento de pessoas em situação de rua na cidade e defendeu a retomada de equipes de apoio social e atendimento especializado que atuavam em sua gestão."
+                ]
+            },
+            {
+                "intertitulo": "Política Regional",
+                "paragrafos": [
+                    "Sobre as eleições recentes, Hiram avaliou que o uso das redes sociais alterou a dinâmica eleitoral e a forma como a população escolhe seus representantes, superando o trabalho prestado tradicionalmente.",
+                    "Ele também lamentou a falta de representação política de deputados estaduais e federais eleidos na região Sudoeste e Alto Vale do Ribeira, o que afeta a captação de recursos e emendas para o município."
+                ]
+            }
+        ],
+        "fechamento": "",
+        "participantes": [
+            {
+                "nome": "Iran Júnior",
+                "papel": "ex-prefeito e ex-vereador"
+            },
+            {
+                "nome": "Fábio Miranda",
+                "papel": "apresentador"
+            }
+        ],
+        "momentos": [
+            {
+                "inicio": "09:35",
+                "segundos": 575,
+                "assunto": "Fechamento da FKB e crítica à gestão"
+            },
+            {
+                "inicio": "21:10",
+                "segundos": 1270,
+                "assunto": "Impacto das redes sociais nas eleições"
+            },
+            {
+                "inicio": "36:10",
+                "segundos": 2170,
+                "assunto": "Críticas à zeladoria urbana e escolas"
+            },
+            {
+                "inicio": "41:50",
+                "segundos": 2510,
+                "assunto": "População em situação de rua e assistência social"
+            },
+            {
+                "inicio": "58:00",
+                "segundos": 3480,
+                "assunto": "Falta de representação política regional"
+            }
+        ],
+        "omitidos": [
+            "28:40 - Comentários e boatos sobre conflitos políticos de bastidores e acusações entre autoridades"
+        ]
+    },
+    "written_by": "gemini:gemini-3.5-flash-lite agentic",
+    "written_at": "2026-12-28T17:50:37-03:00"
+}
