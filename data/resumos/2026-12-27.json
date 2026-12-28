@@ -1,0 +1,82 @@
+{
+    "date": "2026-12-27",
+    "attempts": 1,
+    "kind": "ia",
+    "article": {
+        "titulo": "Domingo tem previsão de chuva; Estação Espacial é vista no céu",
+        "linha_fina": "Outros destaques do dia incluem projeto musical no IFSP e tratamentos especiais para cavalos de competição na região.",
+        "lide": "Neste domingo (27), Itapetininga registra sol com nevoeiro pela manhã e pancadas de chuva à tarde e à noite. O céu da cidade também foi marcado pela passagem visível da Estação Espacial Internacional.",
+        "blocos": [
+            {
+                "intertitulo": "Clima e Espaço",
+                "paragrafos": [
+                    "A previsão do tempo para este domingo (27) em Itapetininga indica sol com nevoeiro pela manhã, seguido de pancadas de chuva à tarde e à noite. As temperaturas variam entre 22°C de mínima e 31°C de máxima.",
+                    "O céu do município também foi cenário para a passagem da Estação Espacial Internacional, registrada e observada no interior paulista."
+                ],
+                "noticias": [
+                    "n4",
+                    "n1"
+                ]
+            },
+            {
+                "intertitulo": "Educação e Região",
+                "paragrafos": [
+                    "No câmpus do IFSP, um professor de física uniu ciência e música para criar uma banda sinfônica, envolvendo estudantes em pesquisas acústicas e melhoria de instrumentos.",
+                    "Na região, especialistas investem em tratamentos semelhantes aos de atletas de alto rendimento para garantir a recuperação e a saúde de cavalos de competição."
+                ],
+                "noticias": [
+                    "n2",
+                    "n3"
+                ]
+            }
+        ]
+    },
+    "news": [
+        {
+            "id": "n1",
+            "title": "Estação Espacial Internacional é vista cruzando o céu de Itapetininga; veja vídeo",
+            "summary": "Além do avistamento no interior de SP, o Clube de Astronomia recebeu registros da passagem da ISS no céu do Rio de Janeiro (RJ). Grupo de Astronomia registrou passagem de Estação Espacial pelo céu de Itapetininga e também recebeu registros…",
+            "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/27/estacao-espacial-internacional-e-vista-cruzando-o-ceu-de-itapetininga-veja-video.ghtml",
+            "image": "https://s2-g1.glbimg.com/tge8a66y2cnasp4fdJNCjPmm1n8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Q/D/5jNg2RS96ehUMkhEFp5w/14589804-2026-12-27t124058.782.png",
+            "sources": [
+                "g1"
+            ],
+            "time": "16:57"
+        },
+        {
+            "id": "n2",
+            "title": "Professor de física une ciência e música e cria banda sinfônica em câmpus do IFSP: 'Feliz e realizado', diz aluno",
+            "summary": "Na física, o som é - de forma resumida - uma onda gerada por vibrações no ar. Mas, quando essas ondas ganham ritmo, altura e timbre, o resultado é a música. Foi justamente pesquisando a acústica e a melhoria de instrumentos musicais que o…",
+            "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/27/professor-de-fisica-une-ciencia-e-musica-e-cria-banda-sinfonica-em-campus-do-ifsp-feliz-e-realizado-diz-aluno.ghtml",
+            "image": "https://s2-g1.glbimg.com/h9i1vDbM9jsM9PU_JAd4t0XCgCo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/t/K/iG66XMTACCp6m5WnU4ig/img-3738.new.01-frame-540.jpeg",
+            "sources": [
+                "g1"
+            ],
+            "time": "08:00"
+        },
+        {
+            "id": "n3",
+            "title": "Cavalos de competição na região de Itapetininga recebem tratamento de atletas para recuperação",
+            "summary": "Para manter cavalos saudáveis mesmo com treinos e competições de alta intensidade, especialistas da região de Itapetininga (SP) investem em tratamentos semelhantes aos utilizados por atletas de alto rendimento. Em Tietê (SP), uma clínica…",
+            "url": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/27/cavalos-de-competicao-na-regiao-de-itapetininga-recebem-tratamento-de-atletas-para-recuperacao.ghtml",
+            "image": "https://s2-g1.glbimg.com/WASbniuWvgwih42BkrY8Ydb8oZc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/G/d/fgKzDuQVWVkAXetz3dKQ/nc-terapia-cavalos-271226-frame-4273.jpeg",
+            "sources": [
+                "g1"
+            ],
+            "time": "07:30"
+        },
+        {
+            "id": "n4",
+            "title": "Previsão do tempo hoje para Itapetininga (SP): Sol, com nevoeiro de manhã; pancadas de chuva à tarde e à noite",
+            "summary": "A previsão do tempo para este domingo (27) para Itapetininga (SP) é de sol, com nevoeiro de manhã. Pancadas de chuva à tarde e à noite. As máximas são de 31°C e as mínimas de 22°C. Clique aqui para ver a previsão em todo o Brasil. Durante…",
+            "url": "https://g1.globo.com/sp/itapetininga-regiao/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-itapetininga-sp-sol-com-nevoeiro-de-manha-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
+            "image": "https://s2-g1.glbimg.com/3x8x3wFjfLaXpM4XhJPhOc3XokQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/U/i/rMJzi2TjuAsiGBtM69BA/previsao-tempo-itapetininga-2026-12-27-image-today.jpeg",
+            "sources": [
+                "g1"
+            ],
+            "time": "02:00"
+        }
+    ],
+    "written_by": "gemini:gemini-3.5-flash-lite",
+    "written_at": "2026-12-28T03:48:09-03:00"
+}
