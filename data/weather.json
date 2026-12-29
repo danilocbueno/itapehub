@@ -1,33 +1,33 @@
 {
-    "fetched_at": "2026-12-29T15:03:27-03:00",
+    "fetched_at": "2026-12-29T20:40:30-03:00",
     "current": {
-        "temperature": 31.6,
-        "code": 0,
-        "time": "2026-12-29T15:00"
+        "temperature": 26.1,
+        "code": 1,
+        "time": "2026-12-29T20:30"
     },
     "daily": [
         {
             "date": "2026-12-29",
-            "max": 31.8,
+            "max": 31.5,
             "min": 21.4,
-            "rain": 0.1,
-            "rain_probability": 45,
+            "rain": 0.7,
+            "rain_probability": 32,
             "code": 51
         },
         {
             "date": "2026-12-30",
-            "max": 32.4,
-            "min": 22.2,
+            "max": 32.1,
+            "min": 22.1,
             "rain": 0,
-            "rain_probability": 0,
+            "rain_probability": 2,
             "code": 45
         },
         {
             "date": "2026-12-31",
-            "max": 33.3,
-            "min": 22,
+            "max": 33.2,
+            "min": 20.7,
             "rain": 0.1,
-            "rain_probability": 12,
+            "rain_probability": 22,
             "code": 51
         }
     ]

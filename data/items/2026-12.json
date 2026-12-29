@@ -1,5 +1,77 @@
 [
     {
+        "id": "9e84a39452bc4d05",
+        "source": "prefeitura",
+        "url": "https://www.itapetininga.sp.gov.br/noticia/11151/prefeitura-de-itapetininga-orienta-sobre-a-soltura-de-fogos-sem-estampido/",
+        "title": "Prefeitura de Itapetininga orienta sobre a soltura de fogos sem estampido",
+        "summary": "A festa de ano novo se aproxima. Para que todos possam celebrar esse momento com conforto e segurança é importante lembrar que o uso de fogos de artifício e rojões com barulho pode causar sérios danos à saúde de pessoas com o Transtorno do…",
+        "image": "https://www.itapetininga.sp.gov.br/admin/globalarq/noticia/noticia/651_366/a0b25f70e1064437bbe173ceeaa75031.webp",
+        "published_at": "2026-12-29T20:40:30-03:00",
+        "collected_at": "2026-12-29T20:40:30-03:00",
+        "cluster": "9e84a39452bc4d05",
+        "hidden": false
+    },
+    {
+        "id": "e11cfb0ad845b23f",
+        "source": "g1",
+        "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/29/soltura-de-fogos-de-artificio-com-barulho-e-proibida-em-itapetininga-veja-como-denunciar.ghtml",
+        "title": "Soltura de fogos de artifício com barulho é proibida em Itapetininga; veja como denunciar",
+        "summary": "Com a proximidade do Ano Novo, a Prefeitura de Itapetininga (SP) reforça que a soltura de fogos de artifício com barulho é proibida no município. A restrição também vale para rojões com estampido. A medida busca proteger pessoas com…",
+        "image": "https://s2-g1.glbimg.com/57WzlOqlwd3q3cNdqB_4wkQ2Ghw=/s.glbimg.com/jo/g1/f/original/2017/04/18/fogos.jpg",
+        "published_at": "2026-12-29T20:08:47-03:00",
+        "collected_at": "2026-12-29T20:40:30-03:00",
+        "cluster": "e11cfb0ad845b23f",
+        "hidden": false
+    },
+    {
+        "id": "901aea1b1927f2fb",
+        "source": "panoramico",
+        "url": "https://jornalpanoramico.com.br/noticias/dois-homens-sao-presos-com-quase-30-kg-de-skunk-na-regiao-de-itapetininga/",
+        "title": "Dois homens são presos com quase 30 kg de skunk na região de Itapetininga",
+        "summary": "Dois homens foram presos após a Polícia Militar apreender 29,460 quilos de skunk durante uma abordagem do Tático Ostensivo Rodoviário (TOR), na terça-feira, 29 de dezembro, em Porangaba (SP), na região de Itapetininga. Segundo a polícia, a…",
+        "image": "https://jornalpanoramico.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-29-at-17.36.571.jpeg",
+        "published_at": "2026-12-29T18:00:38-03:00",
+        "collected_at": "2026-12-29T20:40:30-03:00",
+        "cluster": "901aea1b1927f2fb",
+        "hidden": false
+    },
+    {
+        "id": "a7786c4308fa6470",
+        "source": "correio",
+        "url": "https://correiodeitapetininga.com.br/noticia/80999/atletas-de-itapetininga-levam-historias-de-superacao-e-homenagens-a-sao-silvestre",
+        "title": "Atletas de Itapetininga levam histórias de superação e homenagens à São Silvestre",
+        "summary": "No último dia do ano, 31 de dezembro, um grupo de atletas de Itapetininga marcará presença na famosa Corrida Internacional de São Silvestre, realizada na Avenid...",
+        "image": "https://correiodeitapetininga.com.br/api/share-image/report/80999?v=Banner_651454b3-a70e-41d8-9ba8-2e0b336f67bc_20261229171103.jpg",
+        "published_at": "2026-12-29T14:05:17-03:00",
+        "collected_at": "2026-12-29T20:40:30-03:00",
+        "cluster": "a7786c4308fa6470",
+        "hidden": false
+    },
+    {
+        "id": "f34e8da450bc4ba4",
+        "source": "correio",
+        "url": "https://correiodeitapetininga.com.br/noticia/80998/fogos-de-artificio-com-estampido-sao-proibidos-em-itapetininga-multa-pode-chegar-a-r-10-mil",
+        "title": "Fogos de artifício com estampido são proibidos em Itapetininga; multa pode chegar a R$ 10 mil",
+        "summary": "Com a proximidade das festas de Ano-Novo, a população deve ficar atenta às regras para a soltura de fogos de artifício em Itapetininga. Os artefatos com estampi...",
+        "image": "https://correiodeitapetininga.com.br/api/share-image/report/80998?v=Banner_23bb2ff2-2ba9-432c-a61a-8ea502e7825e_20261229145450.jpg",
+        "published_at": "2026-12-29T14:00:00-03:00",
+        "collected_at": "2026-12-29T20:40:30-03:00",
+        "cluster": "f34e8da450bc4ba4",
+        "hidden": false
+    },
+    {
+        "id": "fb74f07fa4fef1df",
+        "source": "correio",
+        "url": "https://correiodeitapetininga.com.br/noticia/80997/mega-da-virada-2026-sorteia-r-1-bilhao-na-proxima-sexta-feira",
+        "title": "Mega da Virada 2026 sorteia R$ 1 bilhão na próxima sexta-feira",
+        "summary": "A Mega da Virada 2026, que terá o resultado divulgado em 1° de janeiro de 2027, está com prêmio estimado em R$ 1 bilhão, o maior valor da história das loterias...",
+        "image": "https://correiodeitapetininga.com.br/api/share-image/report/80997?v=Banner_f1ede570-1f4c-40c8-8c9d-db74ea85aa27_20261229145331.jpg",
+        "published_at": "2026-12-29T13:00:00-03:00",
+        "collected_at": "2026-12-29T20:40:30-03:00",
+        "cluster": "fb74f07fa4fef1df",
+        "hidden": false
+    },
+    {
         "id": "bda510fb5f44c504",
         "source": "jornal",
         "url": "https://www.jornaldeitapetininga.com.br/noticias/nota-de-falecimento-kadu-leme",
@@ -12,6 +84,18 @@
         "hidden": false
     },
     {
+        "id": "5bd8131050cf62ac",
+        "source": "correio",
+        "url": "https://correiodeitapetininga.com.br/noticia/80996/moradores-relatam-incendio-ha-15-dias-em-terreno-com-descarte-irregular-de-lixo-em-itapetininga",
+        "title": "Moradores relatam incêndio há 15 dias em terreno com descarte irregular de lixo em Itapetininga",
+        "summary": "Moradores de Itapetininga relatam que um incêndio em uma área do antigo terreno da Fepasa, cedido à Prefeitura de Itapetininga, nos fundos do Ecoponto Municipal...",
+        "image": "https://correiodeitapetininga.com.br/api/share-image/report/80996?v=Banner_d2cf0991-824a-43b7-85d9-c0e55f0e2630_20261229141738.jpg",
+        "published_at": "2026-12-29T11:08:00-03:00",
+        "collected_at": "2026-12-29T20:40:30-03:00",
+        "cluster": "5bd8131050cf62ac",
+        "hidden": false
+    },
+    {
         "id": "dcbb578d58e8e8a4",
         "source": "g1",
         "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/29/sem-agua-ha-mais-de-uma-semana-moradores-de-itapetininga-e-regiao-relatam-prejuizos-e-cancelam-festas.ghtml",
@@ -21,6 +105,18 @@
         "published_at": "2026-12-29T10:50:39-03:00",
         "collected_at": "2026-12-29T15:03:27-03:00",
         "cluster": "dcbb578d58e8e8a4",
+        "hidden": false
+    },
+    {
+        "id": "27b237b4cff21d50",
+        "source": "correio",
+        "url": "https://correiodeitapetininga.com.br/noticia/80995/confira-os-horarios-de-pico-nas-rodovias-da-regiao-durante-o-feriado-de-ano-novo",
+        "title": "Confira os horários de pico nas rodovias da região durante o feriado de Ano Novo",
+        "summary": "A SPVias estima que 649 mil veículos trafeguem pelas rodovias do sudoeste paulista entre os dias 30 de dezembro e 03 de janeiro, durante a Operação Especial de...",
+        "image": "https://correiodeitapetininga.com.br/api/share-image/report/80995?v=Banner_698ae355-9d7b-412f-82df-0f3dab7ecc66_20261229135420.jpg",
+        "published_at": "2026-12-29T10:49:35-03:00",
+        "collected_at": "2026-12-29T20:40:30-03:00",
+        "cluster": "27b237b4cff21d50",
         "hidden": false
     },
     {
