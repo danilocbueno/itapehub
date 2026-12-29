@@ -1,5 +1,29 @@
 [
     {
+        "id": "bda510fb5f44c504",
+        "source": "jornal",
+        "url": "https://www.jornaldeitapetininga.com.br/noticias/nota-de-falecimento-kadu-leme",
+        "title": "Nota de falecimento: Kadu Leme",
+        "summary": "José Rosa Leme, conhecido como Kadu, faleceu nesta terça-feira (29), aos 37 anos, em Itapetininga. Filho de José Carlos Leme e Regina Márcia de Oliveira, Kadu era solteiro e não deixa filhos. O velório será realizado no Memorial Antônio…",
+        "image": "https://www.jornaldeitapetininga.com.br/arquivos_personalizados/uploads/noticias/fotos/nota-de-falecimento-de-kadu-leme-f6bf28fea4.jpg",
+        "published_at": "2026-12-29T12:11:01-03:00",
+        "collected_at": "2026-12-29T15:03:27-03:00",
+        "cluster": "bda510fb5f44c504",
+        "hidden": false
+    },
+    {
+        "id": "dcbb578d58e8e8a4",
+        "source": "g1",
+        "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/29/sem-agua-ha-mais-de-uma-semana-moradores-de-itapetininga-e-regiao-relatam-prejuizos-e-cancelam-festas.ghtml",
+        "title": "Sem água há mais de uma semana, moradores de Itapetininga e região relatam prejuízos e cancelam festas",
+        "summary": "Moradores de diversas cidades da região de Itapetininga (SP) relatam problemas no abastecimento de água há mais de uma semana. A situação tem afetado atividades básicas, causado prejuízos e obrigado famílias a recorrerem à compra de água…",
+        "image": "https://s2-g1.glbimg.com/ge5Z043iqjOemqMx-jVqiGZoiKY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/u/H/vAavyeRv6AbtIC8q95XA/torneira-sem-agua-2.jpeg",
+        "published_at": "2026-12-29T10:50:39-03:00",
+        "collected_at": "2026-12-29T15:03:27-03:00",
+        "cluster": "dcbb578d58e8e8a4",
+        "hidden": false
+    },
+    {
         "id": "201f9ad598deb59a",
         "source": "g1",
         "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/29/designer-de-moda-do-interior-de-sp-participa-de-ensaio-com-modelo-internacional-candice-swanepoel-cada-detalhe-importa.ghtml",

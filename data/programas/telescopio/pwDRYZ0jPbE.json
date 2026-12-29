@@ -1,0 +1,75 @@
+{
+    "program": "telescopio",
+    "video": "pwDRYZ0jPbE",
+    "title": "Telescópio - 29/12/2026 - (Associação Novo Tempo)",
+    "topic": "(Associação Novo Tempo)",
+    "date": "2026-12-29",
+    "seconds": 3313,
+    "found_at": "2026-12-29T15:04:21-03:00",
+    "attempts": 1,
+    "article": {
+        "titulo": "Associação Novo Tempo acolhe dezenas de moradores de rua em Itapetininga",
+        "linha_fina": "Projeto social oferece alimentação, abrigo e apoio para a reinserção familiar e no mercado de trabalho de dependentes químicos na cidade.",
+        "lide": "No programa Telescópio, da TV Itapê, no programa de terça-feira (29), representantes da Associação Novo Tempo detalharam o trabalho de assistência a moradores de rua e dependentes químicos em Itapetininga. Segundo o presidente da entidade, Isaías Izzi, e os voluntários Ana Brida e Milton Nery, o projeto atende diariamente cerca de 70 pessoas com refeições, abrigo e apoio.",
+        "blocos": [
+            {
+                "intertitulo": "Atendimento diário",
+                "paragrafos": [
+                    "A Associação Novo Tempo atua no apoio a pessoas em situação de rua e dependência química em Itapetininga, oferecendo estrutura com abrigo, alimentação e cuidados de higiene. De acordo com o presidente Isaías Izzi, o projeto consegue reintegrar à sociedade e ao mercado de trabalho uma média de nove pessoas por mês.",
+                    "A assistente social Ana Brida destacou que o trabalho busca o fortalecimento de vínculos familiares e o encaminhamento para vagas de emprego. O voluntário Milton Nery ressaltou que a recuperação é um processo contínuo que exige acolhimento e resgate da autoestima."
+                ]
+            },
+            {
+                "intertitulo": "Parcerias locais",
+                "paragrafos": [
+                    "Para manter os serviços, a associação conta com parcerias de entidades e empresas locais, como o Sincomerciários de Itapetininga, igrejas e empresas parceiras. O trabalho envolve apoio espiritual, psicológico e material para os atendidos.",
+                    "Os representantes também enfatizaram a importância de combater o preconceito contra pessoas em situação de rua e dependência química, afirmando que o objetivo é dar oportunidades para que os acolhidos possam retomar suas vidas com dignidade."
+                ]
+            }
+        ],
+        "fechamento": "Interessados em apoiar o projeto podem entrar em contato pelas redes sociais da emissora para mais informações sobre como colaborar.",
+        "participantes": [
+            {
+                "nome": "Fábio Miranda",
+                "papel": "apresentador"
+            },
+            {
+                "nome": "Ana Brida",
+                "papel": "assistente social"
+            },
+            {
+                "nome": "Isaías Izzi",
+                "papel": "presidente da Associação Novo Tempo"
+            },
+            {
+                "nome": "Milton Nery",
+                "papel": "voluntário na Associação Novo Tempo"
+            }
+        ],
+        "momentos": [
+            {
+                "inicio": "02:42",
+                "segundos": 162,
+                "assunto": "Apresentação da Associação Novo Tempo"
+            },
+            {
+                "inicio": "08:20",
+                "segundos": 500,
+                "assunto": "Detalhes sobre o atendimento social aos moradores de rua"
+            },
+            {
+                "inicio": "22:15",
+                "segundos": 1335,
+                "assunto": "Discussão sobre parcerias e apoio de entidades locais"
+            },
+            {
+                "inicio": "43:38",
+                "segundos": 2618,
+                "assunto": "Balanço das atividades e depoimentos da equipe"
+            }
+        ],
+        "omitidos": []
+    },
+    "written_by": "gemini:gemini-3.5-flash-lite static",
+    "written_at": "2026-12-29T15:04:21-03:00"
+}
