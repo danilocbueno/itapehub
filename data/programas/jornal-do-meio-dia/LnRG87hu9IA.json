@@ -6,6 +6,75 @@
     "date": "2026-12-28",
     "seconds": 3525,
     "found_at": "2026-12-28T17:50:37-03:00",
-    "attempts": 0,
-    "error": "gemini-3.5-flash-lite agentic: HTTP 503: gemini-3.5-flash-lite is currently experiencing high demand, spikes in demand are usually temporary. Please try again later. | gemini-3.5-flash-lite static: HTTP 400: The YouTube video cannot be processed: no supported video format is available for it."
+    "attempts": 1,
+    "article": {
+        "titulo": "Falta de energia e água revolta moradores em Itapetininga",
+        "linha_fina": "Advogado especialista em direito do consumidor detalha na Rádio Super Difusora os direitos das famílias afetadas pelas falhas da CPFL e da Sabesp.",
+        "lide": "No programa de segunda-feira (28), o Jornal do Meio-Dia destacou os transtornos causados pela interrupção prolongada no fornecimento de energia elétrica e água em bairros de Itapetininga. Em entrevista, o advogado Rodrigo Rolim esclareceu os direitos dos consumidores diante das falhas da CPFL e da Sabesp.",
+        "blocos": [
+            {
+                "intertitulo": "Falta de Energia",
+                "paragrafos": [
+                    "Moradores que vivem nas proximidades do Rio Itapetininga estão sem fornecimento de energia elétrica desde setembro, após interrupção feita pela CPFL na região. Segundo o advogado Rodrigo Rolim, mesmo sem luz nas residências, os moradores continuam recebendo contas de luz com valores superiores a R$ 200."
+                ]
+            },
+            {
+                "intertitulo": "Abastecimento de Água",
+                "paragrafos": [
+                    "Outro problema recente registrado na semana do Natal foi a falta de água em diferentes bairros de Itapetininga devido a interrupções no fornecimento pela Sabesp. Famílias inteiras passaram a data festiva sem água em casa, gerando transtornos e reclamações sobre falhas operacionais e aumento no consumo."
+                ]
+            },
+            {
+                "intertitulo": "Direitos e Ressarcimento",
+                "paragrafos": [
+                    "O advogado explicou que concessionárias de serviços essenciais têm o dever de manter o fornecimento contínuo e que a cobrança sem a prestação do serviço é indevida. O consumidor afetado deve registrar reclamação formal na empresa, buscar atendimento no Procon ou recorrer à Justiça para solicitar ressarcimento e suspensão de cobranças."
+                ]
+            }
+        ],
+        "fechamento": "Para situações de emergência, os telefones de contato divulgados são o 199 da Defesa Civil e o 193 do Corpo de Bombeiros.",
+        "participantes": [
+            {
+                "nome": "Antônio Luís",
+                "papel": "apresentador"
+            },
+            {
+                "nome": "Juliana Fernandes",
+                "papel": "apresentadora"
+            },
+            {
+                "nome": "Rodrigo Rolim",
+                "papel": "advogado especialista em Direito do Consumidor"
+            }
+        ],
+        "momentos": [
+            {
+                "inicio": "07:46",
+                "segundos": 466,
+                "assunto": "Falta de energia e água afeta moradores em Itapetininga"
+            },
+            {
+                "inicio": "09:47",
+                "segundos": 587,
+                "assunto": "Entrevista com o advogado Rodrigo Rolim"
+            },
+            {
+                "inicio": "11:16",
+                "segundos": 676,
+                "assunto": "Discussão sobre cortes de energia e responsabilidade da CPFL"
+            },
+            {
+                "inicio": "17:45",
+                "segundos": 1065,
+                "assunto": "Possibilidade de pedido de indenização e danos morais"
+            },
+            {
+                "inicio": "22:32",
+                "segundos": 1352,
+                "assunto": "Relatos sobre qualidade e falta de água na Vila Barth"
+            }
+        ],
+        "omitidos": []
+    },
+    "written_by": "gemini:gemini-3.5-flash-lite static",
+    "written_at": "2026-12-29T04:16:56-03:00"
 }

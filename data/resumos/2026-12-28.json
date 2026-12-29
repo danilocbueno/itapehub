@@ -1,0 +1,182 @@
+{
+    "date": "2026-12-28",
+    "attempts": 1,
+    "kind": "ia",
+    "article": {
+        "titulo": "Ônibus gratuito completa três anos em Itapetininga e rodovias preparam operação de Ano Novo",
+        "linha_fina": "Segunda-feira tem previsão de chuva, saída temporária de detentos, destaque para estudantes em competição nacional e cobranças sobre serviços essenciais.",
+        "lide": "Nesta segunda-feira (28), o programa de ônibus gratuito completou três anos em Itapetininga. Enquanto concessionárias preparam esquema especial para rodovias da região, moradores enfrentam falhas em serviços básicos e acompanham a saída temporária de detentos.",
+        "blocos": [
+            {
+                "intertitulo": "Serviços e Trânsito",
+                "paragrafos": [
+                    "O programa municipal de ônibus gratuito completou três anos em Itapetininga, mantendo o passe livre nas zonas urbana e rural.",
+                    "Moradores relataram revolta com a falta de energia elétrica e água na cidade, com orientações jurídicas transmitidas à população. Além disso, a concessionária SPVias estima a circulação de 649 mil veículos nas rodovias da região durante a Operação Especial de Ano Novo."
+                ],
+                "noticias": [
+                    "n1",
+                    "n8",
+                    "n3"
+                ]
+            },
+            {
+                "intertitulo": "Segurança",
+                "paragrafos": [
+                    "Mais de 500 detentos da Penitenciária I e da Penitenciária II de Itapetininga foram beneficiados com a saída temporária de final de ano.",
+                    "A Guarda Civil Municipal e a Polícia Civil também registraram a prisão de homens suspeitos de violência doméstica no município e em Laranjal Paulista."
+                ],
+                "noticias": [
+                    "n6",
+                    "n9"
+                ]
+            },
+            {
+                "intertitulo": "Educação e Sociedade",
+                "paragrafos": [
+                    "Estudantes do Sesi Itapetininga destacaram-se em uma competição nacional de foguetes, com todas as equipes vencedoras na categoria Multiestágios.",
+                    "Na região, a Suzano mobilizou mais de 1,5 mil colaboradores em ações voluntárias que beneficiaram milhares de pessoas."
+                ],
+                "noticias": [
+                    "n5",
+                    "n4"
+                ]
+            },
+            {
+                "intertitulo": "Clima e Política",
+                "paragrafos": [
+                    "A previsão do tempo para esta segunda-feira (28) indica sol com muitas nuvens, períodos de céu nublado e pancadas de chuva à noite, com temperaturas entre 22°C e 30°C.",
+                    "Em entrevista, o ex-prefeito Hiram Jr. apontou problemas de gestão no fechamento da FKB e cobrou melhorias na zeladoria urbana, na saúde e no cenário político."
+                ],
+                "noticias": [
+                    "n11",
+                    "n7"
+                ]
+            }
+        ]
+    },
+    "news": [
+        {
+            "id": "n1",
+            "title": "Programa “Ônibus de Graça” completa três anos em Itapetininga consolidado como motor de desenvolvimento econômico e inclusão social",
+            "summary": "Implantado em 30 de dezembro de 2023, o sistema de tarifa zero tornou o município o maior do interior paulista a adotar o passe livre universal, garantindo mobilidade nas zonas urbana e rural, economia direta no bolso do trabalhador e…",
+            "url": "https://www.itapetininga.sp.gov.br/noticia/11150/programa-onibus-de-graca-completa-tres-anos-em-itapetininga-consolidado-como-motor-de-desenvolvimento-economico-e-inclusao-social/",
+            "image": "https://www.itapetininga.sp.gov.br/admin/globalarq/noticia/noticia/651_366/9c4913709aaf2229add83400e8955761.webp",
+            "sources": [
+                "Prefeitura"
+            ],
+            "time": "17:50"
+        },
+        {
+            "id": "n2",
+            "title": "Entenda como será o pagamento das horas extras com a adoção da escala 5x2",
+            "summary": "O encerramento da escala 6x1 e a implementação do modelo 5x2, acompanhados da redução da jornada semanal de 44 para 42 horas, devem provocar mudanças no cálculo e no pagamento das horas extras. O divisor utilizado para determinar o valor…",
+            "url": "https://www.folhadeitapetininga.com.br/noticias/default.asp?id=1892",
+            "image": "https://www.politize.com.br/wp-content/uploads/2024/07/horas-extras-destaque.jpg",
+            "sources": [
+                "Folha"
+            ],
+            "time": "17:50"
+        },
+        {
+            "id": "n3",
+            "title": "SPVias prevê 649 mil veículos nas rodovias da região no Ano Novo",
+            "summary": "A SPVias, concessionária que administra rodovias do sudoeste paulista, estima que 649 mil veículos circulem pelo trecho sob sua concessão entre quarta-feira (30) e domingo (3), durante a Operação Especial de Ano Novo. Para atender ao…",
+            "url": "https://www.jornaldeitapetininga.com.br/noticias/spvias-preve-649-mil-veiculos-nas-rodovias-da-regiao-no-ano-novo",
+            "image": "https://www.jornaldeitapetininga.com.br/arquivos_personalizados/uploads/noticias/fotos/spvias-preve-649-mil-veiculos-nas-rodovias-da-regiao-no-ano-novo-39b9dd577f.jpg",
+            "sources": [
+                "Jornal"
+            ],
+            "time": "14:32"
+        },
+        {
+            "id": "n4",
+            "title": "Suzano mobiliza mais de 1,5 mil colaboradores(as) em ações voluntárias que beneficiam mais de 5 mil pessoas em 2026",
+            "summary": "Na região de Itapetininga, iniciativa fortalece o envolvimento dos profissionais com ações sociais e o desenvolvimento das comunidades locais",
+            "url": "https://www.jornaldeitapetininga.com.br/noticias/suzano-mobiliza-mais-de-15-mil-colaboradoresas-em-acoes-voluntarias-que-beneficiam-mais-de-5-mil-pessoas-em-2026",
+            "image": "https://www.jornaldeitapetininga.com.br/arquivos_personalizados/uploads/noticias/fotos/suzano-mobiliza-mais-de-15-mil-colaboradoresas-em-acoes-voluntarias-que-beneficiam-mais-de-5-mil-pessoas-em-2026-0ccb01ea3d.jpg",
+            "sources": [
+                "Jornal"
+            ],
+            "time": "13:51"
+        },
+        {
+            "id": "n5",
+            "title": "Estudantes do Sesi Itapetininga se destacam em competição nacional de foguetes",
+            "summary": "Todas as equipes da escola venceram na categoria Multiestágios e ficaram entre as 16 melhores de um total de 87 equipes de todo o Brasil",
+            "url": "https://correiodeitapetininga.com.br/noticia/80994/estudantes-do-sesi-itapetininga-se-destacam-em-competicao-nacional-de-foguetes",
+            "image": "https://correiodeitapetininga.com.br/api/share-image/report/80994?v=Banner_c58b74f0-5161-48a0-839c-09e20f27f8ea_20261228173112.jpg",
+            "sources": [
+                "Correio"
+            ],
+            "time": "13:48"
+        },
+        {
+            "id": "n6",
+            "title": "Mais de 500 detentos são liberados na “saidinha” de final de ano em Itapetininga",
+            "summary": "Em Itapetininga, mais de 500 presos das Penitenciária I Jairo de Almeida Bueno e Penitenciária II ASP Maria Filomena de Sousa Dia, foram beneficiados com saída...",
+            "url": "https://correiodeitapetininga.com.br/noticia/80993/mais-de-500-detentos-sao-liberados-na-saidinha-de-final-de-ano-em-itapetininga",
+            "image": "https://correiodeitapetininga.com.br/api/share-image/report/80993?v=Banner_bd074309-3f67-4fc3-a417-4fae20fdb2a0_20261228162211.jpg",
+            "sources": [
+                "Correio"
+            ],
+            "time": "13:19"
+        },
+        {
+            "id": "n7",
+            "title": "Ex-prefeito Hiram Jr. aponta má gestão no fechamento da FKB",
+            "summary": "Em entrevista ao programa Telescópio, ex-prefeito também cobrou melhorias na zeladoria urbana, saúde e comentou sobre o cenário político regional.",
+            "url": "https://itapehub.com/programas/telescopio/2026-12-28-hiram-jr-ex-prefeito-de-itapetininga/",
+            "image": "https://i.ytimg.com/vi/4fAizpgBBjg/hqdefault.jpg",
+            "sources": [
+                "TV Itapê · Telescópio"
+            ],
+            "time": "13:07"
+        },
+        {
+            "id": "n8",
+            "title": "Falta de energia e água revolta moradores em Itapetininga",
+            "summary": "Advogado especialista em direito do consumidor detalha na Rádio Super Difusora os direitos das famílias afetadas pelas falhas da CPFL e da Sabesp.",
+            "url": "https://itapehub.com/programas/jornal-do-meio-dia/2026-12-28/",
+            "image": "https://i.ytimg.com/vi/LnRG87hu9IA/hqdefault.jpg",
+            "sources": [
+                "Rádio Super Difusora · Jornal do Meio-Dia"
+            ],
+            "time": "12:58"
+        },
+        {
+            "id": "n9",
+            "title": "Homens são presos suspeitos violência doméstica no interior de SP",
+            "summary": "Dois homens foram presos suspeitos de violência doméstica, em Itapetininga e Laranjal Paulista (SP), no sábado (26). Ambos os casos são investigados pela Polícia Civil., Segundo a Guarda Civil Municipal (GCM) de Itapetininga (SP), os…",
+            "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/28/suspeitos-sao-presos-em-flagrante-por-violencia-domestica-em-cidades-do-interior-de-sp.ghtml",
+            "image": "https://s2-g1.glbimg.com/wx_LSR6XH5JqNS755P6UnT22naA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2019/y/r/AUjgaeQhagRhkMAtVt7w/ddm.png",
+            "sources": [
+                "g1"
+            ],
+            "time": "11:27"
+        },
+        {
+            "id": "n10",
+            "title": "Prefeitura de Sorocaba anuncia edital com salários de até R$ 9,8 mil",
+            "summary": "A Prefeitura de Sorocaba publicou o edital de concurso público nº 02/2026 com salário inicial de até R$ 9.842,77. A iniciativa abre um total de 37 vagas imediat...",
+            "url": "https://correiodeitapetininga.com.br/noticia/80992/prefeitura-de-sorocaba-anuncia-edital-com-salarios-de-ate-r-98-mil",
+            "image": "https://correiodeitapetininga.com.br/api/share-image/report/80992?v=Banner_024f2a31-72c2-42f0-8ba5-59273470dbf8_20261228132728.jpg",
+            "sources": [
+                "Correio"
+            ],
+            "time": "10:26"
+        },
+        {
+            "id": "n11",
+            "title": "Previsão do tempo hoje para Itapetininga (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+            "summary": "A previsão do tempo para esta segunda-feira (28) para Itapetininga (SP) é de sol com muitas nuvens e períodos de céu nublado. Noite com pancadas de chuva. As máximas são de 30°C e as mínimas de 22°C. Clique aqui para ver a previsão em todo…",
+            "url": "https://g1.globo.com/sp/itapetininga-regiao/previsao-do-tempo/noticia/2026/12/28/previsao-do-tempo-hoje-para-itapetininga-sp-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
+            "image": "https://s2-g1.glbimg.com/jBqSrKWsp3BuCjp9-dG1Ju4VD1A=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/1/B/5eogMAQAGBZ2Cwq7yj7Q/previsao-tempo-itapetininga-2026-12-28-image-today.jpeg",
+            "sources": [
+                "g1"
+            ],
+            "time": "02:00"
+        }
+    ],
+    "written_by": "gemini:gemini-3.5-flash-lite",
+    "written_at": "2026-12-29T04:17:28-03:00"
+}
