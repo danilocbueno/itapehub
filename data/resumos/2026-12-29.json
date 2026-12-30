@@ -1,0 +1,204 @@
+{
+    "date": "2026-12-29",
+    "attempts": 1,
+    "kind": "ia",
+    "article": {
+        "titulo": "Prefeitura reforça proibição de fogos com barulho e região registra falta de água",
+        "linha_fina": "Operação nas rodovias prevê fluxo intenso para o Ano-Novo, enquanto polícia apreende drogas na região.",
+        "lide": "Itapetininga reforça nesta terça-feira (29) a proibição de fogos de artifício com barulho para as festas de fim de ano. Além disso, moradores de cidades da região relatam problemas com a falta de água, e rodovias preparam operação especial.",
+        "blocos": [
+            {
+                "intertitulo": "Segurança e Cidadania",
+                "paragrafos": [
+                    "A Prefeitura de Itapetininga reforça que a soltura de fogos de artifício e rojões com barulho é proibida no município, com multa que pode chegar a R$ 10 mil. A medida busca proteger pessoas e animais.",
+                    "Na região, a Polícia Militar apreendeu quase 30 quilos de skunk e prendeu dois homens durante uma abordagem do TOR em Porangaba."
+                ],
+                "noticias": [
+                    "n2",
+                    "n3",
+                    "n6"
+                ]
+            },
+            {
+                "intertitulo": "Serviços e Rodovias",
+                "paragrafos": [
+                    "Moradores de Itapetininga e cidades vizinhas relatam estar sem água há mais de uma semana, enfrentando prejuízos e cancelando festas devido à falta de abastecimento.",
+                    "Para o feriado de Ano Novo, a SPVias estima que 649 mil veículos passem pelas rodovias do sudoeste paulista durante a operação especial."
+                ],
+                "noticias": [
+                    "n11",
+                    "n12"
+                ]
+            },
+            {
+                "intertitulo": "Tempo e Cidade",
+                "paragrafos": [
+                    "A previsão do tempo aponta sol com muitas nuvens, períodos de céu nublado e pancadas de chuva à noite, com temperaturas variando entre 21°C e 34°C.",
+                    "Moradores também relataram um incêndio que dura há 15 dias em um terreno com descarte irregular de lixo, nos fundos do Ecoponto Municipal."
+                ],
+                "noticias": [
+                    "n10",
+                    "n14"
+                ]
+            }
+        ]
+    },
+    "news": [
+        {
+            "id": "n1",
+            "title": "Prefeitura de Itapetininga orienta sobre a soltura de fogos sem estampido",
+            "summary": "A festa de ano novo se aproxima. Para que todos possam celebrar esse momento com conforto e segurança é importante lembrar que o uso de fogos de artifício e rojões com barulho pode causar sérios danos à saúde de pessoas com o Transtorno do…",
+            "url": "https://www.itapetininga.sp.gov.br/noticia/11151/prefeitura-de-itapetininga-orienta-sobre-a-soltura-de-fogos-sem-estampido/",
+            "image": "https://www.itapetininga.sp.gov.br/admin/globalarq/noticia/noticia/651_366/a0b25f70e1064437bbe173ceeaa75031.webp",
+            "sources": [
+                "Prefeitura"
+            ],
+            "time": "20:40"
+        },
+        {
+            "id": "n2",
+            "title": "Soltura de fogos de artifício com barulho é proibida em Itapetininga; veja como denunciar",
+            "summary": "Com a proximidade do Ano Novo, a Prefeitura de Itapetininga (SP) reforça que a soltura de fogos de artifício com barulho é proibida no município. A restrição também vale para rojões com estampido. A medida busca proteger pessoas com…",
+            "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/29/soltura-de-fogos-de-artificio-com-barulho-e-proibida-em-itapetininga-veja-como-denunciar.ghtml",
+            "image": "https://s2-g1.glbimg.com/57WzlOqlwd3q3cNdqB_4wkQ2Ghw=/s.glbimg.com/jo/g1/f/original/2017/04/18/fogos.jpg",
+            "sources": [
+                "g1"
+            ],
+            "time": "20:08"
+        },
+        {
+            "id": "n3",
+            "title": "Dois homens são presos com quase 30 kg de skunk na região de Itapetininga",
+            "summary": "Dois homens foram presos após a Polícia Militar apreender 29,460 quilos de skunk durante uma abordagem do Tático Ostensivo Rodoviário (TOR), na terça-feira, 29 de dezembro, em Porangaba (SP), na região de Itapetininga. Segundo a polícia, a…",
+            "url": "https://jornalpanoramico.com.br/noticias/dois-homens-sao-presos-com-quase-30-kg-de-skunk-na-regiao-de-itapetininga/",
+            "image": "https://jornalpanoramico.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-29-at-17.36.571.jpeg",
+            "sources": [
+                "Panorâmico"
+            ],
+            "time": "18:00"
+        },
+        {
+            "id": "n4",
+            "title": "Hospital Regional de Itapetininga destaca balanço de 2026 e desafios",
+            "summary": "Programa de rádio abordou ainda prazo para vacinação de gado, operação nas rodovias e festa de fim de ano.",
+            "url": "https://itapehub.com/programas/jornal-do-meio-dia/2026-12-29/",
+            "image": "https://i.ytimg.com/vi/zMJIkfHGwA8/hqdefault.jpg",
+            "sources": [
+                "Rádio Super Difusora · Jornal do Meio-Dia"
+            ],
+            "time": "14:28"
+        },
+        {
+            "id": "n5",
+            "title": "Atletas de Itapetininga levam histórias de superação e homenagens à São Silvestre",
+            "summary": "No último dia do ano, 31 de dezembro, um grupo de atletas de Itapetininga marcará presença na famosa Corrida Internacional de São Silvestre, realizada na Avenid...",
+            "url": "https://correiodeitapetininga.com.br/noticia/80999/atletas-de-itapetininga-levam-historias-de-superacao-e-homenagens-a-sao-silvestre",
+            "image": "https://correiodeitapetininga.com.br/api/share-image/report/80999?v=Banner_651454b3-a70e-41d8-9ba8-2e0b336f67bc_20261229171103.jpg",
+            "sources": [
+                "Correio"
+            ],
+            "time": "14:05"
+        },
+        {
+            "id": "n6",
+            "title": "Fogos de artifício com estampido são proibidos em Itapetininga; multa pode chegar a R$ 10 mil",
+            "summary": "Com a proximidade das festas de Ano-Novo, a população deve ficar atenta às regras para a soltura de fogos de artifício em Itapetininga. Os artefatos com estampi...",
+            "url": "https://correiodeitapetininga.com.br/noticia/80998/fogos-de-artificio-com-estampido-sao-proibidos-em-itapetininga-multa-pode-chegar-a-r-10-mil",
+            "image": "https://correiodeitapetininga.com.br/api/share-image/report/80998?v=Banner_23bb2ff2-2ba9-432c-a61a-8ea502e7825e_20261229145450.jpg",
+            "sources": [
+                "Correio"
+            ],
+            "time": "14:00"
+        },
+        {
+            "id": "n7",
+            "title": "Mega da Virada 2026 sorteia R$ 1 bilhão na próxima sexta-feira",
+            "summary": "A Mega da Virada 2026, que terá o resultado divulgado em 1° de janeiro de 2027, está com prêmio estimado em R$ 1 bilhão, o maior valor da história das loterias...",
+            "url": "https://correiodeitapetininga.com.br/noticia/80997/mega-da-virada-2026-sorteia-r-1-bilhao-na-proxima-sexta-feira",
+            "image": "https://correiodeitapetininga.com.br/api/share-image/report/80997?v=Banner_f1ede570-1f4c-40c8-8c9d-db74ea85aa27_20261229145331.jpg",
+            "sources": [
+                "Correio"
+            ],
+            "time": "13:00"
+        },
+        {
+            "id": "n8",
+            "title": "Associação Novo Tempo acolhe dezenas de moradores de rua em Itapetininga",
+            "summary": "Projeto social oferece alimentação, abrigo e apoio para a reinserção familiar e no mercado de trabalho de dependentes químicos na cidade.",
+            "url": "https://itapehub.com/programas/telescopio/2026-12-29-associacao-novo-tempo/",
+            "image": "https://i.ytimg.com/vi/pwDRYZ0jPbE/hqdefault.jpg",
+            "sources": [
+                "TV Itapê · Telescópio"
+            ],
+            "time": "12:55"
+        },
+        {
+            "id": "n9",
+            "title": "Nota de falecimento: Kadu Leme",
+            "summary": "José Rosa Leme, conhecido como Kadu, faleceu nesta terça-feira (29), aos 37 anos, em Itapetininga. Filho de José Carlos Leme e Regina Márcia de Oliveira, Kadu era solteiro e não deixa filhos. O velório será realizado no Memorial Antônio…",
+            "url": "https://www.jornaldeitapetininga.com.br/noticias/nota-de-falecimento-kadu-leme",
+            "image": "https://www.jornaldeitapetininga.com.br/arquivos_personalizados/uploads/noticias/fotos/nota-de-falecimento-de-kadu-leme-f6bf28fea4.jpg",
+            "sources": [
+                "Jornal"
+            ],
+            "time": "12:11"
+        },
+        {
+            "id": "n10",
+            "title": "Moradores relatam incêndio há 15 dias em terreno com descarte irregular de lixo em Itapetininga",
+            "summary": "Moradores de Itapetininga relatam que um incêndio em uma área do antigo terreno da Fepasa, cedido à Prefeitura de Itapetininga, nos fundos do Ecoponto Municipal...",
+            "url": "https://correiodeitapetininga.com.br/noticia/80996/moradores-relatam-incendio-ha-15-dias-em-terreno-com-descarte-irregular-de-lixo-em-itapetininga",
+            "image": "https://correiodeitapetininga.com.br/api/share-image/report/80996?v=Banner_d2cf0991-824a-43b7-85d9-c0e55f0e2630_20261229141738.jpg",
+            "sources": [
+                "Correio"
+            ],
+            "time": "11:08"
+        },
+        {
+            "id": "n11",
+            "title": "Sem água há mais de uma semana, moradores de Itapetininga e região relatam prejuízos e cancelam festas",
+            "summary": "Moradores de diversas cidades da região de Itapetininga (SP) relatam problemas no abastecimento de água há mais de uma semana. A situação tem afetado atividades básicas, causado prejuízos e obrigado famílias a recorrerem à compra de água…",
+            "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/29/sem-agua-ha-mais-de-uma-semana-moradores-de-itapetininga-e-regiao-relatam-prejuizos-e-cancelam-festas.ghtml",
+            "image": "https://s2-g1.glbimg.com/ge5Z043iqjOemqMx-jVqiGZoiKY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/u/H/vAavyeRv6AbtIC8q95XA/torneira-sem-agua-2.jpeg",
+            "sources": [
+                "g1"
+            ],
+            "time": "10:50"
+        },
+        {
+            "id": "n12",
+            "title": "Confira os horários de pico nas rodovias da região durante o feriado de Ano Novo",
+            "summary": "A SPVias estima que 649 mil veículos trafeguem pelas rodovias do sudoeste paulista entre os dias 30 de dezembro e 03 de janeiro, durante a Operação Especial de...",
+            "url": "https://correiodeitapetininga.com.br/noticia/80995/confira-os-horarios-de-pico-nas-rodovias-da-regiao-durante-o-feriado-de-ano-novo",
+            "image": "https://correiodeitapetininga.com.br/api/share-image/report/80995?v=Banner_698ae355-9d7b-412f-82df-0f3dab7ecc66_20261229135420.jpg",
+            "sources": [
+                "Correio"
+            ],
+            "time": "10:49"
+        },
+        {
+            "id": "n13",
+            "title": "Designer de moda do interior de SP participa de ensaio com modelo internacional Candice Swanepoel: 'Cada detalhe importa'",
+            "summary": "Para Liliane Konno, 30 anos, de Itapetininga (SP), esse cenário, que antes fazia parte apenas das telas, se tornou realidade profissional. Morando em Nova York, ela participou dos bastidores de uma produção internacional que contou com a…",
+            "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/29/designer-de-moda-do-interior-de-sp-participa-de-ensaio-com-modelo-internacional-candice-swanepoel-cada-detalhe-importa.ghtml",
+            "image": "https://s2-g1.glbimg.com/H6HzGSSf-w9zP2yOEELEsP_a-k0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/g/c/2BHPlkS0qbwwJjDuXJyA/whatsapp-image-2026-12-28-at-12.47.03.jpeg",
+            "sources": [
+                "g1"
+            ],
+            "time": "07:06"
+        },
+        {
+            "id": "n14",
+            "title": "Previsão do tempo hoje para Itapetininga (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+            "summary": "A previsão do tempo para esta terça-feira (29) para Itapetininga (SP) é de sol com muitas nuvens e períodos de céu nublado. Noite com pancadas de chuva. As máximas são de 34°C e as mínimas de 21°C. Clique aqui para ver a previsão em todo o…",
+            "url": "https://g1.globo.com/sp/itapetininga-regiao/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-itapetininga-sp-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
+            "image": "https://s2-g1.glbimg.com/woX75OYYqdeTB_Kjsa8rmp_0pso=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/S/x/3Tri5BS9aaBRqmN6yswA/previsao-tempo-itapetininga-2026-12-29-image-today.jpeg",
+            "sources": [
+                "g1"
+            ],
+            "time": "01:59"
+        }
+    ],
+    "written_by": "gemini:gemini-3.5-flash-lite",
+    "written_at": "2026-12-30T03:43:03-03:00"
+}

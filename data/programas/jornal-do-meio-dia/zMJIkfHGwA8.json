@@ -6,6 +6,93 @@
     "date": "2026-12-29",
     "seconds": 8925,
     "found_at": "2026-12-29T15:04:21-03:00",
-    "attempts": 0,
-    "error": "gemini-3.5-flash-lite agentic: HTTP 503: gemini-3.5-flash-lite is currently experiencing high demand, spikes in demand are usually temporary. Please try again later. | gemini-3.5-flash-lite static: HTTP 400: The YouTube video cannot be processed: no supported video format is available for it."
+    "attempts": 1,
+    "article": {
+        "titulo": "Hospital Regional de Itapetininga destaca balanço de 2026 e desafios",
+        "linha_fina": "Programa de rádio abordou ainda prazo para vacinação de gado, operação nas rodovias e festa de fim de ano.",
+        "lide": "No programa de terça-feira (29), o Jornal do Meio-Dia, da Rádio Super Difusora, abordou o balanço de 2026 do Hospital Regional de Itapetininga (H-Lobe). A edição também destacou prazos para vacinação contra brucelose, trânsito nas rodovias e eventos de fim de ano na cidade.",
+        "blocos": [
+            {
+                "intertitulo": "Balanço do Hospital",
+                "paragrafos": [
+                    "O administrador do Hospital Regional afirmou que o balanço de 2026 da unidade foi positivo, com investimentos contínuos da diretoria na estrutura e expansão do quadro de funcionários de 630 para 911 colaboradores. Ele destacou a entrega do novo centro cirúrgico com seis salas, ampliando a capacidade de atendimento a pacientes de Itapetininga e região.",
+                    "Apesar dos investimentos, a unidade enfrentou episódios recorrentes de superlotação em áreas críticas e precisou suspender temporariamente cirurgias eletivas por um curto período para priorizar os casos de urgência e emergência."
+                ]
+            },
+            {
+                "intertitulo": "Vacina de Gado",
+                "paragrafos": [
+                    "Produtores rurais de Itapetininga têm até esta quinta-feira para realizar a vacinação de vacas e búfalas com idade entre 3 e 8 meses contra a brucelose, referente ao segundo semestre. A aplicação em dose única é obrigatória e previne prejuízos como abortamentos no rebanho.",
+                    "Após a imunização, o produtor deve efetuar a declaração obrigatória no escritório de defesa agropecuária do estado."
+                ]
+            },
+            {
+                "intertitulo": "Trânsito e Festas",
+                "paragrafos": [
+                    "A concessionária responsável pelas rodovias do sudoeste paulista espera a circulação de 649 mil veículos durante o feriado de ano novo, com operação especial iniciada nesta quarta-feira. A Rodovia Castelo Branco deve concentrar o maior fluxo de tráfego.",
+                    "Em Itapetininga, a festa de fim de ano na Vila Rio Branco segue com programação gratuita e atrações para a população."
+                ]
+            }
+        ],
+        "fechamento": "A programação na Vila Rio Branco tem entrada gratuita. Informações detalhadas sobre serviços constam no vídeo nos momentos indicados.",
+        "participantes": [
+            {
+                "nome": "",
+                "papel": "apresentadora"
+            },
+            {
+                "nome": "",
+                "papel": "administrador do hospital"
+            },
+            {
+                "nome": "",
+                "papel": "coordenador de comunicação da prova"
+            },
+            {
+                "nome": "",
+                "papel": "médico cardiologista"
+            },
+            {
+                "nome": "",
+                "papel": "médico infectologista"
+            }
+        ],
+        "momentos": [
+            {
+                "inicio": "06:11",
+                "segundos": 371,
+                "assunto": "Balanço e superlotação do Hospital Regional"
+            },
+            {
+                "inicio": "26:00",
+                "segundos": 1560,
+                "assunto": "Antecipação da São Silvestre devido ao calor"
+            },
+            {
+                "inicio": "37:45",
+                "segundos": 2265,
+                "assunto": "Prazo para vacinação de gado contra brucelose"
+            },
+            {
+                "inicio": "39:20",
+                "segundos": 2360,
+                "assunto": "Operação especial de fim de ano nas rodovias"
+            },
+            {
+                "inicio": "42:58",
+                "segundos": 2578,
+                "assunto": "Festa de fim de ano na Vila Rio Branco"
+            },
+            {
+                "inicio": "53:19",
+                "segundos": 3199,
+                "assunto": "Aumento de casos de Covid-19 e alerta para viagens"
+            }
+        ],
+        "omitidos": [
+            "46:40 - Notas de falecimento de pessoas identificadas"
+        ]
+    },
+    "written_by": "gemini:gemini-3.5-flash-lite agentic",
+    "written_at": "2026-12-30T03:41:26-03:00"
 }
