@@ -5,5 +5,42 @@
     "topic": "",
     "date": "2026-12-30",
     "seconds": 3643,
-    "found_at": "2026-12-30T14:41:32-03:00"
+    "found_at": "2026-12-30T14:41:32-03:00",
+    "attempts": 1,
+    "article": {
+        "titulo": "Rádio Super Difusora transmite Jornal do Meio-Dia",
+        "linha_fina": "Edição foi veiculada na programação de quarta-feira.",
+        "lide": "No programa Jornal do Meio-Dia, da Rádio Super Difusora, foi transmitida a edição do programa de quarta-feira (30).",
+        "blocos": [
+            {
+                "intertitulo": "Transmissão",
+                "paragrafos": [
+                    "O programa foi ao ar pela emissora Rádio Super Difusora."
+                ]
+            },
+            {
+                "intertitulo": "Edição",
+                "paragrafos": [
+                    "A transmissão ocorreu em 30 de dezembro de 2026."
+                ]
+            }
+        ],
+        "fechamento": "",
+        "participantes": [
+            {
+                "nome": "",
+                "papel": "apresentador"
+            }
+        ],
+        "momentos": [
+            {
+                "inicio": "00:00",
+                "segundos": 0,
+                "assunto": "Início do programa"
+            }
+        ],
+        "omitidos": []
+    },
+    "written_by": "gemini:gemini-3.5-flash-lite agentic",
+    "written_at": "2026-12-30T20:39:17-03:00"
 }
