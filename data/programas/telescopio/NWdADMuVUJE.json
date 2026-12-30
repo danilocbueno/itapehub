@@ -1,0 +1,92 @@
+{
+    "program": "telescopio",
+    "video": "NWdADMuVUJE",
+    "title": "Telescópio - 30/12/2026 - (IASI: produto alimentício fabricado em Itapetininga)",
+    "topic": "(IASI: produto alimentício fabricado em Itapetininga)",
+    "date": "2026-12-30",
+    "seconds": 3430,
+    "found_at": "2026-12-30T14:41:32-03:00",
+    "attempts": 1,
+    "article": {
+        "titulo": "Bebida vegetal à base de soja fabricada em Itapetininga ganha destaque",
+        "linha_fina": "Engenheira de alimentos e nutricionista detalham os benefícios, tabela nutricional e versatilidade da Iasi no programa Telescópio.",
+        "lide": "No programa de quarta-feira (30) do Telescópio, da TV Itapê, o apresentador recebeu a engenheira de alimentos Beatriz Ziglio e a nutricionista Maria de Lurdes Aparecida. As convidadas apresentaram a Iasi, uma bebida vegetal à base de soja produzida em Itapetininga. O produto destaca-se pelo alto teor proteico e por ser uma alternativa sem lactose para o consumo diário.",
+        "blocos": [
+            {
+                "intertitulo": "Produção local",
+                "paragrafos": [
+                    "Durante a entrevista ao programa Telescópio, da TV Itapê, a engenheira de alimentos Beatriz Ziglio explicou que a Iasi é uma bebida 100% produzida em Itapetininga, na região do Vale San Fernando, próximo ao Espane.",
+                    "Segundo a profissional, a escolha da soja como base visa valorizar a produção regional e oferecer uma opção de alta qualidade no mercado."
+                ]
+            },
+            {
+                "intertitulo": "Benefícios nutricionais",
+                "paragrafos": [
+                    "A nutricionista Maria de Lurdes Aparecida destacou que cada embalagem de 900 ml da bebida oferece 45 gramas de proteína de soja completa, contendo os nove aminoácidos essenciais. O produto também se destaca por ser zero lactose, não conter açúcares adicionados e apresentar baixo teor de gorduras saturadas.",
+                    "As convidadas explicaram que a bebida pode ser consumida pura, em cafés, vitaminas, com frutas e cereais, ou até mesmo no preparo de receitas quentes e frias. Após aberta, o produto deve ser mantido refrigerado e consumido em até três dias, devido ao processo de pasteurização que preserva os nutrientes."
+                ]
+            },
+            {
+                "intertitulo": "Pontos de venda e futuro",
+                "paragrafos": [
+                    "Atualmente, a Iasi pode ser encontrada em diversos pontos de Itapetininga, como o MS Supermercados, Empório Alberti, Tenda do Pomar, Padaria Vila do Vino e One Emporium, com preços que variam entre R$ 16 e R$ 20. Para o ano de 2027, a empresa planeja o lançamento de novos sabores, como açaí e chocolate, além de embalagens menores para consumo individual."
+                ]
+            }
+        ],
+        "fechamento": "O produto está disponível em supermercados e empórios locais, oferecendo uma alternativa nutritiva para intolerantes à lactose, vegetarianos e praticantes de atividades físicas.",
+        "participantes": [
+            {
+                "nome": "Beatriz Ziglio",
+                "papel": "engenheira de alimentos"
+            },
+            {
+                "nome": "Maria de Lurdes Aparecida",
+                "papel": "nutricionista esportiva e saúde da mulher"
+            },
+            {
+                "nome": "",
+                "papel": "apresentador"
+            }
+        ],
+        "momentos": [
+            {
+                "inicio": "00:15",
+                "segundos": 15,
+                "assunto": "Abertura do programa Telescópio"
+            },
+            {
+                "inicio": "19:40",
+                "segundos": 1180,
+                "assunto": "Origem da marca Iasi em Itapetininga"
+            },
+            {
+                "inicio": "21:14",
+                "segundos": 1274,
+                "assunto": "Propriedades nutricionais e teores proteicos"
+            },
+            {
+                "inicio": "32:51",
+                "segundos": 1971,
+                "assunto": "Cuidados de conservação e validade após aberto"
+            },
+            {
+                "inicio": "40:40",
+                "segundos": 2440,
+                "assunto": "Sugestões de consumo com receitas e frutas"
+            },
+            {
+                "inicio": "46:08",
+                "segundos": 2768,
+                "assunto": "Pontos de venda e preços na cidade"
+            },
+            {
+                "inicio": "49:48",
+                "segundos": 2988,
+                "assunto": "Planos de expansão e novos sabores para 2027"
+            }
+        ],
+        "omitidos": []
+    },
+    "written_by": "gemini:gemini-3.5-flash-lite static",
+    "written_at": "2026-12-30T14:41:32-03:00"
+}
