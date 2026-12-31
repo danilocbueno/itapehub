@@ -1,0 +1,75 @@
+{
+    "program": "telescopio",
+    "video": "qQ5zABNfYFM",
+    "title": "Telescópio - 31/12/2026 - (O ano da Casa Kennedy e da Acadêmia de Letras de Itapetininga)",
+    "topic": "(O ano da Casa Kennedy e da Acadêmia de Letras de Itapetininga)",
+    "date": "2026-12-31",
+    "seconds": 3168,
+    "found_at": "2026-12-31T14:55:27-03:00",
+    "attempts": 1,
+    "article": {
+        "titulo": "Casa Kennedy e Academia de Letras detalham balanço cultural em Itapetininga",
+        "linha_fina": "Representantes das instituições destacaram exposições, cursos e eventos realizados no município ao longo de 2026 durante o programa.",
+        "lide": "No programa Telescópio, da TV Itapê, transmitido no programa de quinta-feira (31), representantes da Casa Kennedy e da Academia Itapetiningana de Letras apresentaram um balanço das atividades culturais realizadas no município em 2026. A presidente Walkiria Paunovic e o presidente Dr. Jorge Paunovic detalharam exposições, cursos e eventos que marcaram o ano das instituições.",
+        "blocos": [
+            {
+                "intertitulo": "Balanço Anual",
+                "paragrafos": [
+                    "No programa de quinta-feira (31), a presidente da Casa Kennedy, Walkiria Paunovic, e o presidente da Academia Itapetiningana de Letras, Dr. Jorge Paunovic, participaram da atração para destacar a intensa programação cultural promovida em Itapetininga ao longo de 2026. Segundo Walkiria, o espaço acolheu diversos projetos, exposições e cursos gratuitos voltados para a comunidade.",
+                    "Dr. Jorge Paunovic ressaltou a importância da valorização da cultura e da língua pátria, mencionando o incentivo à escrita para crianças e jovens e a parceria contínua com escritores da região."
+                ]
+            },
+            {
+                "intertitulo": "Eventos e Doações",
+                "paragrafos": [
+                    "Entre os destaques do ano mencionados no programa estão exposições como a dedicada a Frida Kahlo, por Auxiliadora Farias, e o centenário de Maria Prestes de Albuquerque Ferreira, promovido pela Academia de Letras. Também foram lembrados festivais literários e musicais, além do Festival de Rock de Garagem.",
+                    "Durante a atração, os dirigentes destacaram doações e parcerias, incluindo um piano doado pela médica Maria Helena Machado Brisotti para as atividades do centro cultural."
+                ]
+            }
+        ],
+        "fechamento": "As informações completas sobre os cursos e eventos das instituições estão disponíveis nos materiais exibidos durante o programa.",
+        "participantes": [
+            {
+                "nome": "Fábio Miranda",
+                "papel": "apresentador voluntário"
+            },
+            {
+                "nome": "Walkiria Paunovic",
+                "papel": "presidente da Casa Kennedy"
+            },
+            {
+                "nome": "Dr. Jorge Paunovic",
+                "papel": "presidente da Academia Itapetiningana de Letras"
+            },
+            {
+                "nome": "Juliana Paunovic",
+                "papel": "assistente da Casa Kennedy"
+            }
+        ],
+        "momentos": [
+            {
+                "inicio": "01:32",
+                "segundos": 92,
+                "assunto": "Balanço das atividades da Casa Kennedy em 2026"
+            },
+            {
+                "inicio": "09:30",
+                "segundos": 570,
+                "assunto": "Atuação da Academia Itapetiningana de Letras"
+            },
+            {
+                "inicio": "25:32",
+                "segundos": 1532,
+                "assunto": "Exposições e eventos culturais realizados"
+            },
+            {
+                "inicio": "44:13",
+                "segundos": 2653,
+                "assunto": "Doação de piano para o centro cultural"
+            }
+        ],
+        "omitidos": []
+    },
+    "written_by": "gemini:gemini-3.5-flash-lite static",
+    "written_at": "2026-12-31T14:55:27-03:00"
+}
