@@ -1,78 +1,35 @@
 {
-    "fetched_at": "2026-12-30T20:39:03-03:00",
+    "fetched_at": "2026-12-31T03:35:37-03:00",
     "name": "Grupo Cine Itapetininga",
     "url": "https://www.grupocine.com.br/itapetininga/programacao",
     "days": [
         {
-            "date": "2026-12-30",
+            "date": "2027-01-01",
             "films": [
-                {
-                    "title": "Vingadores: Doutor Destino",
-                    "url": "https://www.grupocine.com.br/filme/15049/vingadores-doutor-destino",
-                    "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/15049_medio.jpg",
-                    "tag": "",
-                    "rating": "14",
-                    "genre": "Aventura, Ação",
-                    "minutes": 165,
-                    "sessions": [
-                        {
-                            "info": "Sala 1 · Dublado · 2D",
-                            "times": []
-                        },
-                        {
-                            "info": "Sala 2 · Dublado · 2D",
-                            "times": []
-                        },
-                        {
-                            "info": "Sala 2 · Dublado · 3D",
-                            "times": []
-                        },
-                        {
-                            "info": "Sala 3 · Legendado · 2D",
-                            "times": [
-                                {
-                                    "time": "20:45",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS92aW5nYWRvcmVzLWRvdXRvci1kZXN0aW5vLWxlZy9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI2LTMwLTEyLzExZjFmZTJlOTU2NTY1MTc4MGU2OWFlOWJiYmM1YTEy"
-                                }
-                            ]
-                        }
-                    ]
-                },
                 {
                     "title": "Angry Birds 3: O Filme",
                     "url": "https://www.grupocine.com.br/filme/16501/angry-birds-3-o-filme",
                     "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16501_medio.jpg",
-                    "tag": "Pré-Estreia",
+                    "tag": "Estreia",
                     "rating": "6",
                     "genre": "Animação",
                     "minutes": 98,
                     "sessions": [
                         {
-                            "info": "Sala 5 · Dublado · 2D · PREMIUM",
-                            "times": []
+                            "info": "Sala 3 · Dublado · 2D",
+                            "times": [
+                                {
+                                    "time": "16:10",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9hbmdyeS1iaXJkcy0zLW8tZmlsbWUtZHViL2dydXBvLWNpbmUtaXRhcGV0aW5pbmdhLzIwMjctMDEtMDEvMTFmMjAzYWY0NWQyMTJhNjgwZTY5YWU5YmJiYzVhMTI"
+                                },
+                                {
+                                    "time": "18:25",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9hbmdyeS1iaXJkcy0zLW8tZmlsbWUtZHViL2dydXBvLWNpbmUtaXRhcGV0aW5pbmdhLzIwMjctMDEtMDEvMTFmMjAzYWY0NWQyMTJlODgwZTY5YWU5YmJiYzVhMTI"
+                                }
+                            ]
                         }
                     ]
                 },
-                {
-                    "title": "Duna - Parte Três",
-                    "url": "https://www.grupocine.com.br/filme/16894/duna-parte-tres",
-                    "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16894_medio.jpg",
-                    "tag": "",
-                    "rating": "14",
-                    "genre": "Ficção-científica, Aventura, Ação",
-                    "minutes": 140,
-                    "sessions": [
-                        {
-                            "info": "Sala 3 · Dublado · 2D",
-                            "times": []
-                        }
-                    ]
-                }
-            ]
-        },
-        {
-            "date": "2027-01-01",
-            "films": [
                 {
                     "title": "Vingadores: Doutor Destino",
                     "url": "https://www.grupocine.com.br/filme/15049/vingadores-doutor-destino",
@@ -116,30 +73,6 @@
                     ]
                 },
                 {
-                    "title": "Angry Birds 3: O Filme",
-                    "url": "https://www.grupocine.com.br/filme/16501/angry-birds-3-o-filme",
-                    "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16501_medio.jpg",
-                    "tag": "Pré-Estreia",
-                    "rating": "6",
-                    "genre": "Animação",
-                    "minutes": 98,
-                    "sessions": [
-                        {
-                            "info": "Sala 3 · Dublado · 2D",
-                            "times": [
-                                {
-                                    "time": "16:10",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9hbmdyeS1iaXJkcy0zLW8tZmlsbWUtZHViL2dydXBvLWNpbmUtaXRhcGV0aW5pbmdhLzIwMjctMDEtMDEvMTFmMjAzYWY0NWQyMTJhNjgwZTY5YWU5YmJiYzVhMTI"
-                                },
-                                {
-                                    "time": "18:25",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9hbmdyeS1iaXJkcy0zLW8tZmlsbWUtZHViL2dydXBvLWNpbmUtaXRhcGV0aW5pbmdhLzIwMjctMDEtMDEvMTFmMjAzYWY0NWQyMTJlODgwZTY5YWU5YmJiYzVhMTI"
-                                }
-                            ]
-                        }
-                    ]
-                },
-                {
                     "title": "Duna - Parte Três",
                     "url": "https://www.grupocine.com.br/filme/16894/duna-parte-tres",
                     "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16894_medio.jpg",
@@ -164,6 +97,34 @@
         {
             "date": "2027-01-02",
             "films": [
+                {
+                    "title": "Angry Birds 3: O Filme",
+                    "url": "https://www.grupocine.com.br/filme/16501/angry-birds-3-o-filme",
+                    "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16501_medio.jpg",
+                    "tag": "Estreia",
+                    "rating": "6",
+                    "genre": "Animação",
+                    "minutes": 98,
+                    "sessions": [
+                        {
+                            "info": "Sala 3 · Dublado · 2D",
+                            "times": [
+                                {
+                                    "time": "11:00",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9hbmdyeS1iaXJkcy0zLW8tZmlsbWUtZHViLXNlc3Nhby1henVsL2dydXBvLWNpbmUtaXRhcGV0aW5pbmdhLzIwMjctMDItMDEvMTFmMjAzYWY0NWQyMTMzODgwZTY5YWU5YmJiYzVhMTI"
+                                },
+                                {
+                                    "time": "16:30",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9hbmdyeS1iaXJkcy0zLW8tZmlsbWUtZHViL2dydXBvLWNpbmUtaXRhcGV0aW5pbmdhLzIwMjctMDItMDEvMTFmMjAzYWY0NWQyMTM2YTgwZTY5YWU5YmJiYzVhMTI"
+                                },
+                                {
+                                    "time": "18:35",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9hbmdyeS1iaXJkcy0zLW8tZmlsbWUtZHViL2dydXBvLWNpbmUtaXRhcGV0aW5pbmdhLzIwMjctMDItMDEvMTFmMjAzYWY0NWQyMTM5ODgwZTY5YWU5YmJiYzVhMTI"
+                                }
+                            ]
+                        }
+                    ]
+                },
                 {
                     "title": "Vingadores: Doutor Destino",
                     "url": "https://www.grupocine.com.br/filme/15049/vingadores-doutor-destino",
@@ -224,34 +185,6 @@
                     ]
                 },
                 {
-                    "title": "Angry Birds 3: O Filme",
-                    "url": "https://www.grupocine.com.br/filme/16501/angry-birds-3-o-filme",
-                    "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16501_medio.jpg",
-                    "tag": "Pré-Estreia",
-                    "rating": "6",
-                    "genre": "Animação",
-                    "minutes": 98,
-                    "sessions": [
-                        {
-                            "info": "Sala 3 · Dublado · 2D",
-                            "times": [
-                                {
-                                    "time": "11:00",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9hbmdyeS1iaXJkcy0zLW8tZmlsbWUtZHViLXNlc3Nhby1henVsL2dydXBvLWNpbmUtaXRhcGV0aW5pbmdhLzIwMjctMDItMDEvMTFmMjAzYWY0NWQyMTMzODgwZTY5YWU5YmJiYzVhMTI"
-                                },
-                                {
-                                    "time": "16:30",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9hbmdyeS1iaXJkcy0zLW8tZmlsbWUtZHViL2dydXBvLWNpbmUtaXRhcGV0aW5pbmdhLzIwMjctMDItMDEvMTFmMjAzYWY0NWQyMTM2YTgwZTY5YWU5YmJiYzVhMTI"
-                                },
-                                {
-                                    "time": "18:35",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9hbmdyeS1iaXJkcy0zLW8tZmlsbWUtZHViL2dydXBvLWNpbmUtaXRhcGV0aW5pbmdhLzIwMjctMDItMDEvMTFmMjAzYWY0NWQyMTM5ODgwZTY5YWU5YmJiYzVhMTI"
-                                }
-                            ]
-                        }
-                    ]
-                },
-                {
                     "title": "Duna - Parte Três",
                     "url": "https://www.grupocine.com.br/filme/16894/duna-parte-tres",
                     "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16894_medio.jpg",
@@ -276,6 +209,30 @@
         {
             "date": "2027-01-03",
             "films": [
+                {
+                    "title": "Angry Birds 3: O Filme",
+                    "url": "https://www.grupocine.com.br/filme/16501/angry-birds-3-o-filme",
+                    "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16501_medio.jpg",
+                    "tag": "Estreia",
+                    "rating": "6",
+                    "genre": "Animação",
+                    "minutes": 98,
+                    "sessions": [
+                        {
+                            "info": "Sala 3 · Dublado · 2D",
+                            "times": [
+                                {
+                                    "time": "16:30",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9hbmdyeS1iaXJkcy0zLW8tZmlsbWUtZHViL2dydXBvLWNpbmUtaXRhcGV0aW5pbmdhLzIwMjctMDMtMDEvMTFmMjAzYWY0NWQyMTNmZTgwZTY5YWU5YmJiYzVhMTI"
+                                },
+                                {
+                                    "time": "18:35",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9hbmdyeS1iaXJkcy0zLW8tZmlsbWUtZHViL2dydXBvLWNpbmUtaXRhcGV0aW5pbmdhLzIwMjctMDMtMDEvMTFmMjAzYWY0NWQyMTQyYzgwZTY5YWU5YmJiYzVhMTI"
+                                }
+                            ]
+                        }
+                    ]
+                },
                 {
                     "title": "Vingadores: Doutor Destino",
                     "url": "https://www.grupocine.com.br/filme/15049/vingadores-doutor-destino",
@@ -336,30 +293,6 @@
                     ]
                 },
                 {
-                    "title": "Angry Birds 3: O Filme",
-                    "url": "https://www.grupocine.com.br/filme/16501/angry-birds-3-o-filme",
-                    "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16501_medio.jpg",
-                    "tag": "Pré-Estreia",
-                    "rating": "6",
-                    "genre": "Animação",
-                    "minutes": 98,
-                    "sessions": [
-                        {
-                            "info": "Sala 3 · Dublado · 2D",
-                            "times": [
-                                {
-                                    "time": "16:30",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9hbmdyeS1iaXJkcy0zLW8tZmlsbWUtZHViL2dydXBvLWNpbmUtaXRhcGV0aW5pbmdhLzIwMjctMDMtMDEvMTFmMjAzYWY0NWQyMTNmZTgwZTY5YWU5YmJiYzVhMTI"
-                                },
-                                {
-                                    "time": "18:35",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9hbmdyeS1iaXJkcy0zLW8tZmlsbWUtZHViL2dydXBvLWNpbmUtaXRhcGV0aW5pbmdhLzIwMjctMDMtMDEvMTFmMjAzYWY0NWQyMTQyYzgwZTY5YWU5YmJiYzVhMTI"
-                                }
-                            ]
-                        }
-                    ]
-                },
-                {
                     "title": "Duna - Parte Três",
                     "url": "https://www.grupocine.com.br/filme/16894/duna-parte-tres",
                     "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16894_medio.jpg",
@@ -384,6 +317,34 @@
         {
             "date": "2027-01-04",
             "films": [
+                {
+                    "title": "Angry Birds 3: O Filme",
+                    "url": "https://www.grupocine.com.br/filme/16501/angry-birds-3-o-filme",
+                    "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16501_medio.jpg",
+                    "tag": "Estreia",
+                    "rating": "6",
+                    "genre": "Animação",
+                    "minutes": 98,
+                    "sessions": [
+                        {
+                            "info": "Sala 3 · Dublado · 2D",
+                            "times": [
+                                {
+                                    "time": "14:00",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9hbmdyeS1iaXJkcy0zLW8tZmlsbWUtZHViL2dydXBvLWNpbmUtaXRhcGV0aW5pbmdhLzIwMjctMDQtMDEvMTFmMjAzYWY0NWQyMTQ2NDgwZTY5YWU5YmJiYzVhMTI"
+                                },
+                                {
+                                    "time": "16:10",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9hbmdyeS1iaXJkcy0zLW8tZmlsbWUtZHViL2dydXBvLWNpbmUtaXRhcGV0aW5pbmdhLzIwMjctMDQtMDEvMTFmMjAzYWY0NWQyMTRhNjgwZTY5YWU5YmJiYzVhMTI"
+                                },
+                                {
+                                    "time": "18:25",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9hbmdyeS1iaXJkcy0zLW8tZmlsbWUtZHViL2dydXBvLWNpbmUtaXRhcGV0aW5pbmdhLzIwMjctMDQtMDEvMTFmMjAzYWY0NWQyMTRlODgwZTY5YWU5YmJiYzVhMTI"
+                                }
+                            ]
+                        }
+                    ]
+                },
                 {
                     "title": "Vingadores: Doutor Destino",
                     "url": "https://www.grupocine.com.br/filme/15049/vingadores-doutor-destino",
@@ -435,34 +396,6 @@
                     ]
                 },
                 {
-                    "title": "Angry Birds 3: O Filme",
-                    "url": "https://www.grupocine.com.br/filme/16501/angry-birds-3-o-filme",
-                    "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16501_medio.jpg",
-                    "tag": "Pré-Estreia",
-                    "rating": "6",
-                    "genre": "Animação",
-                    "minutes": 98,
-                    "sessions": [
-                        {
-                            "info": "Sala 3 · Dublado · 2D",
-                            "times": [
-                                {
-                                    "time": "14:00",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9hbmdyeS1iaXJkcy0zLW8tZmlsbWUtZHViL2dydXBvLWNpbmUtaXRhcGV0aW5pbmdhLzIwMjctMDQtMDEvMTFmMjAzYWY0NWQyMTQ2NDgwZTY5YWU5YmJiYzVhMTI"
-                                },
-                                {
-                                    "time": "16:10",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9hbmdyeS1iaXJkcy0zLW8tZmlsbWUtZHViL2dydXBvLWNpbmUtaXRhcGV0aW5pbmdhLzIwMjctMDQtMDEvMTFmMjAzYWY0NWQyMTRhNjgwZTY5YWU5YmJiYzVhMTI"
-                                },
-                                {
-                                    "time": "18:25",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9hbmdyeS1iaXJkcy0zLW8tZmlsbWUtZHViL2dydXBvLWNpbmUtaXRhcGV0aW5pbmdhLzIwMjctMDQtMDEvMTFmMjAzYWY0NWQyMTRlODgwZTY5YWU5YmJiYzVhMTI"
-                                }
-                            ]
-                        }
-                    ]
-                },
-                {
                     "title": "Duna - Parte Três",
                     "url": "https://www.grupocine.com.br/filme/16894/duna-parte-tres",
                     "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16894_medio.jpg",
@@ -487,6 +420,34 @@
         {
             "date": "2027-01-05",
             "films": [
+                {
+                    "title": "Angry Birds 3: O Filme",
+                    "url": "https://www.grupocine.com.br/filme/16501/angry-birds-3-o-filme",
+                    "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16501_medio.jpg",
+                    "tag": "Estreia",
+                    "rating": "6",
+                    "genre": "Animação",
+                    "minutes": 98,
+                    "sessions": [
+                        {
+                            "info": "Sala 3 · Dublado · 2D",
+                            "times": [
+                                {
+                                    "time": "14:00",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9hbmdyeS1iaXJkcy0zLW8tZmlsbWUtZHViL2dydXBvLWNpbmUtaXRhcGV0aW5pbmdhLzIwMjctMDUtMDEvMTFmMjAzYWY0NWQyMTUzODgwZTY5YWU5YmJiYzVhMTI"
+                                },
+                                {
+                                    "time": "16:10",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9hbmdyeS1iaXJkcy0zLW8tZmlsbWUtZHViL2dydXBvLWNpbmUtaXRhcGV0aW5pbmdhLzIwMjctMDUtMDEvMTFmMjAzYWY0NWQyMTU4NDgwZTY5YWU5YmJiYzVhMTI"
+                                },
+                                {
+                                    "time": "18:25",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9hbmdyeS1iaXJkcy0zLW8tZmlsbWUtZHViL2dydXBvLWNpbmUtaXRhcGV0aW5pbmdhLzIwMjctMDUtMDEvMTFmMjAzYWY0NWQyMTVkMDgwZTY5YWU5YmJiYzVhMTI"
+                                }
+                            ]
+                        }
+                    ]
+                },
                 {
                     "title": "Vingadores: Doutor Destino",
                     "url": "https://www.grupocine.com.br/filme/15049/vingadores-doutor-destino",
@@ -538,34 +499,6 @@
                     ]
                 },
                 {
-                    "title": "Angry Birds 3: O Filme",
-                    "url": "https://www.grupocine.com.br/filme/16501/angry-birds-3-o-filme",
-                    "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16501_medio.jpg",
-                    "tag": "Pré-Estreia",
-                    "rating": "6",
-                    "genre": "Animação",
-                    "minutes": 98,
-                    "sessions": [
-                        {
-                            "info": "Sala 3 · Dublado · 2D",
-                            "times": [
-                                {
-                                    "time": "14:00",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9hbmdyeS1iaXJkcy0zLW8tZmlsbWUtZHViL2dydXBvLWNpbmUtaXRhcGV0aW5pbmdhLzIwMjctMDUtMDEvMTFmMjAzYWY0NWQyMTUzODgwZTY5YWU5YmJiYzVhMTI"
-                                },
-                                {
-                                    "time": "16:10",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9hbmdyeS1iaXJkcy0zLW8tZmlsbWUtZHViL2dydXBvLWNpbmUtaXRhcGV0aW5pbmdhLzIwMjctMDUtMDEvMTFmMjAzYWY0NWQyMTU4NDgwZTY5YWU5YmJiYzVhMTI"
-                                },
-                                {
-                                    "time": "18:25",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9hbmdyeS1iaXJkcy0zLW8tZmlsbWUtZHViL2dydXBvLWNpbmUtaXRhcGV0aW5pbmdhLzIwMjctMDUtMDEvMTFmMjAzYWY0NWQyMTVkMDgwZTY5YWU5YmJiYzVhMTI"
-                                }
-                            ]
-                        }
-                    ]
-                },
-                {
                     "title": "Duna - Parte Três",
                     "url": "https://www.grupocine.com.br/filme/16894/duna-parte-tres",
                     "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16894_medio.jpg",
@@ -590,6 +523,34 @@
         {
             "date": "2027-01-06",
             "films": [
+                {
+                    "title": "Angry Birds 3: O Filme",
+                    "url": "https://www.grupocine.com.br/filme/16501/angry-birds-3-o-filme",
+                    "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16501_medio.jpg",
+                    "tag": "Estreia",
+                    "rating": "6",
+                    "genre": "Animação",
+                    "minutes": 98,
+                    "sessions": [
+                        {
+                            "info": "Sala 3 · Dublado · 2D",
+                            "times": [
+                                {
+                                    "time": "14:00",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9hbmdyeS1iaXJkcy0zLW8tZmlsbWUtZHViL2dydXBvLWNpbmUtaXRhcGV0aW5pbmdhLzIwMjctMDYtMDEvMTFmMjAzYWY0NWQyMTYyYzgwZTY5YWU5YmJiYzVhMTI"
+                                },
+                                {
+                                    "time": "16:10",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9hbmdyeS1iaXJkcy0zLW8tZmlsbWUtZHViL2dydXBvLWNpbmUtaXRhcGV0aW5pbmdhLzIwMjctMDYtMDEvMTFmMjAzYWY0NWQyMTY2ZTgwZTY5YWU5YmJiYzVhMTI"
+                                },
+                                {
+                                    "time": "18:25",
+                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9hbmdyeS1iaXJkcy0zLW8tZmlsbWUtZHViL2dydXBvLWNpbmUtaXRhcGV0aW5pbmdhLzIwMjctMDYtMDEvMTFmMjAzYWY0NWQyMTZiMDgwZTY5YWU5YmJiYzVhMTI"
+                                }
+                            ]
+                        }
+                    ]
+                },
                 {
                     "title": "Vingadores: Doutor Destino",
                     "url": "https://www.grupocine.com.br/filme/15049/vingadores-doutor-destino",
@@ -635,34 +596,6 @@
                                 {
                                     "time": "21:00",
                                     "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS92aW5nYWRvcmVzLWRvdXRvci1kZXN0aW5vLWR1Yi9ncnVwby1jaW5lLWl0YXBldGluaW5nYS8yMDI3LTA2LTAxLzExZjIwM2FmNDVkMjE2ZTY4MGU2OWFlOWJiYmM1YTEy"
-                                }
-                            ]
-                        }
-                    ]
-                },
-                {
-                    "title": "Angry Birds 3: O Filme",
-                    "url": "https://www.grupocine.com.br/filme/16501/angry-birds-3-o-filme",
-                    "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16501_medio.jpg",
-                    "tag": "Pré-Estreia",
-                    "rating": "6",
-                    "genre": "Animação",
-                    "minutes": 98,
-                    "sessions": [
-                        {
-                            "info": "Sala 3 · Dublado · 2D",
-                            "times": [
-                                {
-                                    "time": "14:00",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9hbmdyeS1iaXJkcy0zLW8tZmlsbWUtZHViL2dydXBvLWNpbmUtaXRhcGV0aW5pbmdhLzIwMjctMDYtMDEvMTFmMjAzYWY0NWQyMTYyYzgwZTY5YWU5YmJiYzVhMTI"
-                                },
-                                {
-                                    "time": "16:10",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9hbmdyeS1iaXJkcy0zLW8tZmlsbWUtZHViL2dydXBvLWNpbmUtaXRhcGV0aW5pbmdhLzIwMjctMDYtMDEvMTFmMjAzYWY0NWQyMTY2ZTgwZTY5YWU5YmJiYzVhMTI"
-                                },
-                                {
-                                    "time": "18:25",
-                                    "url": "https://www.grupocine.com.br/venda/aHR0cHM6Ly93d3cudmVsb3h0aWNrZXRzLmNvbS9QYXJjZWlyby9QLUdSVVBPQ0lORS9pbmdyZXNzb3MvY2luZW1hL2l0YXBldGluaW5nYS9hbmdyeS1iaXJkcy0zLW8tZmlsbWUtZHViL2dydXBvLWNpbmUtaXRhcGV0aW5pbmdhLzIwMjctMDYtMDEvMTFmMjAzYWY0NWQyMTZiMDgwZTY5YWU5YmJiYzVhMTI"
                                 }
                             ]
                         }

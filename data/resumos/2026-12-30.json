@@ -1,0 +1,171 @@
+{
+    "date": "2026-12-30",
+    "attempts": 1,
+    "kind": "ia",
+    "article": {
+        "titulo": "Operação apreende fogos barulhentos e bairros registram falta de água em Itapetininga",
+        "linha_fina": "Novos pedágios entram em operação na região e Prefeitura prevê corte de árvores em escolas municipais nesta quarta-feira (30).",
+        "lide": "Uma operação apreendeu uma grande quantidade de fogos de artifício com estampido nesta quarta-feira (30) em Itapetininga. Moradores de 40 bairros também registraram problemas com falta de água e baixa pressão. Além disso, novos pedágios começam a cobrar tarifas em rodovias da região.",
+        "blocos": [
+            {
+                "intertitulo": "Segurança e Fiscalização",
+                "paragrafos": [
+                    "Uma operação apreendeu uma grande quantidade de fogos de artifício com estampido em Itapetininga. A legislação estadual proíbe a venda e o armazenamento de artefatos que provocam barulho intenso."
+                ],
+                "noticias": [
+                    "n1"
+                ]
+            },
+            {
+                "intertitulo": "Água e Serviços",
+                "paragrafos": [
+                    "Moradores de 40 regiões de Itapetininga relataram falta de água, baixa pressão e água barrenta, com interrupções que ultrapassaram 60 horas durante a semana do Natal.",
+                    "Seis novos pontos de pedágio eletrônico nas rodovias SP-250 e SP-079 começam a cobrar tarifas nesta semana. Os serviços essenciais seguem funcionando nos feriados de fim de ano."
+                ],
+                "noticias": [
+                    "n2",
+                    "n9",
+                    "n8"
+                ]
+            },
+            {
+                "intertitulo": "Prefeitura e Clima",
+                "paragrafos": [
+                    "A Prefeitura de Itapetininga abriu um edital para contratar uma empresa para realizar o corte e a remoção de até 550 árvores em escolas e outros prédios vinculados.",
+                    "A previsão do tempo aponta dia de sol com algumas nuvens e névoa ao amanhecer, com temperaturas variando entre 22°C e 33°C."
+                ],
+                "noticias": [
+                    "n3",
+                    "n11"
+                ]
+            }
+        ]
+    },
+    "news": [
+        {
+            "id": "n1",
+            "title": "Operação apreende grande quantidade de fogos com estampido em Itapetininga",
+            "summary": "Legislação estadual proíbe a venda e o armazenamento de artefatos que provocam barulho intenso",
+            "url": "https://www.tvsmais.com.br/operacao-apreende-grande-quantidade-de-fogos-com-estampido-em-itapetininga/",
+            "image": "https://www.tvsmais.com.br/wp-content/uploads/2026/12/TVS-SBT-NOTICIAS-59.png",
+            "sources": [
+                "TVS+",
+                "Correio",
+                "g1"
+            ],
+            "time": "11:44"
+        },
+        {
+            "id": "n2",
+            "title": "Falta de água, baixa pressão e água barrenta geram reclamações em 40 bairros de Itapetininga",
+            "summary": "Moradores de 40 regiões de Itapetininga ficaram dias sem água, com interrupções no abastecimento que ultrapassaram 60 horas durante a semana do Natal. Após a re...",
+            "url": "https://correiodeitapetininga.com.br/noticia/81005/falta-de-agua-baixa-pressao-e-agua-barrenta-geram-reclamacoes-em-40-bairros-de-itapetininga",
+            "image": "https://correiodeitapetininga.com.br/api/share-image/report/81005?v=Banner_d06fc28e-f4fb-4518-8cb7-d8deafe8970c_20261230171804.jpg",
+            "sources": [
+                "Correio"
+            ],
+            "time": "14:38"
+        },
+        {
+            "id": "n3",
+            "title": "Prefeitura de Itapetininga prevê corte de até 550 árvores em escolas municipais",
+            "summary": "A Prefeitura de Itapetininga abriu um edital para contratar uma empresa para realizar corte e a remoção de até 550 árvores em escolas e outros prédios vinculado...",
+            "url": "https://correiodeitapetininga.com.br/noticia/81003/prefeitura-de-itapetininga-preve-corte-de-ate-550-arvores-em-escolas-municipais",
+            "image": "https://correiodeitapetininga.com.br/api/share-image/report/81003?v=Banner_dcd7a4e2-2786-4a32-8755-4e2cf7b9f4b0_20261230153021.jpg",
+            "sources": [
+                "Correio"
+            ],
+            "time": "14:10"
+        },
+        {
+            "id": "n4",
+            "title": "Rádio Super Difusora transmite Jornal do Meio-Dia",
+            "summary": "Edição foi veiculada na programação de quarta-feira.",
+            "url": "https://itapehub.com/programas/jornal-do-meio-dia/2026-12-30/",
+            "image": "https://i.ytimg.com/vi/zykyYV_Dpjk/hqdefault.jpg",
+            "sources": [
+                "Rádio Super Difusora · Jornal do Meio-Dia"
+            ],
+            "time": "13:00"
+        },
+        {
+            "id": "n5",
+            "title": "Bebida vegetal à base de soja fabricada em Itapetininga ganha destaque",
+            "summary": "Engenheira de alimentos e nutricionista detalham os benefícios, tabela nutricional e versatilidade da Iasi no programa Telescópio.",
+            "url": "https://itapehub.com/programas/telescopio/2026-12-30-iasi-produto-alimenticio-fabricado-em-itapetininga/",
+            "image": "https://i.ytimg.com/vi/NWdADMuVUJE/hqdefault.jpg",
+            "sources": [
+                "TV Itapê · Telescópio"
+            ],
+            "time": "12:57"
+        },
+        {
+            "id": "n6",
+            "title": "Relembre os principais acontecimentos que marcaram Itapetininga em 2026",
+            "summary": "O ano de 2026 foi marcado por acontecimentos em diversas áreas de Itapetininga, como saúde, educação, segurança pública, política e infraestrutura. O Jornal Cor...",
+            "url": "https://correiodeitapetininga.com.br/noticia/81001/relembre-os-principais-acontecimentos-que-marcaram-itapetininga-em-2026",
+            "image": "https://correiodeitapetininga.com.br/api/share-image/report/81001?v=Banner_23680b2b-156e-4517-a965-04e2e730e6b7_20261230145715.jpg",
+            "sources": [
+                "Correio"
+            ],
+            "time": "12:40"
+        },
+        {
+            "id": "n7",
+            "title": "Nova fábrica de macarrão deverá se instalar na cidade",
+            "summary": "No Correio há 20 anos",
+            "url": "https://correiodeitapetininga.com.br/noticia/81004/nova-fabrica-de-macarrao-devera-se-instalar-na-cidade",
+            "image": "https://correiodeitapetininga.com.br/api/share-image/report/81004?v=Banner_1dd31159-a7bf-4c6f-ad76-acf9196b915a_20261230153342.jpg",
+            "sources": [
+                "Correio"
+            ],
+            "time": "12:32"
+        },
+        {
+            "id": "n8",
+            "title": "Ano Novo: confira o que abre e fecha nos serviços públicos de Sorocaba, Jundiaí e Itapetininga",
+            "summary": "Os serviços essenciais seguem funcionando nas três cidades",
+            "url": "https://www.tvsmais.com.br/ano-novo-confira-o-que-abre-e-fecha-nos-servicos-publicos-de-sorocaba-jundiai-e-itapetininga/",
+            "image": "https://www.tvsmais.com.br/wp-content/uploads/2025/02/confira-os-servicos-que-abrem-e-que-fecham-em-sorocaba-itapetininga-e-jundiai.jpeg",
+            "sources": [
+                "TVS+"
+            ],
+            "time": "10:49"
+        },
+        {
+            "id": "n9",
+            "title": "Novos pedágios começam a cobrar nesta semana em rodovias da região de Itapetininga",
+            "summary": "Seis novos pontos de pedágio eletrônico nas rodovias SP-250 e SP-079 começam a cobrar tarifas na sexta-feira, dia 1º de janeiro de 2027. Os pórticos estão local...",
+            "url": "https://correiodeitapetininga.com.br/noticia/81000/novos-pedagios-comecam-a-cobrar-nesta-semana-em-rodovias-da-regiao-de-itapetininga",
+            "image": "https://correiodeitapetininga.com.br/api/share-image/report/81000?v=Banner_5e82614d-76bc-49bc-a4fd-60a57a86dbbb_20261229175112.jpg",
+            "sources": [
+                "Correio"
+            ],
+            "time": "10:00"
+        },
+        {
+            "id": "n10",
+            "title": "Morador de Itapetininga participa pela 3ª vez da São Silvestre e dá dicas para correr no calor: 'Esquecer relógio e aproveitar a prova'",
+            "summary": "Corredor amador desde 2015, Cláudio conta que encontrou na atividade física uma maneira de lidar com a ansiedade. No início, ele se juntou a outros frequentadores de uma academia da cidade para formar um pequeno grupo de corrida, que…",
+            "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/30/morador-de-itapetininga-participa-pela-3a-vez-da-sao-silvestre-e-da-dicas-para-correr-no-calor-esquecer-relogio-e-aproveitar-a-prova.ghtml",
+            "image": "https://s2-g1.glbimg.com/_ZONe7EnJlUWf35y9HJf9Q0FdS0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/O/0/dnQ4EhQfaBeegloaZb7A/whatsapp-image-2026-12-29-at-15.58.34.jpeg",
+            "sources": [
+                "g1"
+            ],
+            "time": "07:18"
+        },
+        {
+            "id": "n11",
+            "title": "Previsão do tempo hoje para Itapetininga (SP): Dia de sol com algumas nuvens e névoa ao amanhecer; noite de céu limpo",
+            "summary": "A previsão do tempo para esta quarta-feira (30) para Itapetininga (SP) é de dia de sol com algumas nuvens e névoa ao amanhecer. Noite de céu limpo. As máximas são de 33°C e as mínimas de 22°C. Clique aqui para ver a previsão em todo o…",
+            "url": "https://g1.globo.com/sp/itapetininga-regiao/previsao-do-tempo/noticia/2026/12/30/previsao-do-tempo-hoje-para-itapetininga-sp-dia-de-sol-com-algumas-nuvens-e-nevoa-ao-amanhecer-noite-de-ceu-limpo.ghtml",
+            "image": "https://s2-g1.glbimg.com/3olL3phvJ0SBtsxRrnD_Bv88vi8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/9/B/cmskYnRKW8PXirJvIKsw/previsao-tempo-itapetininga-2026-12-30-image-today.jpeg",
+            "sources": [
+                "g1"
+            ],
+            "time": "02:00"
+        }
+    ],
+    "written_by": "gemini:gemini-3.5-flash-lite",
+    "written_at": "2026-12-31T03:36:23-03:00"
+}
