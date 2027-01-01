@@ -1,0 +1,81 @@
+{
+    "program": "telescopio",
+    "video": "2rJ8Labv0TI",
+    "title": "Telescópio - 01/01/2027 - (Jeferson Brun, Prefeito de Itapetininga)",
+    "topic": "(Jeferson Brun, Prefeito de Itapetininga)",
+    "date": "2027-01-01",
+    "seconds": 4360,
+    "found_at": "2027-01-01T15:14:21-03:00",
+    "attempts": 1,
+    "article": {
+        "titulo": "Prefeito Jeferson Brun detalha obras e desafios financeiros para 2027",
+        "linha_fina": "Em entrevista ao programa Telescópio, prefeito aborda impacto das chuvas na infraestrutura, andamento do Hospital Regional e recursos.",
+        "lide": "No programa Telescópio, da TV Itapê, no programa de sexta-feira (1), o prefeito de Itapetininga, Dr. Jeferson Brun, fez um balanço de sua gestão e detalhou os principais desafios da cidade. Na entrevista gravada em seu gabinete, ele destacou os impactos das chuvas intensas nas estradas rurais e na zeladoria, além de projetar investimentos para 2027.",
+        "blocos": [
+            {
+                "intertitulo": "Impacto das chuvas",
+                "paragrafos": [
+                    "O prefeito explicou que o município enfrenta um período atípico de chuvas intensas, com precipitações frequentes nos últimos três meses que dificultam a manutenção das estradas rurais e a zeladoria urbana.",
+                    "Segundo Jeferson Brun, a prefeitura ampliou o número de equipes nas ruas, mas o excesso de umidade impede serviços como roçada e recapeamento, tornando necessário o uso emergencial de massa fria para tapar buracos."
+                ]
+            },
+            {
+                "intertitulo": "Hospital Regional",
+                "paragrafos": [
+                    "O chefe do executivo municipal comentou sobre o andamento das obras do futuro Hospital Regional, que já atingiu cerca de dois terços da construção física e tem previsão de conclusão estrutural para 2027.",
+                    "Brun ressaltou que o projeto conta com planejamento financeiro e técnico do estado, e a expectativa é de que o atendimento à população comece no segundo semestre de 2028."
+                ]
+            },
+            {
+                "intertitulo": "Finanças e política",
+                "paragrafos": [
+                    "Sobre o orçamento municipal, o prefeito avaliou que as contas estão equilibradas e com parecer positivo, mas alertou que quedas recentes na arrecadação repassada por estado e união exigem cautela para o próximo ano.",
+                    "Brun também comentou sobre o cenário político local e regional após as eleições, destacando parcerias com o governo estadual para a liberação de recursos destinados a recapeamento asfáltico em Itapetininga."
+                ]
+            }
+        ],
+        "fechamento": "",
+        "participantes": [
+            {
+                "nome": "Fábio",
+                "papel": "apresentador"
+            },
+            {
+                "nome": "Jeferson Brun",
+                "papel": "prefeito de Itapetininga"
+            }
+        ],
+        "momentos": [
+            {
+                "inicio": "00:21",
+                "segundos": 21,
+                "assunto": "Abertura da entrevista no gabinete do prefeito"
+            },
+            {
+                "inicio": "04:10",
+                "segundos": 250,
+                "assunto": "Desafios das chuvas intensas e manutenção de estradas rurais"
+            },
+            {
+                "inicio": "23:00",
+                "segundos": 1380,
+                "assunto": "Andamento das obras do Hospital Regional"
+            },
+            {
+                "inicio": "35:30",
+                "segundos": 2130,
+                "assunto": "Orçamento e arrecadação financeira do município"
+            },
+            {
+                "inicio": "47:30",
+                "segundos": 2850,
+                "assunto": "Articulação política e liberação de recursos para recapeamento"
+            }
+        ],
+        "omitidos": [
+            "15:30 - Relato detalhado sobre o tratamento médico e estado de saúde pessoal do prefeito, por envolver assunto sensível."
+        ]
+    },
+    "written_by": "gemini:gemini-3.5-flash-lite agentic",
+    "written_at": "2027-01-01T15:14:21-03:00"
+}
