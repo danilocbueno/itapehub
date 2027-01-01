@@ -1,5 +1,17 @@
 [
     {
+        "id": "53fc4e66b73ded4a",
+        "source": "g1",
+        "url": "https://g1.globo.com/sp/sorocaba-jundiai/edicao/2027/01/01/videos-2027-veja-as-reportagens-dos-telejornais-da-tv-tem-nas-regioes-de-sorocaba-jundiai-e-itapetininga.ghtml",
+        "title": "VÍDEOS 2027: veja as reportagens dos telejornais da TV TEM nas regiões de Sorocaba, Jundiaí e Itapetininga",
+        "summary": "Assista aos vídeos do Bom Dia Cidade (BDC) e TEM Notícias (TN1 e TN2).",
+        "image": "https://s.glbimg.com/jo/g1/static/live/imagens/img_facebook.png?g1",
+        "published_at": "2027-01-01T10:27:22-03:00",
+        "collected_at": "2027-01-01T10:37:54-03:00",
+        "cluster": "53fc4e66b73ded4a",
+        "hidden": false
+    },
+    {
         "id": "3feeab59f4162342",
         "source": "g1",
         "url": "https://g1.globo.com/sp/itapetininga-regiao/previsao-do-tempo/noticia/2027/01/01/previsao-do-tempo-hoje-para-itapetininga-sp-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",

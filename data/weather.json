@@ -1,33 +1,33 @@
 {
-    "fetched_at": "2027-01-01T04:04:34-03:00",
+    "fetched_at": "2027-01-01T10:37:54-03:00",
     "current": {
-        "temperature": 21.8,
-        "code": 3,
-        "time": "2027-01-01T04:00"
+        "temperature": 28.4,
+        "code": 51,
+        "time": "2027-01-01T10:30"
     },
     "daily": [
         {
             "date": "2027-01-01",
-            "max": 30.7,
-            "min": 21.7,
-            "rain": 2.4,
-            "rain_probability": 83,
+            "max": 30.3,
+            "min": 22.1,
+            "rain": 2.5,
+            "rain_probability": 82,
             "code": 95
         },
         {
             "date": "2027-01-02",
-            "max": 29.3,
-            "min": 20.7,
-            "rain": 2.3,
-            "rain_probability": 85,
+            "max": 30.6,
+            "min": 21,
+            "rain": 1.4,
+            "rain_probability": 77,
             "code": 95
         },
         {
             "date": "2027-01-03",
-            "max": 29.6,
-            "min": 19.9,
-            "rain": 1,
-            "rain_probability": 92,
+            "max": 29.5,
+            "min": 20.4,
+            "rain": 8.2,
+            "rain_probability": 96,
             "code": 95
         }
     ]
