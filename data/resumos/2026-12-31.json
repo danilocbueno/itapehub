@@ -1,0 +1,69 @@
+{
+    "date": "2026-12-31",
+    "attempts": 1,
+    "kind": "ia",
+    "article": {
+        "titulo": "Prefeitura orienta sobre coleta de lixo; cidade tem sol e balanço cultural",
+        "linha_fina": "Saiba como fica a coleta de resíduos no Ano Novo, confira a previsão do tempo e os destaques da cultura em Itapetininga.",
+        "lide": "Itapetininga registra sol com algumas nuvens nesta quinta-feira (31), sem previsão de chuva e com temperaturas entre 22°C e 35°C. A Prefeitura divulgou orientações sobre a coleta de lixo para o feriado de Ano Novo. Além disso, instituições culturais apresentaram um balanço das atividades realizadas em 2026.",
+        "blocos": [
+            {
+                "intertitulo": "Clima e Serviços",
+                "paragrafos": [
+                    "A previsão do tempo para esta quinta-feira (31) em Itapetininga é de sol com algumas nuvens e sem chuva, com máximas de 35°C e mínimas de 22°C.",
+                    "A Prefeitura informou que a coleta de lixo não será realizada no dia 1º de janeiro. O serviço será retomado a partir do dia 2, conforme o cronograma de cada bairro, e o município reforçou os cuidados com o armazenamento dos resíduos."
+                ],
+                "noticias": [
+                    "n3",
+                    "n1"
+                ]
+            },
+            {
+                "intertitulo": "Cultura",
+                "paragrafos": [
+                    "A Casa Kennedy e a Academia de Letras detalharam o balanço cultural do município. Durante o programa, representantes destacaram exposições, cursos e eventos realizados ao longo de 2026."
+                ],
+                "noticias": [
+                    "n2"
+                ]
+            }
+        ]
+    },
+    "news": [
+        {
+            "id": "n1",
+            "title": "Prefeitura de Itapetininga orienta população sobre a coleta de lixo no feriado de Ano Novo",
+            "summary": "Serviço não é realizado no dia 1º de janeiro e será retomado a partir do dia 2, conforme o cronograma habitual de cada bairro. Município reforça cuidados com o armazenamento dos resíduos.",
+            "url": "https://www.itapetininga.sp.gov.br/noticia/11152/prefeitura-de-itapetininga-orienta-populacao-sobre-a-coleta-de-lixo-no-feriado-de-ano-novo/",
+            "image": "https://www.itapetininga.sp.gov.br/admin/globalarq/noticia/noticia/651_366/da27b664b13a7f31018de8cae179c75d.webp",
+            "sources": [
+                "Prefeitura"
+            ],
+            "time": "20:38"
+        },
+        {
+            "id": "n2",
+            "title": "Casa Kennedy e Academia de Letras detalham balanço cultural em Itapetininga",
+            "summary": "Representantes das instituições destacaram exposições, cursos e eventos realizados no município ao longo de 2026 durante o programa.",
+            "url": "https://itapehub.com/programas/telescopio/2026-12-31-o-ano-da-casa-kennedy-e-da-academia-de-letras-de-itapetininga/",
+            "image": "https://i.ytimg.com/vi/qQ5zABNfYFM/hqdefault.jpg",
+            "sources": [
+                "TV Itapê · Telescópio"
+            ],
+            "time": "12:52"
+        },
+        {
+            "id": "n3",
+            "title": "Previsão do tempo hoje para Itapetininga (SP): Sol com algumas nuvens; não chove",
+            "summary": "A previsão do tempo para esta quinta-feira (31) para Itapetininga (SP) é de sol com algumas nuvens. Não chove. As máximas são de 35°C e as mínimas de 22°C. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol com algumas…",
+            "url": "https://g1.globo.com/sp/itapetininga-regiao/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-itapetininga-sp-sol-com-algumas-nuvens-nao-chove.ghtml",
+            "image": "https://s2-g1.glbimg.com/XX8V-27dXufTDwCOAzpMMhgJ7mM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/n/a/voAfz1SZGAnxCCFB6Wlg/previsao-tempo-itapetininga-2026-12-31-image-today.jpeg",
+            "sources": [
+                "g1"
+            ],
+            "time": "02:00"
+        }
+    ],
+    "written_by": "gemini:gemini-3.5-flash-lite",
+    "written_at": "2027-01-01T04:05:02-03:00"
+}
