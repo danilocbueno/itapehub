@@ -1,5 +1,29 @@
 [
     {
+        "id": "bd0c1fcaccf005b6",
+        "source": "g1",
+        "url": "https://g1.globo.com/sp/itapetininga-regiao/previsao-do-tempo/noticia/2027/01/02/previsao-do-tempo-hoje-para-itapetininga-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
+        "title": "Previsão do tempo hoje para Itapetininga (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+        "summary": "A previsão do tempo para este sábado (2) para Itapetininga (SP) é de sol com muitas nuvens. Pancadas de chuva à tarde e à noite. As máximas são de 29°C e as mínimas de 21°C. Clique aqui para ver a previsão em todo o Brasil. Durante a…",
+        "image": "https://s2-g1.glbimg.com/X6qeTKw3VGqSU8CZ_KzWE9THAME=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2027/y/X/WMMZ4gQAidmaFRqwCiAw/previsao-tempo-itapetininga-2027-01-02-image-today.jpeg",
+        "published_at": "2027-01-02T01:59:57-03:00",
+        "collected_at": "2027-01-02T03:34:58-03:00",
+        "cluster": "bd0c1fcaccf005b6",
+        "hidden": false
+    },
+    {
+        "id": "902cb97bc3b8a39c",
+        "source": "jornal",
+        "url": "https://www.jornaldeitapetininga.com.br/noticias/nota-de-falecimento-jose-antonio-santos",
+        "title": "Nota de falecimento: José Antônio Santos",
+        "summary": "José Antônio Santos, de 59 anos, faleceu nesta sexta-feira (1º), em Itapetininga. Era casado e deixa uma filha. O velório está sendo realizado na unidade central da funerária Camargo, sala 1. O sepultamento está marcado para sábado (2), às…",
+        "image": "https://www.jornaldeitapetininga.com.br/arquivos_personalizados/uploads/noticias/fotos/nota-de-falecimento-jose-antonio-santos-ce0991f1ee.png",
+        "published_at": "2027-01-01T20:51:35-03:00",
+        "collected_at": "2027-01-02T03:34:58-03:00",
+        "cluster": "902cb97bc3b8a39c",
+        "hidden": false
+    },
+    {
         "id": "4738740996c8e6dc",
         "source": "jornal",
         "url": "https://www.jornaldeitapetininga.com.br/noticias/os-dez-nomes-mais-registrados-no-brasil-em-2026",

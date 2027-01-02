@@ -1,0 +1,182 @@
+{
+    "date": "2027-01-01",
+    "attempts": 1,
+    "kind": "ia",
+    "article": {
+        "titulo": "Prefeito detalha obras para 2027 e Itapetininga registra primeiro nascimento do ano",
+        "linha_fina": "Cidade também tem apostas premiadas na Mega da Virada, novos pedágios na região e previsão de chuva para esta sexta-feira (1).",
+        "lide": "O primeiro bebê nascido em Itapetininga em 2027 veio ao mundo nesta sexta-feira (1). Além disso, o prefeito detalhou desafios financeiros e de infraestrutura, enquanto apostas da região faturaram prêmios na Mega da Virada.",
+        "blocos": [
+            {
+                "intertitulo": "Prefeitura e Obras",
+                "paragrafos": [
+                    "Em entrevista, o prefeito Jeferson Brun detalhou os desafios financeiros e o impacto das chuvas na infraestrutura de Itapetininga para 2027, abordando também o andamento do Hospital Regional.",
+                    "Em 2026, moradores apontaram o mato alto e o lixo como principais reclamações na cidade, além de queixas sobre buracos nas ruas e um posto de saúde ainda não inaugurado."
+                ],
+                "noticias": [
+                    "n9",
+                    "n6"
+                ]
+            },
+            {
+                "intertitulo": "Bebê e Prêmios",
+                "paragrafos": [
+                    "O primeiro bebê nascido em Itapetininga em 2027 é um menino chamado Gabriel Dalmazzo, que veio ao mundo às 6h41 desta sexta-feira (1), no Hospital Léo Orsi Bernardes.",
+                    "Ainda nesta sexta-feira, apostas feitas em cidades da região, incluindo Itapetininga, faturaram prêmios na quina do concurso da Mega da Virada."
+                ],
+                "noticias": [
+                    "n4",
+                    "n5"
+                ]
+            },
+            {
+                "intertitulo": "Clima e Região",
+                "paragrafos": [
+                    "A previsão do tempo para esta sexta-feira (1) em Itapetininga indica sol com muitas nuvens, períodos de céu nublado e pancadas de chuva à noite. As temperaturas ficam entre 22°C e 31°C.",
+                    "Na região, seis novos pedágios eletrônicos começaram a cobrar tarifas nas rodovias SP-079 e SP-250, administradas pela Motiva Sorocabana."
+                ],
+                "noticias": [
+                    "n12",
+                    "n7"
+                ]
+            }
+        ]
+    },
+    "news": [
+        {
+            "id": "n1",
+            "title": "VÍDEOS 2027: veja as reportagens dos telejornais da TV TEM nas regiões de Sorocaba, Jundiaí e Itapetininga",
+            "summary": "Assista aos vídeos do Bom Dia Cidade (BDC) e TEM Notícias (TN1 e TN2).",
+            "url": "https://g1.globo.com/sp/sorocaba-jundiai/edicao/2027/01/01/videos-2027-veja-as-reportagens-dos-telejornais-da-tv-tem-nas-regioes-de-sorocaba-jundiai-e-itapetininga.ghtml",
+            "image": "https://s.glbimg.com/jo/g1/static/live/imagens/img_facebook.png?g1",
+            "sources": [
+                "g1",
+                "TVS+"
+            ],
+            "time": "10:27"
+        },
+        {
+            "id": "n2",
+            "title": "Nota de falecimento: José Antônio Santos",
+            "summary": "José Antônio Santos, de 59 anos, faleceu nesta sexta-feira (1º), em Itapetininga. Era casado e deixa uma filha. O velório está sendo realizado na unidade central da funerária Camargo, sala 1. O sepultamento está marcado para sábado (2), às…",
+            "url": "https://www.jornaldeitapetininga.com.br/noticias/nota-de-falecimento-jose-antonio-santos",
+            "image": "https://www.jornaldeitapetininga.com.br/arquivos_personalizados/uploads/noticias/fotos/nota-de-falecimento-jose-antonio-santos-ce0991f1ee.png",
+            "sources": [
+                "Jornal"
+            ],
+            "time": "20:51"
+        },
+        {
+            "id": "n3",
+            "title": "Os dez nomes mais registrados no Brasil em 2026",
+            "summary": "A escolha do nome de um bebê é uma das decisões que marcam a chegada de uma criança à família. Em 2026, Helena foi o nome mais registrado nos cartórios brasileiros, ocupando o primeiro lugar do ranking nacional. Entre os meninos, Miguel…",
+            "url": "https://www.jornaldeitapetininga.com.br/noticias/os-dez-nomes-mais-registrados-no-brasil-em-2026",
+            "image": "https://www.jornaldeitapetininga.com.br/arquivos_personalizados/uploads/noticias/fotos/dez-nomes-foram-os-mais-registrados-no-brasil-em-2026-03fb4670e6.jpg",
+            "sources": [
+                "Jornal"
+            ],
+            "time": "19:22"
+        },
+        {
+            "id": "n4",
+            "title": "Bem-vindo, Gabriel! Primeiro bebê nascido em Itapetininga em 2027 é um menino",
+            "summary": "O primeiro bebê nascido em Itapetininga (SP) em 2027 é um menino. Gabriel Dalmazzo nasceu às 6h41 desta sexta-feira (1º), no Hospital Léo Orsi Bernardes (HLOB). Segundo o hospital, o bebê veio ao mundo com 3 quilos e 46 centímetros. Ele é…",
+            "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2027/01/01/primeiro-bebe-de-2027.ghtml",
+            "image": "https://s2-g1.glbimg.com/CXwPilIveXMeGtK-9nPfotdgnJw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2027/A/i/bWM3s3TWOnK48e3HvhNA/whatsapp-image-2027-01-01-at-16.59.06.jpeg",
+            "sources": [
+                "g1"
+            ],
+            "time": "17:34"
+        },
+        {
+            "id": "n5",
+            "title": "Mega da Virada: apostas de Sorocaba, Jundiaí e Itapetininga faturam prêmios de até R$ 81 mil na quina",
+            "summary": "Não foi o prêmio principal, que saiu para sete estados, mas 26 apostas feitas em cidades das regiões de Sorocaba (SP), Jundiaí (SP) e Itapetininga (SP) acertaram cinco dezenas no sorteio da Mega da Virada, realizado nesta sexta-feira (1º)…",
+            "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2027/01/01/mega-da-virada-apostas-de-sorocaba-jundiai-e-regiao-faturam-premios-na-quina.ghtml",
+            "image": "https://s2-g1.glbimg.com/h0kINPh6CiiJJf2arII5iRr4D28=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2027/z/Q/MAUdNkRgWQAIhgzPizAw/mega-da-virada-1-.jpg",
+            "sources": [
+                "g1"
+            ],
+            "time": "14:55"
+        },
+        {
+            "id": "n6",
+            "title": "Mato alto e lixo lideram reclamações em Itapetininga em 2026",
+            "summary": "Moradores de Itapetininga também se queixam de buracos nas ruas e de um posto de saúde que estaria pronto há dois anos, mas ainda não foi inaugurado.",
+            "url": "https://www.tvsmais.com.br/mato-alto-e-lixo-lideram-reclamacoes-em-itapetininga-em-2026/",
+            "image": "https://www.tvsmais.com.br/wp-content/uploads/2027/01/TVS-SBT-NOTICIAS-2027-01-01T135847.546.jpg",
+            "sources": [
+                "TVS+"
+            ],
+            "time": "14:07"
+        },
+        {
+            "id": "n7",
+            "title": "Seis novos pedágios eletrônicos começam a cobrar tarifas na região",
+            "summary": "Seis novos pedágios eletrônicos começaram a cobrar tarifas nesta sexta-feira (1º), nas rodovias SP-079 e SP-250, administradas pela Motiva Sorocabana. Os equipamentos estão instalados nos municípios de Votorantim, Piedade, Juquiá e São…",
+            "url": "https://www.jornaldeitapetininga.com.br/noticias/seis-novos-pedagios-eletronicos-comecam-a-cobrar-tarifas-na-regiao",
+            "image": "https://www.jornaldeitapetininga.com.br/arquivos_personalizados/uploads/noticias/fotos/seis-novos-pedagios-eletronicos-comecam-a-cobrar-tarifas-na-regiao-13c45cb4fc.jpg",
+            "sources": [
+                "Jornal"
+            ],
+            "time": "13:58"
+        },
+        {
+            "id": "n8",
+            "title": "Salário mínimo passa a ser de R$ 1.743 com reajuste de 7,53%",
+            "summary": "O salário mínimo nacional passou a ser de R$ 1.743 a partir desta sexta-feira (1º). O novo valor representa um reajuste de 7,53% em comparação aos R$ 1.621 pagos anteriormente, uma diferença de R$ 122. Apesar de já estar em vigor, o…",
+            "url": "https://www.jornaldeitapetininga.com.br/noticias/salario-minimo-passa-a-ser-de-r-1743-com-reajuste-de-753",
+            "image": "https://www.jornaldeitapetininga.com.br/arquivos_personalizados/uploads/noticias/fotos/salario-minimo-passa-a-ser-de-r-1743-com-reajuste-de-753-ff9b0cd9d5.jpg",
+            "sources": [
+                "Jornal"
+            ],
+            "time": "13:44"
+        },
+        {
+            "id": "n9",
+            "title": "Prefeito Jeferson Brun detalha obras e desafios financeiros para 2027",
+            "summary": "Em entrevista ao programa Telescópio, prefeito aborda impacto das chuvas na infraestrutura, andamento do Hospital Regional e recursos.",
+            "url": "https://itapehub.com/programas/telescopio/2027-01-01-jeferson-brun-prefeito-de-itapetininga/",
+            "image": "https://i.ytimg.com/vi/2rJ8Labv0TI/hqdefault.jpg",
+            "sources": [
+                "TV Itapê · Telescópio"
+            ],
+            "time": "13:12"
+        },
+        {
+            "id": "n10",
+            "title": "Cartão de crédito passa a ter novas regras em 2027",
+            "summary": "Quem utiliza o cartão de crédito e costuma deixar parte da fatura sem pagamento deverá ficar atento às novas regras do Banco Central que entram em vigor em 2027. As instituições financeiras passarão a ter que analisar de forma mais…",
+            "url": "https://www.jornaldeitapetininga.com.br/noticias/cartao-de-credito-passa-a-ter-novas-regras-em-2027",
+            "image": "https://www.jornaldeitapetininga.com.br/arquivos_personalizados/uploads/noticias/fotos/cartao-de-credito-passa-a-ter-novas-regras-em-2027-8d8f5579f2.jpg",
+            "sources": [
+                "Jornal"
+            ],
+            "time": "13:06"
+        },
+        {
+            "id": "n11",
+            "title": "Mega da Virada tem ganhadores em sete cidades",
+            "summary": "A Mega da Virada teve o sorteio realizado na manhã desta sexta-feira (1º), feriado de Ano-Novo. O concurso, promovido pela Caixa Econômica Federal, teve prêmio estimado prêmio de R$ 905.097.557,01. As dezenas sorteadas foram: 05 - 15 - 35…",
+            "url": "https://www.jornaldeitapetininga.com.br/noticias/mega-da-virada-tem-ganhadores-em-sete-cidades",
+            "image": "https://www.jornaldeitapetininga.com.br/arquivos_personalizados/uploads/noticias/fotos/resultado-da-mega-da-virada-2026-f1b7a9a963.jpg",
+            "sources": [
+                "Jornal"
+            ],
+            "time": "12:38"
+        },
+        {
+            "id": "n12",
+            "title": "Previsão do tempo hoje para Itapetininga (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+            "summary": "A previsão do tempo para esta sexta-feira (1) para Itapetininga (SP) é de sol com muitas nuvens e períodos de céu nublado. Noite com pancadas de chuva. As máximas são de 31°C e as mínimas de 22°C. Clique aqui para ver a previsão em todo o…",
+            "url": "https://g1.globo.com/sp/itapetininga-regiao/previsao-do-tempo/noticia/2027/01/01/previsao-do-tempo-hoje-para-itapetininga-sp-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
+            "image": "https://s2-g1.glbimg.com/qrbMO-Ms5DCVPp07rB_lUo4A0mI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2027/W/K/WnvvjMReWGLAymtJKeOw/previsao-tempo-itapetininga-2027-01-01-image-today.jpeg",
+            "sources": [
+                "g1"
+            ],
+            "time": "01:59"
+        }
+    ],
+    "written_by": "gemini:gemini-3.5-flash-lite",
+    "written_at": "2027-01-02T03:35:25-03:00"
+}

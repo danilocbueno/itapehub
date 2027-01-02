@@ -1,5 +1,5 @@
 {
-    "fetched_at": "2027-01-01T20:46:02-03:00",
+    "fetched_at": "2027-01-02T03:34:58-03:00",
     "alerts": [
         {
             "event": "Onda de Calor",
@@ -14,10 +14,10 @@
             "event": "Tempestade",
             "severity": "Perigo Potencial",
             "level": 1,
-            "start": "2027-01-02T00:00:00-03:00",
-            "end": "2027-01-02T23:59:00-03:00",
-            "description": "INMET publica aviso iniciando em: 02/01/2027 00:00. Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo. Baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e de alagamentos.",
-            "link": "https://avisos.inmet.gov.br/56944"
+            "start": "2027-01-03T00:00:00-03:00",
+            "end": "2027-01-03T23:59:00-03:00",
+            "description": "INMET publica aviso iniciando em: 03/01/2027 00:00. Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo. Baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e de alagamentos.",
+            "link": "https://avisos.inmet.gov.br/56954"
         }
     ]
 }

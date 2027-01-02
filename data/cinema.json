@@ -1,66 +1,8 @@
 {
-    "fetched_at": "2027-01-01T20:46:02-03:00",
+    "fetched_at": "2027-01-02T03:34:58-03:00",
     "name": "Grupo Cine Itapetininga",
     "url": "https://www.grupocine.com.br/itapetininga/programacao",
     "days": [
-        {
-            "date": "2027-01-01",
-            "films": [
-                {
-                    "title": "Angry Birds 3: O Filme",
-                    "url": "https://www.grupocine.com.br/filme/16501/angry-birds-3-o-filme",
-                    "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16501_medio.jpg",
-                    "tag": "Estreia",
-                    "rating": "6",
-                    "genre": "Animação",
-                    "minutes": 98,
-                    "sessions": [
-                        {
-                            "info": "Sala 3 · Dublado · 2D",
-                            "times": []
-                        }
-                    ]
-                },
-                {
-                    "title": "Vingadores: Doutor Destino",
-                    "url": "https://www.grupocine.com.br/filme/15049/vingadores-doutor-destino",
-                    "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/15049_medio.jpg",
-                    "tag": "",
-                    "rating": "14",
-                    "genre": "Aventura, Ação",
-                    "minutes": 165,
-                    "sessions": [
-                        {
-                            "info": "Sala 1 · Dublado · 2D",
-                            "times": []
-                        },
-                        {
-                            "info": "Sala 2 · Dublado · 2D",
-                            "times": []
-                        },
-                        {
-                            "info": "Sala 2 · Dublado · 3D",
-                            "times": []
-                        }
-                    ]
-                },
-                {
-                    "title": "Duna - Parte Três",
-                    "url": "https://www.grupocine.com.br/filme/16894/duna-parte-tres",
-                    "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16894_medio.jpg",
-                    "tag": "",
-                    "rating": "14",
-                    "genre": "Ficção-científica, Aventura, Ação",
-                    "minutes": 140,
-                    "sessions": [
-                        {
-                            "info": "Sala 3 · Dublado · 2D",
-                            "times": []
-                        }
-                    ]
-                }
-            ]
-        },
         {
             "date": "2027-01-02",
             "films": [
